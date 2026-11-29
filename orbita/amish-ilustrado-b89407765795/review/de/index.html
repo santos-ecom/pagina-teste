@@ -2695,7 +2695,7 @@
             var b = document.createElement('button');
             b.type = 'button';
             b.setAttribute('role', 'tab');
-            b.setAttribute('aria-label', "Ir para a página " + (i + 1));
+            b.setAttribute('aria-label', "Zur Seite " + (i + 1));
             if (i === 0) b.setAttribute('aria-current', 'true');
             b.addEventListener('click', function () {
               pauseAutoplay(true);
@@ -2869,8 +2869,8 @@
 (function(){
  var dlg=document.getElementById('loja-dialog');
  function message(title,text){document.getElementById('loja-dialog-title').textContent=title;document.getElementById('loja-dialog-text').textContent=text;dlg.showModal()}
- document.getElementById('cta-comprar').addEventListener('click',function(e){e.preventDefault();if(window.FAMILIA_CHECKOUT_URL){location.assign(window.FAMILIA_CHECKOUT_URL)}else{message('Coleção Família Preparada — 19,90 €','As vendas ainda não estão disponíveis nesta prévia.')}});
- document.querySelectorAll('.footer-links a').forEach(function(a){a.addEventListener('click',function(e){if(!window.FAMILIA_LOJA_URL){e.preventDefault();message(a.textContent,'As informações da loja estarão disponíveis antes da abertura das vendas.')}else{a.href=new URL(a.getAttribute('href'),window.FAMILIA_LOJA_URL).href}})});
+ document.getElementById('cta-comprar').addEventListener('click',function(e){e.preventDefault();if(window.FAMILIA_CHECKOUT_URL){location.assign(window.FAMILIA_CHECKOUT_URL)}else{message("Sammlung Familie gut vorbereitet — 19,90 €","In dieser Vorschau sind noch keine Käufe möglich.")}});
+ document.querySelectorAll('.footer-links a').forEach(function(a){a.addEventListener('click',function(e){if(!window.FAMILIA_LOJA_URL){e.preventDefault();message(a.textContent,"Die Informationen zum Shop werden vor Verkaufsbeginn verfügbar sein.")}else{a.href=new URL(a.getAttribute('href'),window.FAMILIA_LOJA_URL).href}})});
  dlg.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){dlg.close()})});
 })();
 </script>
@@ -2894,4 +2894,4 @@
 </script>
 
 
-<script src="orbita-live.js?v=259"></script></body></html>
+<script src="orbita-live.js?v=263"></script></body></html>
