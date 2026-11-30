@@ -1,0 +1,25 @@
+#pagina-agentes *{box-sizing: border-box;}
+#pagina-agentes{color-scheme: dark;}
+#pagina-agentes{margin: 0px; background: rgb(16, 43, 36);}
+#pagina-agentes main{max-width: 1680px; margin: auto; padding: 48px 32px 56px;}
+#pagina-agentes .collection{display: grid; grid-template-columns: repeat(5, minmax(0px, 1fr)); gap: 24px; padding: 0px 0px 42px;}
+#pagina-agentes .collection + .collection{border-top: 1px solid rgba(255, 255, 255, 0.14); padding-top: 42px; padding-bottom: 0px;}
+#pagina-agentes .cover{appearance: none; display: block; background: none; border: 0px; padding: 0px; width: 100%; cursor: zoom-in; transition: transform 0.2s;}
+#pagina-agentes .cover img{display: block; width: 100%; height: auto; box-shadow: rgba(0, 0, 0, 0.333) 0px 12px 26px;}
+#pagina-agentes .cover:hover{transform: translateY(-5px);}
+#pagina-agentes .cover:focus-visible{outline: 3px solid rgb(226, 193, 129); outline-offset: 7px;}
+#pagina-agentes dialog{border: 0px; padding: 0px; background: none; max-width: 94vw; max-height: 94dvh; overflow: visible;}
+#pagina-agentes dialog::backdrop{background: rgba(0, 0, 0, 0.867);}
+#pagina-agentes dialog img{display: block; max-width: 90vw; max-height: 90dvh; width: auto; height: auto; object-fit: contain;}
+#pagina-agentes .close{position: absolute; right: -14px; top: -14px; width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 50%; background: rgb(23, 57, 46); color: white; font-size: 28px; line-height: 1; cursor: pointer;}
+#pagina-agentes .close:focus-visible{outline: 3px solid rgb(226, 193, 129); outline-offset: 3px;}
+#pagina-agentes.modal-open{overflow: hidden;}
+@media (max-width: 1100px){#pagina-agentes main{padding: 32px 22px;}
+#pagina-agentes .collection{gap: 16px;}}
+@media (max-width: 760px){#pagina-agentes main{padding: 24px 18px;}
+#pagina-agentes .collection{grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 24px 16px; padding-bottom: 30px;}
+#pagina-agentes .collection + .collection{padding-top: 30px;}
+#pagina-agentes .collection .cover:last-child{grid-column: 1 / -1; width: calc(50% - 8px); justify-self: center;}}
+@media (max-width: 380px){#pagina-agentes main{padding: 18px 12px;}
+#pagina-agentes .collection{gap: 18px 12px;}}
+@media (prefers-reduced-motion: reduce){#pagina-agentes .cover{transition: none;}}
