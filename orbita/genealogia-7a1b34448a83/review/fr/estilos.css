@@ -1,0 +1,77 @@
+@font-face { font-family: Arial; src: url("../fonts/arial-regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: Arial; src: url("../fonts/arial-bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: Arial; src: url("../fonts/arial-italic.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
+@font-face { font-family: Arial; src: url("../fonts/arial-bold-italic.ttf") format("truetype"); font-style: italic; font-weight: 700; font-display: swap; }
+#pagina-agentes{--paper: #fff; --green: #244732; --wine: #812d39; --ink: #262b27; --gold: #b88b3d;}
+#pagina-agentes *{box-sizing: border-box;}
+#pagina-agentes,#pagina-agentes{margin: 0px; background: var(--paper); color: var(--ink);}
+#pagina-agentes .raizes{font-family: Arial, Helvetica, sans-serif; font-size: 20px; line-height: 1.65; text-align: center; padding-bottom: 60px;}
+#pagina-agentes .copy{max-width: 800px; margin: auto; padding: 26px 24px;}
+#pagina-agentes .copy p{margin: 0px 0px 24px;}
+#pagina-agentes .copy p:last-child{margin-bottom: 0px;}
+#pagina-agentes h1,#pagina-agentes h2{font-size: 26px; line-height: 1.4; margin: 0px 0px 20px; font-weight: 700;}
+#pagina-agentes h1{font-weight: 700; font-style: italic; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; letter-spacing: -0.015em; color: var(--green); text-wrap: balance;}
+#pagina-agentes h1 .title-lead{display: block; color: var(--green);}
+#pagina-agentes h1 .title-family,#pagina-agentes h1 .title-bonus{color: var(--wine);}
+#pagina-agentes .author{font-size: 15px; letter-spacing: 0.03em; margin-top: 12px !important;}
+#pagina-agentes .intro{padding-top: 32px; padding-bottom: 14px;}
+#pagina-agentes .intro p{margin-top: 24px;}
+#pagina-agentes figure{width: 100%; max-width: none; margin: 14px 0px 24px; padding: 0px; overflow: hidden;}
+#pagina-agentes figure img{display: block; width: 100%; height: auto;}
+#pagina-agentes .offer{padding-top: 4px; padding-bottom: 32px;}
+#pagina-agentes .offer h2{color: var(--green);}
+#pagina-agentes .stars{color: rgb(181, 138, 49); letter-spacing: 4px; font-size: 25px; margin: 4px 0px 10px;}
+#pagina-agentes .price{display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px !important;}
+#pagina-agentes .price strong{font-size: 28px;}
+#pagina-agentes .price del{color: rgb(164, 71, 69);}
+#pagina-agentes .price b{font-size: 17px; color: var(--wine);}
+#pagina-agentes .buy{display: block; width: min(100%, 600px); margin: 18px auto 0px; padding: 17px 20px; background: var(--green); border-radius: 12px; color: white; text-decoration: none; font-size: 21px; font-weight: bold; box-shadow: rgba(0, 0, 0, 0.133) 3px 5px 8px;}
+#pagina-agentes .buy:hover{background: rgb(49, 91, 66);}
+#pagina-agentes .buy:focus-visible{outline: 3px solid var(--gold); outline-offset: 4px;}
+#pagina-agentes .bundle-title{font-size: 30px; margin-bottom: 8px;}
+#pagina-agentes .bundle-title span{color: var(--wine);}
+#pagina-agentes .checklist p{text-align: left; margin-bottom: 26px;}
+#pagina-agentes .checklist h2{margin-bottom: 26px;}
+#pagina-agentes .promo{background: var(--green); color: rgb(255, 255, 255); padding: 38px 20px; margin: 24px 0px;}
+#pagina-agentes .promo strong{font-size: clamp(38px, 8vw, 86px); font-weight: 900; line-height: 1.05; display: block;}
+#pagina-agentes .promo span{font-size: 23px; font-weight: bold; display: block; margin-top: 8px;}
+#pagina-agentes .reviews{display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 20px; text-align: left;}
+#pagina-agentes .review{background: rgb(232, 241, 232); border: 1px solid rgb(201, 221, 203); border-radius: 12px; padding: 25px; box-shadow: rgba(35, 61, 43, 0.043) 0px 4px 14px; font-size: 16px;}
+#pagina-agentes .review:nth-child(2){background: rgb(247, 233, 236); border-color: rgb(232, 204, 210);}
+#pagina-agentes .review:nth-child(3){background: rgb(232, 238, 247); border-color: rgb(202, 215, 233);}
+#pagina-agentes .review:nth-child(4){background: rgb(250, 240, 216); border-color: rgb(233, 217, 175);}
+#pagina-agentes .verified{display: flex; align-items: center; gap: 7px; color: rgb(49, 92, 64); font-size: 13px; margin-top: 7px;}
+#pagina-agentes .verified span{display: inline-flex; justify-content: center; align-items: center; background: rgb(49, 92, 64); color: white; border-radius: 50%; width: 16px; height: 16px; font-size: 11px;}
+#pagina-agentes .review-stars{color: rgb(168, 115, 14); font-size: 24px; letter-spacing: 3px; margin: 10px 0px 4px;}
+#pagina-agentes .review > b{font-size: 17px;}
+#pagina-agentes .review .status{font-size: 12px; color: rgb(119, 119, 119); margin-top: 6px;}
+#pagina-agentes .review .stars{font-size: 24px; margin: 10px 0px;}
+#pagina-agentes .review p{margin: 14px 0px 0px; line-height: 1.6;}
+#pagina-agentes .mt-count{position: sticky; top: 0px; z-index: 10; background: var(--wine); color: rgb(255, 255, 255); padding: 13px 16px 10px; box-shadow: rgba(0, 0, 0, 0.133) 0px 2px 16px; font: 14px Arial, sans-serif;}
+#pagina-agentes .mt-count .lbl{font-weight: bold; margin-bottom: 7px;}
+#pagina-agentes .cards{display: inline-flex; align-items: flex-start;}
+#pagina-agentes .g{display: inline-block; margin: 0px 2px;}
+#pagina-agentes .c{background: white; color: rgb(17, 17, 17); border: 1px solid rgb(51, 51, 51); font: bold 23px / 1.1 Arial; padding: 3px 7px; border-radius: 3px; display: inline-block; margin: 0px 1px;}
+#pagina-agentes .t{display: block; font: italic 12px Arial; margin-top: 4px;}
+#pagina-agentes .sep{font: bold 23px Arial; margin: 0px 3px;}
+@media (min-width: 769px){#pagina-agentes figure{width: min(100%, 1000px); margin: 20px auto 30px;}
+#pagina-agentes figure.box-image{width: min(62vw, 680px);}
+#pagina-agentes figure.trio-image{width: min(86vw, 1100px);}}
+@media (max-width: 600px){#pagina-agentes .raizes{font-size: 18px; line-height: 1.6;}
+#pagina-agentes .copy{padding: 23px 20px;}
+#pagina-agentes h2{font-size: 23px;}
+#pagina-agentes h1{font-size: clamp(23px, 6vw, 27px); line-height: 1.3; letter-spacing: -0.015em; text-wrap: balance; max-width: 100%;}
+#pagina-agentes h1 .title-family{display: block; font-size: 1.12em; margin-top: 3px;}
+#pagina-agentes h1 .title-bonus{display: block; font-size: 0.7em; line-height: 1.25; margin-top: 9px;}
+#pagina-agentes .offer h2{font-size: clamp(20px, 5.5vw, 23px); line-height: 1.3; text-wrap: balance;}
+#pagina-agentes .intro{padding-bottom: 4px;}
+#pagina-agentes figure{margin: 12px auto 20px;}
+#pagina-agentes .price{gap: 9px;}
+#pagina-agentes .price strong{font-size: 26px;}
+#pagina-agentes .price b{font-size: 16px;}
+#pagina-agentes .buy{font-size: 20px;}
+#pagina-agentes .bundle-title{font-size: 27px;}
+#pagina-agentes .reviews{grid-template-columns: 1fr;}
+#pagina-agentes .mt-count .lbl{font-size: 10px;}
+#pagina-agentes .c{font-size: 20px;}
+#pagina-agentes .promo span{font-size: 20px;}}
