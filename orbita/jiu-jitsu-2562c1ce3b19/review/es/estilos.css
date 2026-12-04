@@ -1,0 +1,86 @@
+#pagina-agentes{margin: 0px;}
+#pagina-agentes .shopify-section-group-header-group,#pagina-agentes .shopify-section-group-footer-group,#pagina-agentes [id*="shopify-section-header"],#pagina-agentes [id*="shopify-section-footer"],#pagina-agentes .site-header,#pagina-agentes .site-footer,#pagina-agentes .announcement-bar,#pagina-agentes .main-page-title{display: none !important;}
+#pagina-agentes .gc-health-page{--bg: #0f2a47; --bg2: #0b2038; --txt: #ffffff; --gold: #ffc000; --red: #d7263d; --btn: #2ecc40; --old: #ff4d5a; overflow-x: hidden; color: var(--txt); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.55; width: 100cqw !important; max-width: none !important; margin: 0px calc(50% - 50cqw) !important; padding: 0px !important; background: var(--bg) !important;}
+#pagina-agentes .gc-health-page *{box-sizing: border-box;}
+#pagina-agentes .gc-health-page img{display: block; width: 100%; height: auto; max-width: 100%;}
+#pagina-agentes .gc-health-page figure{margin: 0px;}
+#pagina-agentes .gc-health-page p,#pagina-agentes .gc-health-page li{margin: 0px; color: var(--txt) !important; font-size: clamp(23px, 1.65vw, 28px) !important; line-height: 1.62 !important;}
+#pagina-agentes .gc-health-page strong,#pagina-agentes .gc-health-page em{color: inherit;}
+#pagina-agentes .gc-health-page .has-text-align-center{text-align: center;}
+#pagina-agentes .gc-health-page .has-medium-font-size{font-size: clamp(26px, 1.9vw, 32px) !important; line-height: 1.5 !important;}
+#pagina-agentes .gc-health-page .has-large-font-size{font-size: clamp(34px, 2.65vw, 46px) !important; line-height: 1.3 !important;}
+#pagina-agentes .gc-health-page .has-x-large-font-size{font-size: clamp(44px, 3.5vw, 62px) !important; line-height: 1.18 !important;}
+#pagina-agentes .gc-health-page .gold{color: var(--gold) !important;}
+#pagina-agentes .gc-health-page .wp-block-spacer{clear: both;}
+#pagina-agentes .gc-health-page .gc-content{max-width: 800px; margin: 0px auto; padding: 0px 20px;}
+#pagina-agentes .gc-health-page .gc-content > * + *{margin-top: 1.2rem;}
+#pagina-agentes .gc-health-page .alignfull{width: 100cqw !important; max-width: none !important; margin-left: calc(50% - 50cqw) !important; margin-right: calc(50% - 50cqw) !important;}
+#pagina-agentes .gc-health-page .gc-sep{border-right-width: medium; border-bottom-width: medium; border-left-width: medium; border-right-style: none; border-bottom-style: none; border-left-style: none; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; border-image: none; border-top: 1px solid var(--txt); opacity: 0.4; width: 100%;}
+#pagina-agentes .gc-health-page .ip-countdown-sticky{position: sticky; top: 0px; z-index: 9999; width: 100%; padding: 20px 0px; background: var(--red); box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 20px; border-bottom: 1px solid rgba(0, 0, 0, 0.2); display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;}
+#pagina-agentes .gc-health-page .countdown-label{font: bold 14px Arial, sans-serif; letter-spacing: 0.5px; color: rgb(255, 255, 255) !important;}
+#pagina-agentes .gc-health-page .countdown-cards{display: inline-flex; align-items: flex-start; flex-wrap: nowrap;}
+#pagina-agentes .gc-health-page .time-group{display: inline-block; text-align: center; margin: 0px 2px;}
+#pagina-agentes .gc-health-page .time-card{display: inline-block; background: rgb(255, 255, 255); font: bold 22px / 1 Arial, sans-serif; padding: 4px 10px; border-radius: 4px; margin: 0px 1px; border: 1px solid rgb(0, 0, 0); color: rgb(0, 0, 0) !important;}
+#pagina-agentes .gc-health-page .time-separator{display: inline-block; color: rgb(255, 255, 255); font: bold 22px / 1 Arial, sans-serif; margin: 0px 4px; padding-top: 4px;}
+#pagina-agentes .gc-health-page .time-label{display: block; color: rgb(255, 255, 255); font: italic 13px / 1 Arial, sans-serif; margin-top: 4px;}
+#pagina-agentes .gc-health-page .gc-price{display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: nowrap; white-space: nowrap; font-weight: 800; font-size: clamp(29px, 2.5vw, 40px); margin: 26px auto;}
+#pagina-agentes .gc-health-page .gc-current,#pagina-agentes .gc-health-page .gc-save{color: rgb(255, 255, 255);}
+#pagina-agentes .gc-health-page .gc-old{color: var(--old); text-decoration: line-through 3px;}
+#pagina-agentes .gc-health-page .gc-buy{display: flex; width: min(75%, 600px); min-height: 54px; align-items: center; justify-content: center; margin: 10px auto 0px; padding: 14px 20px; border-radius: 20px; background: var(--btn); box-shadow: rgba(0, 0, 0, 0.35) 6px 6px 9px; font-size: 17.6px; font-weight: 700; line-height: 1.2; text-transform: uppercase; text-decoration: none; cursor: pointer; color: rgb(255, 255, 255) !important;}
+#pagina-agentes .gc-health-page .gc-cart-status{max-width: 760px; margin: 8px auto; text-align: center; font-weight: 700;}
+#pagina-agentes .gc-health-page .sale-text{width: 100%; aspect-ratio: 8 / 3; min-height: 260px; padding: clamp(28px, 5vw, 72px) 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden;}
+#pagina-agentes .gc-health-page .sale-text b,#pagina-agentes .gc-health-page .sale-text span{display: block; white-space: nowrap; color: var(--gold); font-family: Impact, "Arial Narrow", "Roboto Condensed", sans-serif; font-weight: 900; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.01em;}
+#pagina-agentes .gc-health-page .sale-text b{font-size: clamp(28px, 7vw, 96px); max-width: 100%; white-space: normal; overflow-wrap: normal; line-height: 1.08;}
+#pagina-agentes .gc-health-page .sale-text span{color: rgb(255, 255, 255); margin-top: clamp(22px, 2.7vw, 42px); font-size: clamp(38px, 4.4vw, 70px);}
+#pagina-agentes .gc-health-page .sale-text i{font-family: Arial, sans-serif; font-style: normal; font-weight: 400;}
+#pagina-agentes .gc-health-page #dbr26{max-width: 1000px; margin: 0px auto; padding: 0px 20px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-c{background: rgb(255, 255, 255); border-radius: 10px; padding: 25px; margin: 0px 0px 20px; box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 15px; text-align: left;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-n{color: rgb(0, 0, 0); font-weight: 700; font-size: 22px; margin: 0px 0px 8px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-v{display: inline-flex; align-items: center; background: rgb(232, 245, 233); color: rgb(46, 125, 50); border-radius: 20px; padding: 4px 12px; font-size: 17px; margin: 0px 0px 12px; font-weight: 500;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-v svg{width: 14px; height: 14px; margin-right: 5px; stroke: rgb(46, 125, 50);}
+#pagina-agentes .gc-health-page #dbr26 .dbr-s{color: rgb(245, 179, 18); font-size: 25px; margin: 0px 0px 15px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-t{color: rgb(68, 68, 68); font-size: 21px; line-height: 1.65;}
+@media (max-width: 767px), (max-height: 500px) and (max-width: 960px){#pagina-agentes .gc-health-page{--gutter: clamp(14px, 4vw, 24px); text-size-adjust: 100%; overflow-x: clip;}
+#pagina-agentes .gc-health-page .gc-content{display: grid; grid-template-columns: var(--gutter) minmax(0, 1fr) var(--gutter); width: 100%; max-width: none; padding: 0px;}
+#pagina-agentes .gc-health-page .gc-content > *{grid-column: 2; min-width: 0px;}
+#pagina-agentes .gc-health-page .gc-content > .alignfull{grid-column: 1 / -1; width: 100% !important; margin-inline: 0px !important;}
+#pagina-agentes .gc-health-page .gc-content > * + *{margin-top: 16px;}
+#pagina-agentes .gc-health-page .wp-block-spacer{max-height: 28px;}
+#pagina-agentes .gc-health-page p,#pagina-agentes .gc-health-page li{overflow-wrap: break-word; font-size: clamp(17px, 4.5vw, 20px) !important; line-height: 1.55 !important;}
+#pagina-agentes .gc-health-page .has-medium-font-size{font-size: clamp(18px, 4.8vw, 23px) !important;}
+#pagina-agentes .gc-health-page .has-large-font-size{font-size: clamp(23px, 6vw, 32px) !important;}
+#pagina-agentes .gc-health-page .has-x-large-font-size{font-size: clamp(27px, 7vw, 38px) !important;}
+#pagina-agentes .gc-health-page .ip-countdown-sticky{padding: 8px var(--gutter); gap: 4px;}
+#pagina-agentes .gc-health-page .countdown-label{font-size: 12px; line-height: 1.25;}
+#pagina-agentes .gc-health-page .time-card,#pagina-agentes .gc-health-page .time-separator{font-size: 17px;}
+#pagina-agentes .gc-health-page .time-card{padding: 3px 6px;}
+#pagina-agentes .gc-health-page .time-label{font-size: 11px;}
+#pagina-agentes .gc-health-page .gc-price{flex-wrap: wrap; gap: 4px 12px; font-size: clamp(17px, 4.6vw, 23px); margin: 16px 0px 0px;}
+#pagina-agentes .gc-health-page .gc-buy{width: 100%; max-width: 480px; min-height: 52px; font-size: 18px;}
+#pagina-agentes .gc-health-page .sale-text{aspect-ratio: auto; min-height: 0px; padding: 16px 0px;}
+#pagina-agentes .gc-health-page .sale-text b{font-size: clamp(24px, 7vw, 46px); white-space: normal; line-height: 1.1;}
+#pagina-agentes .gc-health-page .sale-text span{margin-top: 8px; font-size: clamp(20px, 5vw, 30px);}
+#pagina-agentes .gc-health-page #dbr26{padding: 0 var(--gutter);}
+#pagina-agentes .gc-health-page #dbr26 .dbr-c{padding: clamp(16px, 4vw, 24px); margin-bottom: 14px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-n{font-size: 19px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-v{font-size: 14px;}
+#pagina-agentes .gc-health-page #dbr26 .dbr-t{font-size: 17px; line-height: 1.55;}}
+@media (max-height: 500px) and (orientation: landscape){#pagina-agentes .gc-health-page .ip-countdown-sticky{position: static;}}
+#pagina-agentes{container-type: inline-size;}
+#pagina-agentes{container-type: inline-size;}
+#pagina-agentes,#pagina-agentes{margin: 0px; min-height: 100%; max-width: 100%;}
+#pagina-agentes{max-width: 100%; overflow-wrap: break-word;}
+#pagina-agentes img{max-width: 100%; height: auto;}
+#pagina-agentes .ip-countdown-sticky{max-width: 100%; box-sizing: border-box;}
+#pagina-agentes [data-corrected-countdown]{direction: ltr; unicode-bidi: isolate;}
+#pagina-agentes .countdown-cards{max-width: 100%; box-sizing: border-box;}
+#pagina-agentes figure{max-width: 100%; box-sizing: border-box;}
+@media (max-width: 600px){#pagina-agentes .ip-countdown-sticky{padding-left: 8px !important; padding-right: 8px !important;}
+#pagina-agentes .countdown-cards{gap: 5px !important;}
+#pagina-agentes .time-group{gap: 3px !important;}
+#pagina-agentes .time-card{min-width: 0px !important; width: clamp(22px, 7vw, 38px) !important; font-size: clamp(20px, 6vw, 30px) !important;}
+#pagina-agentes h1{overflow-wrap: break-word;}
+#pagina-agentes .lp-clock{gap: 8px !important;}}
+#pagina-agentes [data-local-cta]{cursor: default !important;}
+#pagina-agentes{container-type: inline-size;}
+#pagina-agentes{container-type: inline-size;}
