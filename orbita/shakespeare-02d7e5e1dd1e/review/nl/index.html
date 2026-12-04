@@ -1,0 +1,227 @@
+<!doctype html><html lang="nl" dir="ltr"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shakespeare-collectie</title></head><body>
+<style>
+  /* esconde cabeçalho/rodapé do tema (igual à página modelo) */
+  .shopify-section-group-header-group,.shopify-section-group-footer-group,
+  [id*="shopify-section-header"],[id*="shopify-section-footer"],
+  .announcement-bar,.main-page-title{display:none!important}
+  [class*="custom-liquid"],[class*="custom_liquid"],[class*="template--"][class*="-padding"],
+  #MainContent,.page-width,.gradient{padding:0!important;margin:0!important;max-width:100%!important;
+    width:100%!important;background:transparent!important;border:none!important;box-shadow:none!important}
+  html{background:#8b1426!important}
+  body{background:#120a14!important;margin:0!important;overflow-x:hidden}
+
+  .mt{background:#120a14;color:#f3e9d2;font-family:Georgia,"Times New Roman",serif;
+    font-size:1.05rem;line-height:1.55;text-align:center}
+  .mt *{box-sizing:border-box;color:#f3e9d2}
+  .mt .xl,.mt .lg,.mt .xl *,.mt .lg *{color:#d9b45c}
+  .mt .gold{color:#ff6b7d!important}
+  .mt p{margin:0}
+  .mt .wrap{max-width:800px;margin:0 auto;padding:0 20px}
+  .mt .sp10{height:10px}.mt .sp20{height:20px}.mt .sp30{height:30px}.mt .sp40{height:40px}
+  .mt .xl{font-size:clamp(1.4rem,1.2rem + 1.1vw,2.5rem);line-height:1.2}
+  .mt .lg{font-size:clamp(1.2rem,1.1rem + .8vw,1.85rem);line-height:1.2}
+  .mt .narrow{max-width:620px;margin-left:auto;margin-right:auto}
+  .mt img{width:100%;height:auto;display:block;margin:0 auto}
+  .mt hr{border:none;border-top:1px solid #d9b45c;opacity:.5;margin:20px 0}
+
+  /* barra do contador */
+  .mt-count{position:sticky;top:0;z-index:9999;background:#8b1426;padding:12px 15px;
+    box-shadow:0 2px 20px rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;gap:6px}
+  .mt-count *{color:#fff}
+  .mt-count .lbl{font:bold 14px Arial,sans-serif;letter-spacing:.5px}
+  .mt-count .cards{display:inline-flex;align-items:flex-start}
+  .mt-count .g{display:inline-block;margin:0 2px}
+  .mt-count .c{background:#fff;color:#000!important;font:bold 22px Arial,sans-serif;padding:4px 10px;border-radius:4px;
+    margin:0 1px;border:1px solid #000;display:inline-block;line-height:1}
+  .mt-count .sep{font:bold 22px Arial,sans-serif;margin:0 4px;padding-top:4px;line-height:1}
+  .mt-count .t{display:block;font:italic 13px Arial,sans-serif;margin-top:4px}
+
+  /* preço e botão */
+  .mt .old{color:#ff6b6b!important;text-decoration:line-through}
+  .mt-btn{display:inline-block;width:75%;background:linear-gradient(#e8c56a,#c9a24a);color:#1a0f08!important;border-radius:20px;font-weight:bold;
+    padding:14px 20px;text-decoration:none;text-transform:uppercase;box-shadow:6px 6px 9px rgba(0,0,0,.2);font-size:1.05rem}
+  .mt-btn *{color:#1a0f08!important}
+  .mt-btn:hover{filter:brightness(1.08)}
+
+  /* faixa grande de desconto */
+  .mt-promo{background:repeating-linear-gradient(90deg,#6e0918 0,#a51a2e 50px,#6e0918 100px);padding:3rem 1rem;font-family:"Arial Black",Impact,sans-serif;text-transform:uppercase}
+  .mt-promo *{color:#fff!important}
+  .mt-promo .big{font-size:clamp(2.4rem,9.2vw,6.8rem);font-weight:900;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+  .mt-promo .small{font-size:clamp(1.1rem,4vw,2.4rem);font-weight:900;line-height:.95;letter-spacing:-.02em;margin-top:.35rem}
+
+  .mt-depo img{box-shadow:6px 6px 9px rgba(0,0,0,.2);margin-bottom:1rem}
+  @media(max-width:768px){
+    .mt .wrap{padding:0 16px}
+    .mt .full{margin-left:-16px;margin-right:-16px}
+    .mt-btn{width:100%;font-size:1.1rem}
+    .mt-count .c{font-size:18px;padding:3px 7px}.mt-count .sep{font-size:18px}.mt-count .t{font-size:11px}
+  }
+
+  .mt .full{padding-top:1.55em;padding-bottom:1.55em}
+
+.mt .book-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 26px;font:700 clamp(14px,3vw,28px)/1.5 Arial,sans-serif;text-align:center}
+.mt .book-prices strong{display:block;color:#f3e9d2}
+.mt .book-prices del{display:block;color:#ff6b6b;text-decoration-thickness:2px;margin-bottom:6px}
+
+.mt-promo .big{font-size:clamp(1.65rem,6.4vw,4.6rem)}
+</style>
+
+<div class="mt" data-orbita-node="n0">
+
+  
+  <div class="mt-count" data-orbita-node="n1">
+    <div class="lbl" data-orbita-node="n2"><!--orbita-text:t10-->LAATSTE UREN – 70% KORTING EINDIGT VANDAAG</div>
+    <span class="cards" data-orbita-node="n3">
+      <span class="g" data-orbita-node="n4"><span class="c" id="mt_m1" data-orbita-node="n5"><!--orbita-text:t11-->0</span><span class="c" id="mt_m2" data-orbita-node="n6">5</span><span class="t" data-orbita-node="n7"><!--orbita-text:t13-->min</span></span>
+      <span class="sep" data-orbita-node="n8"><!--orbita-text:t14-->:</span>
+      <span class="g" data-orbita-node="n9"><span class="c" id="mt_s1" data-orbita-node="n10">0</span><span class="c" id="mt_s2" data-orbita-node="n11">0</span><span class="t" data-orbita-node="n12"><!--orbita-text:t17-->sec</span></span>
+    </span>
+  </div>
+
+  <div class="wrap" data-orbita-node="n13">
+    <div class="sp40" data-orbita-node="n14"></div>
+    <p class="xl" data-orbita-node="n15"><strong data-orbita-node="n16"><em data-orbita-node="n17"><!--orbita-text:t18-->Hebt u altijd al Shakespeare willen lezen, maar dacht u dat het te moeilijk, ouderwets of saai zou zijn?</em></strong></p>
+    <div class="sp20" data-orbita-node="n18"></div>
+    <p data-orbita-node="n19"><strong data-orbita-node="n20"><!--orbita-text:t19-->U hoeft geen literatuurprofessor te zijn. U hebt alleen de juiste editie nodig.</strong></p>
+    <div class="sp20" data-orbita-node="n21"></div>
+    <p data-orbita-node="n22"><!--orbita-text:t20-->De drie grootste tragedies uit de geschiedenis,  <strong data-orbita-node="n23"><!--orbita-text:t21-->Romeo en Julia, Hamlet en Macbeth</strong><!--orbita-text:t22-->, in een collectie die is samengesteld om met plezier te lezen, van de eerste tot de laatste akte.</p>
+    <div class="sp10" data-orbita-node="n24"></div>
+    <div class="full" data-orbita-node="n25"><img src="imagem-i0-c6aba6d35c530214.png" alt="Shakespeare-collectie" data-orbita-node="n26" data-orbita-alt="a0" data-orbita-image="i0"></div>
+
+    
+    <p class="xl" data-orbita-node="n27"><strong data-orbita-node="n28"><!--orbita-text:t23-->Shakespeare-collectie: De 3 Grote Tragedies + 2 CADEAUS</strong></p>
+    <p class="xl" data-orbita-node="n29"><!--orbita-text:t24-->★★★★★</p>
+    <p data-orbita-node="n30"><strong data-orbita-node="n31"><!--orbita-text:t25-->19,90 €  </strong><span class="old" data-orbita-node="n32"><!--orbita-text:t26-->66,30 €</span> <strong data-orbita-node="n33"><!--orbita-text:t27-->Bespaar 70%</strong></p>
+    <div class="sp10" data-orbita-node="n34"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n35"><strong data-orbita-node="n36"><!--orbita-text:t28-->NU KOPEN</strong></a>
+    <div class="sp30" data-orbita-node="n37"></div>
+    <p class="lg" data-orbita-node="n38"><strong data-orbita-node="n39"><!--orbita-text:t29-->KOOP 1  <span class="gold" data-orbita-node="n40"><!--orbita-text:t30-->KRIJG 3</span></strong></p>
+    <p data-orbita-node="n41"><!--orbita-text:t31-->Alleen voor beperkte tijd, bekijk wat u ontvangt:</p>
+    <div class="full" data-orbita-node="n42"><img src="imagem-i1-3268abd1dfe48bd0.png" alt="De 3 boeken van de Shakespeare-collectie" data-orbita-node="n43" data-orbita-alt="a1" data-orbita-image="i1"></div><div class="book-prices" aria-label="Boekprijzen" data-orbita-node="n44" data-orbita-aria-label="a2"><div data-orbita-node="n45"><strong data-orbita-node="n46"><!--orbita-text:t32-->19,90 €</strong></div><div data-orbita-node="n47"><del data-orbita-node="n48"><!--orbita-text:t33-->19,90 €</del><strong data-orbita-node="n49"><!--orbita-text:t34-->GRATIS</strong></div><div data-orbita-node="n50"><del data-orbita-node="n51"><!--orbita-text:t35-->19,90 €</del><strong data-orbita-node="n52"><!--orbita-text:t36-->GRATIS</strong></div></div>
+
+    <hr data-orbita-node="n53"><div class="sp20" data-orbita-node="n54"></div>
+    <p class="lg" data-orbita-node="n55"><strong data-orbita-node="n56"><em data-orbita-node="n57"><!--orbita-text:t37-->Waarom lijkt dit aanbod te mooi om waar te zijn?</em></strong></p>
+    <div class="sp20" data-orbita-node="n58"></div>
+    <p data-orbita-node="n59"><strong data-orbita-node="n60"><!--orbita-text:t38-->We begrijpen het: drie klassiekers voor de prijs van één is niet iets wat u elke dag ziet.</strong></p>
+    <div class="sp10" data-orbita-node="n61"></div>
+    <p data-orbita-node="n62"><!--orbita-text:t39-->De waarheid is eenvoudig: we verkopen rechtstreeks, zonder boekhandels of tussenpersonen. Omdat de boeken digitaal zijn, zijn er geen druk-, voorraad- of verzendkosten.</p>
+    <div class="sp10" data-orbita-node="n63"></div>
+    <p data-orbita-node="n64"><!--orbita-text:t40-->Daarom kunnen we de complete collectie (normaal € 66,30) aanbieden voor slechts € 19,90.</p>
+    <div class="sp10" data-orbita-node="n65"></div>
+    <p data-orbita-node="n66"><strong data-orbita-node="n67"><!--orbita-text:t41-->Wanneer de actie afloopt, geldt de normale prijs weer.</strong></p>
+
+    <hr data-orbita-node="n68"><div class="sp20" data-orbita-node="n69"></div>
+    <p class="lg" data-orbita-node="n70"><strong data-orbita-node="n71"><!--orbita-text:t42-->De waarheid die bijna niemand u vertelt</strong></p>
+    <div class="sp10" data-orbita-node="n72"></div>
+    <p data-orbita-node="n73"><!--orbita-text:t43-->The Lion King is geïnspireerd op Hamlet. West Side Story is geïnspireerd op Romeo en Julia. Veel van de series over macht en verraad waar u zo van houdt, halen hun inspiratie uit Macbeth.</p>
+    <div class="sp10" data-orbita-node="n74"></div>
+    <p class="narrow" data-orbita-node="n75"><strong data-orbita-node="n76"><!--orbita-text:t44-->U kent deze verhalen al. Nu hoeft u alleen de oorspronkelijke werken nog te lezen.</strong></p>
+    <div class="sp10" data-orbita-node="n77"></div>
+    <p class="narrow" data-orbita-node="n78"><!--orbita-text:t45-->En het goede nieuws?</p>
+    <div class="sp10" data-orbita-node="n79"></div>
+    <p class="narrow" data-orbita-node="n80"><!--orbita-text:t46-->U hoeft geen woordenboek bij de hand te hebben, geen literatuurcursus te volgen of veel vrije tijd te hebben om van Shakespeare te genieten.</p>
+    <div class="sp10" data-orbita-node="n81"></div>
+    <p data-orbita-node="n82"><!--orbita-text:t47-->Veel lezers haken al op de eerste pagina af. Niet omdat Shakespeare moeilijk is, maar omdat ze een uitgave hebben gekozen zonder  <strong data-orbita-node="n83"><!--orbita-text:t48-->context, zonder begeleiding en zonder uitleg</strong><!--orbita-text:t49-->.</p>
+    <div class="sp10" data-orbita-node="n84"></div>
+    <p data-orbita-node="n85"><!--orbita-text:t50-->✅<strong data-orbita-node="n86"><!--orbita-text:t51-->  Een oplossing die het verschil maakt</strong></p>
+    <div class="sp20" data-orbita-node="n87"></div>
+    <p data-orbita-node="n88"><!--orbita-text:t52-->Wanneer u begrijpt  <strong data-orbita-node="n89"><!--orbita-text:t53-->wie elk personage is, wat er op het spel staat en wat er in elke akte gebeurt</strong><!--orbita-text:t54-->, leest u vlot verder en ontdekt u waarom deze verhalen al meer dan 400 jaar voortleven.</p>
+    <div class="sp20" data-orbita-node="n90"></div>
+    <p data-orbita-node="n91"><!--orbita-text:t55-->Precies daarvoor is de  <strong data-orbita-node="n92"><!--orbita-text:t56-->Shakespeare-collectie</strong><!--orbita-text:t57-->  samengesteld.</p>
+    <div class="sp20" data-orbita-node="n93"></div>
+    <div class="full" data-orbita-node="n94"><img src="imagem-i2-58898cea09bc7bc5.png" alt="De verhalen die de wereld inspireerden" data-orbita-node="n95" data-orbita-alt="a3" data-orbita-image="i2"></div>
+
+    <div class="sp20" data-orbita-node="n96"></div>
+    <p class="xl" data-orbita-node="n97"><!--orbita-text:t58-->⭐  <strong data-orbita-node="n98"><!--orbita-text:t59-->Wat zit er  <span class="gold" data-orbita-node="n99"><!--orbita-text:t60-->in deze collectie</span></strong></p>
+    <div class="sp20" data-orbita-node="n100"></div>
+    <p class="narrow" data-orbita-node="n101"><!--orbita-text:t61-->Het is veel meer dan een vergeten boek op een boekenplank. Het is een  <strong data-orbita-node="n102"><!--orbita-text:t62-->collectie om van het lezen te genieten</strong><!--orbita-text:t63-->, met alles wat u nodig hebt om de werken te begrijpen en u erdoor te laten raken.</p>
+    <div class="sp20" data-orbita-node="n103"></div>
+    <p class="narrow" data-orbita-node="n104"><strong data-orbita-node="n105"><!--orbita-text:t64-->De collectie van 3 boeken bevat:</strong></p>
+    <div class="sp20" data-orbita-node="n106"></div>
+    <p class="narrow" data-orbita-node="n107"><!--orbita-text:t65-->✅  <strong data-orbita-node="n108"><!--orbita-text:t66-->Romeo en Julia: De liefde die alles trotseerde</strong><!--orbita-text:t67-->  – twee jonge mensen, twee vijandige families en een liefde die de literatuur voorgoed veranderde</p>
+    <div class="sp20" data-orbita-node="n109"></div>
+    <p class="narrow" data-orbita-node="n110"><!--orbita-text:t68-->✅  <strong data-orbita-node="n111"><!--orbita-text:t69-->Hamlet: Zijn of Niet Zijn</strong><!--orbita-text:t70-->  – de prins die de dood van zijn vader wil wreken en het beroemdste toneelstuk ooit geschreven</p>
+    <div class="sp20" data-orbita-node="n112"></div>
+    <p class="narrow" data-orbita-node="n113"><!--orbita-text:t71-->✅  <strong data-orbita-node="n114"><!--orbita-text:t72-->Macbeth: De Prijs van Ambitie</strong><!--orbita-text:t73-->  – een voorspelling, een kroon en hoe ver iemand gaat voor macht</p>
+    <div class="sp20" data-orbita-node="n115"></div>
+    <p class="narrow" data-orbita-node="n116"><!--orbita-text:t74-->✅  <strong data-orbita-node="n117"><!--orbita-text:t75-->Inleiding en context</strong><!--orbita-text:t76-->  bij elk werk</p>
+    <div class="sp20" data-orbita-node="n118"></div>
+    <p class="narrow" data-orbita-node="n119"><!--orbita-text:t77-->✅  <strong data-orbita-node="n120"><!--orbita-text:t78-->Personagegids</strong><!--orbita-text:t79-->  en samenvatting van elke akte</p>
+    <div class="sp20" data-orbita-node="n121"></div>
+    <p class="narrow" data-orbita-node="n122"><!--orbita-text:t80-->✅ De  <strong data-orbita-node="n123"><!--orbita-text:t81-->beroemdste uitspraken</strong><!--orbita-text:t82-->  en wat ze betekenen</p>
+    <div class="sp20" data-orbita-node="n124"></div>
+    <p class="narrow" data-orbita-node="n125"><!--orbita-text:t83-->✅  <strong data-orbita-node="n126"><!--orbita-text:t84-->Lees waar u maar wilt</strong><!--orbita-text:t85-->: op uw mobiele telefoon, tablet of computer</p>
+    <div class="sp40" data-orbita-node="n127"></div>
+    <div class="full" data-orbita-node="n128"><img src="imagem-i3-d15f7aa1767e7fd5.png" alt="Pagina’s uit de collectie" data-orbita-node="n129" data-orbita-alt="a4" data-orbita-image="i3"></div>
+  </div>
+
+  
+  <div class="mt-promo" data-orbita-node="n130">
+    <div class="big" data-orbita-node="n131"><!--orbita-text:t86-->70% KORTING</div>
+    <div class="small" data-orbita-node="n132"><!--orbita-text:t87-->EINDIGT VANDAAG ↓</div>
+  </div>
+
+  <div class="wrap" data-orbita-node="n133">
+    <div class="full" data-orbita-node="n134"><img src="imagem-i0-c6aba6d35c530214.png" alt="Shakespeare-collectie" data-orbita-node="n135" data-orbita-alt="a5" data-orbita-image="i0"></div>
+
+    
+    <p class="xl" data-orbita-node="n136"><strong data-orbita-node="n137"><!--orbita-text:t88-->Shakespearecollectie: De 3 Grote Tragedies + 2 CADEAUS</strong></p>
+    <p class="xl" data-orbita-node="n138"><!--orbita-text:t89-->★★★★★</p>
+    <p data-orbita-node="n139"><strong data-orbita-node="n140"><!--orbita-text:t90-->19,90 €  </strong><span class="old" data-orbita-node="n141"><!--orbita-text:t91-->66,30 €</span> <strong data-orbita-node="n142"><!--orbita-text:t92-->Bespaar 70%</strong></p>
+    <div class="sp10" data-orbita-node="n143"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n144"><strong data-orbita-node="n145"><!--orbita-text:t93-->NU KOPEN</strong></a>
+    <div class="sp30" data-orbita-node="n146"></div>
+
+    <p class="narrow" data-orbita-node="n147"><!--orbita-text:t94-->Nu kunt u de  <strong data-orbita-node="n148"><!--orbita-text:t95-->complete Shakespearecollectie met 3 boeken</strong><!--orbita-text:t96--> krijgen met  <strong data-orbita-node="n149"><!--orbita-text:t97-->70% korting</strong><!--orbita-text:t98-->.</p>
+    <div class="sp20" data-orbita-node="n150"></div>
+    <p class="narrow" data-orbita-node="n151"><!--orbita-text:t99-->👉   <strong data-orbita-node="n152"><!--orbita-text:t100-->Als u altijd al de grote klassiekers wilde lezen, maar nooit wist waar u moest beginnen…</strong></p>
+    <div class="sp20" data-orbita-node="n153"></div>
+    <p class="narrow" data-orbita-node="n154"><!--orbita-text:t101-->👉   <strong data-orbita-node="n155"><!--orbita-text:t102-->Als u een bijzonder cadeau zoekt voor iemand die graag leest…</strong></p>
+    <div class="sp20" data-orbita-node="n156"></div>
+    <p class="narrow" data-orbita-node="n157"><!--orbita-text:t103-->👉   <strong data-orbita-node="n158"><!--orbita-text:t104-->Als u verhalen zoekt over liefde, wraak en macht die van begin tot eind boeien…</strong></p>
+    <div class="sp20" data-orbita-node="n159"></div>
+    <p class="narrow" data-orbita-node="n160"><strong data-orbita-node="n161"><!--orbita-text:t105-->Dit is precies wat u zocht.</strong></p>
+    <div class="sp20" data-orbita-node="n162"></div>
+    <p class="narrow" data-orbita-node="n163"><!--orbita-text:t106-->Directe en onmiddellijke digitale toegang: zodra u de betaling hebt afgerond, kunt u de boeken downloaden op de bevestigingspagina. U ontvangt vervolgens ook een e-mail met de downloadlink.</p>
+    <div class="sp20" data-orbita-node="n164"></div>
+    <hr data-orbita-node="n165"><div class="sp20" data-orbita-node="n166"></div>
+    <p class="lg" data-orbita-node="n167"><strong data-orbita-node="n168"><!--orbita-text:t107-->Waarom wachten?</strong></p>
+    <div class="sp10" data-orbita-node="n169"></div>
+    <p data-orbita-node="n170"><strong data-orbita-node="n171"><!--orbita-text:t108-->👉 Vanavond kunt u al op Julia&#39;s balkon staan, in Hamlets kasteel zijn of aan Macbeths zijde staan.</strong></p>
+    <div class="sp30" data-orbita-node="n172"></div>
+    <hr data-orbita-node="n173"><div class="sp30" data-orbita-node="n174"></div>
+    <p data-orbita-node="n175"><strong data-orbita-node="n176"><em data-orbita-node="n177"><strong data-orbita-node="n178"><!--orbita-text:t109-->Bestel nu  </strong><!--orbita-text:t110-->en bespaar 70% voordat deze aanbieding afloopt.</em></strong></p>
+    <div class="sp20" data-orbita-node="n179"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n180"><strong data-orbita-node="n181"><!--orbita-text:t111-->NU KOPEN</strong></a>
+    <div class="sp40" data-orbita-node="n182"></div>
+
+    
+    <p class="lg" data-orbita-node="n183"><em data-orbita-node="n184"><!--orbita-text:t112-->Lees wat anderen over ons zeggen:</em></p>
+    <div class="sp20" data-orbita-node="n185"></div>
+    <div class="review-list" data-orbita-node="n186"><article class="review-card" data-orbita-node="n187"><strong data-orbita-node="n188"><!--orbita-text:t113-->EMILY JOHNSON</strong><span class="review-status" data-orbita-node="n189"><!--orbita-text:t114-->✓ Geverifieerde aankoop</span><div class="review-stars" aria-label="5 van de 5 sterren" data-orbita-node="n190" data-orbita-aria-label="a6"><!--orbita-text:t115-->★★★★★</div><p data-orbita-node="n191"><!--orbita-text:t116-->Ik wilde altijd al kennismaken met de werken van Shakespeare. Ik vond de manier waarop de verhalen worden gepresenteerd geweldig, wat het lezen veel boeiender maakt.</p></article><article class="review-card" data-orbita-node="n192"><strong data-orbita-node="n193"><!--orbita-text:t117-->MICHAEL THOMPSON</strong><span class="review-status" data-orbita-node="n194"><!--orbita-text:t118-->✓ Geverifieerde aankoop</span><div class="review-stars" aria-label="5 van de 5 sterren" data-orbita-node="n195" data-orbita-aria-label="a7"><!--orbita-text:t119-->★★★★★</div><p data-orbita-node="n196"><!--orbita-text:t120-->Een uitstekende collectie literaire klassiekers. Vooral Hamlet sprak me aan, een verhaal vol mysteries, conflicten en bespiegelingen.</p></article><article class="review-card" data-orbita-node="n197"><strong data-orbita-node="n198"><!--orbita-text:t121-->SARAH WILLIAMS</strong><span class="review-status" data-orbita-node="n199"><!--orbita-text:t122-->✓ Geverifieerde aankoop</span><div class="review-stars" aria-label="5 van 5 sterren" data-orbita-node="n200" data-orbita-aria-label="a8"><!--orbita-text:t123-->★★★★★</div><p data-orbita-node="n201"><!--orbita-text:t124-->Romeo en Julia is een ontroerend en tijdloos verhaal. Ik vond het geweldig om deze klassieker uit de wereldliteratuur beter te leren kennen.</p></article><article class="review-card" data-orbita-node="n202"><strong data-orbita-node="n203"><!--orbita-text:t125-->JAMES ANDERSON</strong><span class="review-status" data-orbita-node="n204"><!--orbita-text:t126-->✓ Geverifieerde aankoop</span><div class="review-stars" aria-label="5 van de 5 sterren" data-orbita-node="n205" data-orbita-aria-label="a9"><!--orbita-text:t127-->★★★★★</div><p data-orbita-node="n206"><!--orbita-text:t128-->Ik vond het erg fijn om deze twee grote werken in één collectie te vinden. Verrijkende lectuur, perfect voor zowel jongeren als volwassenen.</p></article></div>
+    <div class="sp40" data-orbita-node="n207"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function p(n){n=Math.max(0,Math.floor(n));return n<10?"0"+n:""+n}
+  function s(id,v){var e=document.getElementById(id);if(e)e.textContent=v}
+  var deadline=Date.now()+5*60*1000;
+  function tick(){
+    var r=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+    var h=p(r/3600),m=p((r%3600)/60),sc=p(r%60);
+    s("mt_h1",h[0]);s("mt_h2",h[1]);s("mt_m1",m[0]);s("mt_m2",m[1]);s("mt_s1",sc[0]);s("mt_s2",sc[1]);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+<style>
+.mt .full img{display:block;width:100%;height:auto}
+.mt .review-list{display:grid;gap:18px;margin:24px 0;text-align:left;font-family:Arial,sans-serif}
+.mt .review-card{background:#fff;border-radius:12px;padding:26px;box-shadow:0 6px 20px #0002}
+.mt .review-card strong{display:block;color:#111;font-size:19px}
+.mt .review-status{display:table;margin-top:10px;border-radius:30px;background:#e6f4e8;color:#2e7d32;padding:7px 12px;font-size:13px}
+.mt .review-stars{color:#e8ab16;font-size:29px;letter-spacing:3px;margin:12px 0}
+.mt .review-card p{color:#555;font-size:16px;line-height:1.7}
+</style><script src="orbita-live.js?v=818"></script></body></html>

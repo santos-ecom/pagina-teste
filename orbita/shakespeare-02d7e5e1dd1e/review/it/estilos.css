@@ -1,0 +1,54 @@
+#pagina-agentes .shopify-section-group-header-group,#pagina-agentes .shopify-section-group-footer-group,#pagina-agentes [id*="shopify-section-header"],#pagina-agentes [id*="shopify-section-footer"],#pagina-agentes .announcement-bar,#pagina-agentes .main-page-title{display: none !important;}
+#pagina-agentes [class*="custom-liquid"],#pagina-agentes [class*="custom_liquid"],#pagina-agentes [class*="template--"][class*="-padding"],#pagina-agentes #MainContent,#pagina-agentes .page-width,#pagina-agentes .gradient{padding: 0px !important; margin: 0px !important; max-width: 100% !important; width: 100% !important; background: none !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; box-shadow: none !important;}
+#pagina-agentes{background: rgb(139, 20, 38) !important;}
+#pagina-agentes{overflow-x: hidden; background: rgb(18, 10, 20) !important; margin: 0px !important;}
+#pagina-agentes .mt{background: rgb(18, 10, 20); color: rgb(243, 233, 210); font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; line-height: 1.55; text-align: center;}
+#pagina-agentes .mt *{box-sizing: border-box; color: rgb(243, 233, 210);}
+#pagina-agentes .mt .xl,#pagina-agentes .mt .lg,#pagina-agentes .mt .xl *,#pagina-agentes .mt .lg *{color: rgb(217, 180, 92);}
+#pagina-agentes .mt .gold{color: rgb(255, 107, 125) !important;}
+#pagina-agentes .mt p{margin: 0px;}
+#pagina-agentes .mt .wrap{max-width: 800px; margin: 0px auto; padding: 0px 20px;}
+#pagina-agentes .mt .sp10{height: 10px;}
+#pagina-agentes .mt .sp20{height: 20px;}
+#pagina-agentes .mt .sp30{height: 30px;}
+#pagina-agentes .mt .sp40{height: 40px;}
+#pagina-agentes .mt .xl{font-size: clamp(1.4rem, 1.2rem + 1.1vw, 2.5rem); line-height: 1.2;}
+#pagina-agentes .mt .lg{font-size: clamp(1.2rem, 1.1rem + 0.8vw, 1.85rem); line-height: 1.2;}
+#pagina-agentes .mt .narrow{max-width: 620px; margin-left: auto; margin-right: auto;}
+#pagina-agentes .mt img{width: 100%; height: auto; display: block; margin: 0px auto;}
+#pagina-agentes .mt hr{border-width: 1px medium medium; border-style: solid none none; border-color: rgb(217, 180, 92) currentcolor currentcolor; border-image: none; opacity: 0.5; margin: 20px 0px;}
+#pagina-agentes .mt-count{position: sticky; top: 0px; z-index: 9999; background: rgb(139, 20, 38); padding: 12px 15px; box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 20px; display: flex; flex-direction: column; align-items: center; gap: 6px;}
+#pagina-agentes .mt-count *{color: rgb(255, 255, 255);}
+#pagina-agentes .mt-count .lbl{font: bold 14px Arial, sans-serif; letter-spacing: 0.5px;}
+#pagina-agentes .mt-count .cards{display: inline-flex; align-items: flex-start;}
+#pagina-agentes .mt-count .g{display: inline-block; margin: 0px 2px;}
+#pagina-agentes .mt-count .c{background: rgb(255, 255, 255); font: bold 22px / 1 Arial, sans-serif; padding: 4px 10px; border-radius: 4px; margin: 0px 1px; border: 1px solid rgb(0, 0, 0); display: inline-block; color: rgb(0, 0, 0) !important;}
+#pagina-agentes .mt-count .sep{font: bold 22px / 1 Arial, sans-serif; margin: 0px 4px; padding-top: 4px;}
+#pagina-agentes .mt-count .t{display: block; font: italic 13px Arial, sans-serif; margin-top: 4px;}
+#pagina-agentes .mt .old{text-decoration: line-through; color: rgb(255, 107, 107) !important;}
+#pagina-agentes .mt-btn{display: inline-block; width: 75%; background: linear-gradient(rgb(232, 197, 106), rgb(201, 162, 74)); border-radius: 20px; font-weight: bold; padding: 14px 20px; text-decoration: none; text-transform: uppercase; box-shadow: rgba(0, 0, 0, 0.2) 6px 6px 9px; font-size: 1.05rem; color: rgb(26, 15, 8) !important;}
+#pagina-agentes .mt-btn *{color: rgb(26, 15, 8) !important;}
+#pagina-agentes .mt-btn:hover{filter: brightness(1.08);}
+#pagina-agentes .mt-promo{background: repeating-linear-gradient(90deg, rgb(110, 9, 24) 0px, rgb(165, 26, 46) 50px, rgb(110, 9, 24) 100px); padding: 3rem 1rem; font-family: "Arial Black", Impact, sans-serif; text-transform: uppercase;}
+#pagina-agentes .mt-promo *{color: rgb(255, 255, 255) !important;}
+#pagina-agentes .mt-promo .big{font-size: clamp(2.4rem, 9.2vw, 6.8rem); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em; white-space: nowrap;}
+#pagina-agentes .mt-promo .small{font-size: clamp(1.1rem, 4vw, 2.4rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; margin-top: 0.35rem;}
+#pagina-agentes .mt-depo img{box-shadow: rgba(0, 0, 0, 0.2) 6px 6px 9px; margin-bottom: 1rem;}
+@media (max-width: 768px){#pagina-agentes .mt .wrap{padding: 0px 16px;}
+#pagina-agentes .mt .full{margin-left: -16px; margin-right: -16px;}
+#pagina-agentes .mt-btn{width: 100%; font-size: 1.1rem;}
+#pagina-agentes .mt-count .c{font-size: 18px; padding: 3px 7px;}
+#pagina-agentes .mt-count .sep{font-size: 18px;}
+#pagina-agentes .mt-count .t{font-size: 11px;}}
+#pagina-agentes .mt .full{padding-top: 1.55em; padding-bottom: 1.55em;}
+#pagina-agentes .mt .book-prices{display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 12px; margin: 0px 0px 26px; font: 700 clamp(14px, 3vw, 28px) / 1.5 Arial, sans-serif; text-align: center;}
+#pagina-agentes .mt .book-prices strong{display: block; color: rgb(243, 233, 210);}
+#pagina-agentes .mt .book-prices del{display: block; color: rgb(255, 107, 107); text-decoration-thickness: 2px; margin-bottom: 6px;}
+#pagina-agentes .mt-promo .big{font-size: clamp(1.65rem, 6.4vw, 4.6rem);}
+#pagina-agentes .mt .full img{display: block; width: 100%; height: auto;}
+#pagina-agentes .mt .review-list{display: grid; gap: 18px; margin: 24px 0px; text-align: left; font-family: Arial, sans-serif;}
+#pagina-agentes .mt .review-card{background: rgb(255, 255, 255); border-radius: 12px; padding: 26px; box-shadow: rgba(0, 0, 0, 0.133) 0px 6px 20px;}
+#pagina-agentes .mt .review-card strong{display: block; color: rgb(17, 17, 17); font-size: 19px;}
+#pagina-agentes .mt .review-status{display: table; margin-top: 10px; border-radius: 30px; background: rgb(230, 244, 232); color: rgb(46, 125, 50); padding: 7px 12px; font-size: 13px;}
+#pagina-agentes .mt .review-stars{color: rgb(232, 171, 22); font-size: 29px; letter-spacing: 3px; margin: 12px 0px;}
+#pagina-agentes .mt .review-card p{color: rgb(85, 85, 85); font-size: 16px; line-height: 1.7;}
