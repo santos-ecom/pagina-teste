@@ -1,0 +1,235 @@
+<!doctype html><html lang="sv" dir="ltr"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="author" content="Sarah Jerkins"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taekwondosamlingen — Svenska</title></head><body><!-- =====================================================================
+  PÁGINA COLEÇÃO TAEKWONDO – mesma estrutura da forseniors.shop/pages/vagus-frances
+  Onde colar: Shopify > Personalizar tema > template da página >
+              seção "Liquid personalizado" (igual à página modelo).
+  TROCAR:
+   - VARIANT_ID  (3 vezes) -> ID da variante do produto (o carrinho vai direto ao checkout)
+   - IMAGEM1 (1080x1080 mockup com selo de desconto)
+   - IMAGEM2 (1024x587 os 3 livros lado a lado)
+   - IMAGEM3 (2300x1700 faixa de benefícios)
+   - IMAGEM4 (970x600 mockup dos livros abertos / páginas ilustradas)
+   - DEPO1..DEPO4 (prints de testemunhos reais)
+===================================================================== -->
+<style>
+  /* esconde cabeçalho/rodapé do tema (igual à página modelo) */
+  .shopify-section-group-header-group,.shopify-section-group-footer-group,
+  [id*="shopify-section-header"],[id*="shopify-section-footer"],
+  .announcement-bar,.main-page-title{display:none!important}
+  [class*="custom-liquid"],[class*="custom_liquid"],[class*="template--"][class*="-padding"],
+  #MainContent,.page-width,.gradient{padding:0!important;margin:0!important;max-width:100%!important;
+    width:100%!important;background:transparent!important;border:none!important;box-shadow:none!important}
+  html{background:#cd2e3a!important}
+  body{background:#f7f4ee!important;margin:0!important;overflow-x:hidden}
+
+  .mt{background:#f7f4ee;color:#111;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:1.05rem;line-height:1.55;text-align:center}
+  .mt *{box-sizing:border-box;color:#111}
+  .mt .xl,.mt .lg,.mt .xl *,.mt .lg *{color:#0b2a5b}
+  .mt .gold{color:#cd2e3a!important}
+  .mt p{margin:0}
+  .mt .wrap{max-width:800px;margin:0 auto;padding:0 20px}
+  .mt .sp10{height:10px}.mt .sp20{height:20px}.mt .sp30{height:30px}.mt .sp40{height:40px}
+  .mt .xl{font-size:clamp(1.4rem,1.2rem + 1.1vw,2.5rem);line-height:1.2}
+  .mt .lg{font-size:clamp(1.2rem,1.1rem + .8vw,1.85rem);line-height:1.2}
+  .mt .narrow{max-width:620px;margin-left:auto;margin-right:auto}
+  .mt img{width:100%;height:auto;display:block;margin:0 auto}
+  .mt hr{border:none;border-top:2px solid #cd2e3a;opacity:.35;margin:20px 0}
+
+  /* barra do contador */
+  .mt-count{position:sticky;top:0;z-index:9999;background:#cd2e3a;padding:12px 15px;
+    box-shadow:0 2px 20px rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;gap:6px}
+  .mt-count *{color:#fff}
+  .mt-count .lbl{font:bold 14px Arial,sans-serif;letter-spacing:.5px}
+  .mt-count .cards{display:inline-flex;align-items:flex-start}
+  .mt-count .g{display:inline-block;margin:0 2px}
+  .mt-count .c{background:#fff;color:#000!important;font:bold 22px Arial,sans-serif;padding:4px 10px;border-radius:4px;
+    margin:0 1px;border:1px solid #000;display:inline-block;line-height:1}
+  .mt-count .sep{font:bold 22px Arial,sans-serif;margin:0 4px;padding-top:4px;line-height:1}
+  .mt-count .t{display:block;font:italic 13px Arial,sans-serif;margin-top:4px}
+
+  /* preço e botão */
+  .mt .old{color:#cd2e3a!important;text-decoration:line-through}
+  .mt-btn{display:inline-block;width:75%;background:#0047a0;color:#fff!important;border-radius:20px;font-weight:bold;
+    padding:14px 20px;text-decoration:none;text-transform:uppercase;box-shadow:6px 6px 9px rgba(0,0,0,.2);font-size:1.05rem}
+  .mt-btn *{color:#fff!important}
+  .mt-btn:hover{filter:brightness(1.08)}
+
+  /* faixa grande de desconto */
+  .mt-promo{background:#0047a0;padding:3rem 1rem;font-family:"Arial Black",Impact,sans-serif;text-transform:uppercase}
+  .mt-promo *{color:#fff!important}
+  .mt-promo .big{font-size:clamp(2.4rem,9.2vw,6.8rem);font-weight:900;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+  .mt-promo .small{font-size:clamp(1.1rem,4vw,2.4rem);font-weight:900;line-height:.95;letter-spacing:-.02em;margin-top:.35rem}
+
+  .mt-depo img{box-shadow:6px 6px 9px rgba(0,0,0,.2);margin-bottom:1rem}
+  @media(max-width:768px){
+    .mt .wrap{padding:0 16px}
+    .mt .full{margin-left:-16px;margin-right:-16px}
+    .mt-btn{width:100%;font-size:1.1rem}
+    .mt-count .c{font-size:18px;padding:3px 7px}.mt-count .sep{font-size:18px}.mt-count .t{font-size:11px}
+  }
+</style>
+
+<style id="visual-v2">
+:root{--bg:#f5f1e8;--ink:#172333;--heading:#102840;--accent:#ba303d;--button:#153d61;--panel:#e9e1d2}
+html,body{background:var(--bg)!important}.mt{background:var(--bg);color:var(--ink)}.mt *{color:var(--ink)}.mt .xl,.mt .lg,.mt .xl *,.mt .lg *{color:var(--heading)}.mt .gold,.mt .old{color:var(--accent)!important}
+.mt .wrap{max-width:840px}.mt .xl{font-style:normal;letter-spacing:-.025em;line-height:1.25}.mt .xl em{font-style:normal}.mt p{line-height:1.65}.mt-count{background:#ba303d;padding:10px 16px;box-shadow:none}.mt-count *{color:white}.mt-count .lbl{font-size:11px;letter-spacing:1.3px}.mt-count .g:first-child,.mt-count .g:first-child+.sep{display:none}.mt-count .c{border:0;border-radius:5px;font-size:21px}.mt-btn{background:var(--button);border-radius:10px;padding:19px 24px;box-shadow:0 7px 18px #10284020;letter-spacing:.07em}.mt-promo{background:var(--heading);margin-top:35px}.mt .full{margin-top:18px;margin-bottom:28px}.mt .full img{border-radius:14px}.mt hr{border-color:var(--accent);opacity:.2;margin:32px 0}.mt-depo{background:var(--panel);padding:20px;border-radius:16px}.review{background:white;text-align:left;border-radius:12px;padding:26px;margin-bottom:16px;box-shadow:0 6px 20px #00000009}.review:last-child{margin-bottom:0}.review strong{color:#111;font-size:14px}.review p{margin-top:12px;color:#535961;font-size:15px}
+.palette{background:#fff;color:#172333;padding:12px 16px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font:12px Arial;border-bottom:1px solid #ddd}.palette strong{margin-right:6px}.palette button{font:12px Arial;border:1px solid #ccc;border-radius:99px;padding:8px 12px;background:#fff;color:#172333;cursor:pointer}.palette button[aria-pressed="true"]{border-color:#153d61;box-shadow:0 0 0 1px #153d61}.palette i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--swatch);vertical-align:-2px;margin-right:5px}
+@media(max-width:600px){.mt .xl{font-size:25px}.mt .wrap{padding:0 20px}.mt .full{margin-left:0;margin-right:0}.mt .sp40{height:28px}.mt-count{position:relative}.palette strong{width:100%;text-align:center}.review{padding:20px}.mt-depo{padding:12px}}
+</style>
+<div class="mt" data-orbita-node="n0">
+
+  <!-- CONTADOR (conta até a meia-noite: "termina hoje" é verdade) -->
+  <div class="mt-count" data-orbita-node="n1">
+    <div class="lbl" data-orbita-node="n2"><!--orbita-text:t10-->TAEKWONDOSAMLINGEN · 70 % RABATT</div>
+    <span class="cards" data-orbita-node="n3">
+      <span class="g" data-orbita-node="n4"><span class="c" id="mt_h1" data-orbita-node="n5"><!--orbita-text:t11-->0</span><span class="c" id="mt_h2" data-orbita-node="n6"><!--orbita-text:t12-->0</span><span class="t" data-orbita-node="n7"><!--orbita-text:t13-->timmar</span></span>
+      <span class="sep" data-orbita-node="n8"><!--orbita-text:t14-->:</span>
+      <span class="g" data-orbita-node="n9"><span class="c" id="mt_m1" data-orbita-node="n10"><!--orbita-text:t15-->0</span><span class="c" id="mt_m2" data-orbita-node="n11">0</span><span class="t" data-orbita-node="n12"><!--orbita-text:t17-->min</span></span>
+      <span class="sep" data-orbita-node="n13"><!--orbita-text:t18-->:</span>
+      <span class="g" data-orbita-node="n14"><span class="c" id="mt_s1" data-orbita-node="n15">0</span><span class="c" id="mt_s2" data-orbita-node="n16">0</span><span class="t" data-orbita-node="n17"><!--orbita-text:t21-->sek</span></span>
+    </span>
+  </div>
+
+  <div class="wrap" data-orbita-node="n18">
+    <div class="sp40" data-orbita-node="n19"></div>
+    <p class="xl" data-orbita-node="n20"><strong data-orbita-node="n21"><em data-orbita-node="n22"><!--orbita-text:t22-->Har du alltid velat lära dig taekwondo, men tror att du behöver ett gym, betala en hög månadsavgift eller redan vara vig för att börja?</em></strong></p>
+    <div class="sp20" data-orbita-node="n23"></div>
+    <p data-orbita-node="n24"><strong data-orbita-node="n25"><!--orbita-text:t23-->Det är aldrig för sent att börja. Du behöver inte vara vig: du behöver en tydlig vägledning.</strong></p>
+    <div class="sp20" data-orbita-node="n26"></div>
+    <p data-orbita-node="n27"><!--orbita-text:t24-->En samling  <strong data-orbita-node="n28"><!--orbita-text:t25-->steg för steg</strong><!--orbita-text:t26-->, för att lära dig taekwondo hemma, på egen hand eller tillsammans med dina barn.</p>
+    <div class="sp10" data-orbita-node="n29"></div>
+    <div class="full" data-orbita-node="n30"><img src="imagem-i0-df9b95d6db785f9c.webp" alt="Bokbox med tre böcker i Taekwondosamlingen" width="1080" height="1080" data-orbita-node="n31" data-orbita-alt="a0" data-orbita-image="i0"></div>
+
+    <!-- OFERTA 1 -->
+    <p class="xl" data-orbita-node="n32"><strong data-orbita-node="n33"><!--orbita-text:t27-->Taekwondosamlingen + 2 BONUSAR</strong></p>
+    <p class="xl" data-orbita-node="n34"><span style="color:#f1b400!important" data-orbita-node="n35"><!--orbita-text:t28-->★★★★★</span></p>
+    <p data-orbita-node="n36"><strong data-orbita-node="n37"><!--orbita-text:t29-->229 kr  </strong><span class="old" data-orbita-node="n38"><!--orbita-text:t30-->684 kr</span> <strong data-orbita-node="n39"><!--orbita-text:t31-->Spara 70 %</strong></p>
+    <div class="sp10" data-orbita-node="n40"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n41"><strong data-orbita-node="n42"><!--orbita-text:t32-->KÖP NU</strong></a>
+    <div class="sp30" data-orbita-node="n43"></div>
+    <p class="lg" data-orbita-node="n44"><strong data-orbita-node="n45"><!--orbita-text:t33-->KÖP 1  <span class="gold" data-orbita-node="n46"><!--orbita-text:t34-->FÅ 3</span></strong></p>
+    <p data-orbita-node="n47"><!--orbita-text:t35-->Under en begränsad tid får du följande:</p>
+    <div class="full" data-orbita-node="n48"><img src="imagem-i1-9e177f772723ece4.webp" alt="De 3 böckerna i Taekwondosamlingen" width="1024" height="587" data-orbita-node="n49" data-orbita-alt="a1" data-orbita-image="i1"></div><div class="book-prices" aria-label="Pris för de tre böckerna" data-orbita-node="n50" data-orbita-aria-label="a2"><div data-orbita-node="n51"><span class="book-price" data-orbita-node="n52"><!--orbita-text:t36-->229 kr</span></div><div data-orbita-node="n53"><del data-orbita-node="n54"><!--orbita-text:t37-->229 kr</del><strong data-orbita-node="n55"><!--orbita-text:t38-->GRATIS</strong></div><div data-orbita-node="n56"><del data-orbita-node="n57"><!--orbita-text:t39-->229 kr</del><strong data-orbita-node="n58"><!--orbita-text:t40-->GRATIS</strong></div></div>
+
+    <hr data-orbita-node="n59"><div class="sp20" data-orbita-node="n60"></div>
+    <p class="lg" data-orbita-node="n61"><strong data-orbita-node="n62"><em data-orbita-node="n63"><!--orbita-text:t41-->Varför verkar det här erbjudandet för bra för att vara sant?</em></strong></p>
+    <div class="sp20" data-orbita-node="n64"></div>
+    <p data-orbita-node="n65"><strong data-orbita-node="n66"><!--orbita-text:t42-->Vi förstår: tre av våra bästsäljande böcker till priset av en är en möjlighet som inte dyker upp varje dag.</strong></p>
+    <div class="sp10" data-orbita-node="n67"></div>
+    <p data-orbita-node="n68"><!--orbita-text:t43-->Förklaringen är enkel. En gång om året, vid den här tiden, anordnar vi ett särskilt evenemang för att tacka våra läsare och göra våra populäraste samlingar mer tillgängliga.</p>
+    <div class="sp10" data-orbita-node="n69"></div>
+    <p data-orbita-node="n70"><!--orbita-text:t44-->Vi sköter allt själva, från utgivning till digital leverans. Därför kan vi ta bort bokhandelns påslag och för bara  <strong data-orbita-node="n71"><!--orbita-text:t45-->229 kr</strong><!--orbita-text:t46-->  erbjuda de tre böckerna som, om de köptes separat för 229 kr styck, skulle kosta totalt  <strong data-orbita-node="n72"><!--orbita-text:t47-->684 kr</strong><!--orbita-text:t48-->.</p>
+    <div class="sp10" data-orbita-node="n73"></div>
+    <p data-orbita-node="n74"><strong data-orbita-node="n75"><!--orbita-text:t49-->När kampanjen är slut återgår priset till det ordinarie.</strong></p>
+
+    <hr data-orbita-node="n76"><div class="sp20" data-orbita-node="n77"></div>
+    <p class="lg" data-orbita-node="n78"><strong data-orbita-node="n79"><!--orbita-text:t50-->Det som nästan ingen berättar för dig</strong></p>
+    <div class="sp10" data-orbita-node="n80"></div>
+    <p data-orbita-node="n81"><!--orbita-text:t51-->Bristande rörlighet, stelhet, dålig disciplin, osäkerhet … det är svårigheter du kan arbeta med, steg för steg.</p>
+    <div class="sp10" data-orbita-node="n82"></div>
+    <p class="narrow" data-orbita-node="n83"><strong data-orbita-node="n84"><!--orbita-text:t52-->Rörelse, koncentration och ett tydligt mål kan hjälpa dig att skapa en rutin.</strong></p>
+    <div class="sp10" data-orbita-node="n85"></div>
+    <p class="narrow" data-orbita-node="n86"><!--orbita-text:t53-->Och de goda nyheterna?</p>
+    <div class="sp10" data-orbita-node="n87"></div>
+    <p class="narrow" data-orbita-node="n88"><!--orbita-text:t54-->Du behöver varken en träningsmatta, en boxningssäck eller flera lediga timmar om dagen för att komma igång.</p>
+    <div class="sp10" data-orbita-node="n89"></div>
+    <p data-orbita-node="n90"><!--orbita-text:t55-->Lösryckta videor på nätet och träning utan tydlig ordning kan göra det svårare att lära sig. Det som behövs är en  <strong data-orbita-node="n91"><!--orbita-text:t56-->tydlig väg framåt, bälte för bälte</strong><!--orbita-text:t57-->.</p>
+    <div class="sp10" data-orbita-node="n92"></div>
+    <p data-orbita-node="n93"><!--orbita-text:t58-->✅<strong data-orbita-node="n94"><!--orbita-text:t59-->  En metod för att komma igång</strong></p>
+    <div class="sp20" data-orbita-node="n95"></div>
+    <p data-orbita-node="n96"><!--orbita-text:t60-->När du lär dig  <strong data-orbita-node="n97"><!--orbita-text:t61-->rätt grunder, sparkarna i rätt ordning och ett enkelt dagligt träningsprogram</strong><!--orbita-text:t62-->, kan taekwondo hjälpa dig att utveckla rörlighet, styrka, koncentration och självförtroende.</p>
+    <div class="sp20" data-orbita-node="n98"></div>
+    <p data-orbita-node="n99"><!--orbita-text:t63-->Det var just därför samlingen med tre böcker om  <strong data-orbita-node="n100"><!--orbita-text:t64-->Taekwondo</strong><!--orbita-text:t65-->  skapades.</p>
+    <div class="sp20" data-orbita-node="n101"></div>
+    <div class="full" data-orbita-node="n102"><img src="imagem-i2-c6bda07b20e7e733.webp" alt="Träna hemma och utvecklas bälte för bälte" width="2300" height="1700" data-orbita-node="n103" data-orbita-alt="a3" data-orbita-image="i2"></div>
+
+    <div class="sp20" data-orbita-node="n104"></div>
+    <p class="xl" data-orbita-node="n105"><!--orbita-text:t66-->⭐  <strong data-orbita-node="n106"><!--orbita-text:t67-->Det här ingår  <span class="gold" data-orbita-node="n107"><!--orbita-text:t68-->i den här samlingen</span></strong></p>
+    <div class="sp20" data-orbita-node="n108"></div>
+    <p class="narrow" data-orbita-node="n109"><!--orbita-text:t69-->Det är inte teori. Det är ett  <strong data-orbita-node="n110"><!--orbita-text:t70-->tydligt förklarat steg-för-steg-system</strong><!--orbita-text:t71--> för att träna hemma och göra framsteg på bara några minuter om dagen.</p>
+    <div class="sp20" data-orbita-node="n111"></div>
+    <p class="narrow" data-orbita-node="n112"><strong data-orbita-node="n113"><!--orbita-text:t72-->Samlingen med 3 böcker innehåller:</strong></p>
+    <div class="sp20" data-orbita-node="n114"></div>
+    <p class="narrow" data-orbita-node="n115"><!--orbita-text:t73-->✅  <strong data-orbita-node="n116"><!--orbita-text:t74-->Taekwondo: Grunderna</strong><!--orbita-text:t75-->  – grunder, gardställningar, slagtekniker, blockeringar och betydelsen av varje bälte, från första början</p>
+    <div class="sp20" data-orbita-node="n117"></div>
+    <p class="narrow" data-orbita-node="n118"><!--orbita-text:t76-->✅  <strong data-orbita-node="n119"><!--orbita-text:t77-->Taekwondo: Sparkarna</strong><!--orbita-text:t78-->  – från frontspark till snurrspark, varje rörelse i en detaljerad sekvens, samt rörlighetsövningar</p>
+    <div class="sp20" data-orbita-node="n120"></div>
+    <p class="narrow" data-orbita-node="n121"><!--orbita-text:t79-->✅  <strong data-orbita-node="n122"><!--orbita-text:t80-->Taekwondo: Poomsae och hemmaträning</strong><!--orbita-text:t81-->  – formerna steg för steg och ett 30-dagarsprogram utan utrustning</p>
+    <div class="sp20" data-orbita-node="n123"></div>
+    <p class="narrow" data-orbita-node="n124"><!--orbita-text:t82-->✅ Enkla träningspass på  <strong data-orbita-node="n125"><!--orbita-text:t83-->15 minuter om dagen</strong></p>
+    <div class="sp20" data-orbita-node="n126"></div>
+    <p class="narrow" data-orbita-node="n127"><!--orbita-text:t84-->✅ Perfekt för  <strong data-orbita-node="n128"><!--orbita-text:t85-->vuxna och barn</strong><!--orbita-text:t86-->  att träna tillsammans</p>
+    <div class="sp20" data-orbita-node="n129"></div>
+    <p class="narrow" data-orbita-node="n130"><!--orbita-text:t87-->✅  <strong data-orbita-node="n131"><!--orbita-text:t88-->Steg-för-steg-förklaringar</strong><!--orbita-text:t89-->  av varje rörelse</p>
+    <div class="sp20" data-orbita-node="n132"></div>
+    <p class="narrow" data-orbita-node="n133"><!--orbita-text:t90-->✅  <strong data-orbita-node="n134"><!--orbita-text:t91-->En metod du kan använda var som helst</strong><!--orbita-text:t92-->, med bara din egen kropp</p>
+    <div class="sp40" data-orbita-node="n135"></div>
+    <div class="full" data-orbita-node="n136"><img src="imagem-i3-79ec062de962691b.webp" alt="Sidor ur Taekwondosamlingen" width="970" height="600" data-orbita-node="n137" data-orbita-alt="a4" data-orbita-image="i3"></div>
+  </div>
+
+  <!-- FAIXA GRANDE DE DESCONTO -->
+  <div class="mt-promo" data-orbita-node="n138">
+    <div class="big" data-orbita-node="n139"><!--orbita-text:t93-->70 % RABATT</div>
+    <div class="small" data-orbita-node="n140"><!--orbita-text:t94-->SLUTAR IDAG ↓</div>
+  </div>
+
+  <div class="wrap" data-orbita-node="n141">
+    <div class="full" data-orbita-node="n142"><img src="imagem-i0-df9b95d6db785f9c.webp" alt="Bokbox med tre böcker i Taekwondosamlingen" width="1080" height="1080" data-orbita-node="n143" data-orbita-alt="a5" data-orbita-image="i0"></div>
+
+    <!-- OFERTA 2 -->
+    <p class="xl" data-orbita-node="n144"><strong data-orbita-node="n145"><!--orbita-text:t95-->Taekwondosamlingen + 2 BONUSAR</strong></p>
+    <p class="xl" data-orbita-node="n146"><span style="color:#f1b400!important" data-orbita-node="n147"><!--orbita-text:t96-->★★★★★</span></p>
+    <p data-orbita-node="n148"><strong data-orbita-node="n149"><!--orbita-text:t97-->229 kr  </strong><span class="old" data-orbita-node="n150"><!--orbita-text:t98-->684 kr</span> <strong data-orbita-node="n151"><!--orbita-text:t99-->Spara 70 %</strong></p>
+    <div class="sp10" data-orbita-node="n152"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n153"><strong data-orbita-node="n154"><!--orbita-text:t100-->KÖP NU</strong></a>
+    <div class="sp30" data-orbita-node="n155"></div>
+
+    <p class="narrow" data-orbita-node="n156"><!--orbita-text:t101-->Nu kan du få  <strong data-orbita-node="n157"><!--orbita-text:t102-->hela samlingen med 3 taekwondoböcker</strong><!--orbita-text:t103-->  med  <strong data-orbita-node="n158"><!--orbita-text:t104-->70 % rabatt</strong><!--orbita-text:t105-->.</p>
+    <div class="sp20" data-orbita-node="n159"></div>
+    <p class="narrow" data-orbita-node="n160"><!--orbita-text:t106-->👉   <strong data-orbita-node="n161"><!--orbita-text:t107-->Om du vill utveckla smidighet, styrka och disciplin utan att betala för ett gymkort…</strong></p>
+    <div class="sp20" data-orbita-node="n162"></div>
+    <p class="narrow" data-orbita-node="n163"><!--orbita-text:t108-->👉   <strong data-orbita-node="n164"><!--orbita-text:t109-->Om du letar efter en aktivitet att utöva tillsammans med dina barn…</strong></p>
+    <div class="sp20" data-orbita-node="n165"></div>
+    <p class="narrow" data-orbita-node="n166"><!--orbita-text:t110-->👉   <strong data-orbita-node="n167"><!--orbita-text:t111-->Om du söker en praktisk metod som är lätt att följa…</strong></p>
+    <div class="sp20" data-orbita-node="n168"></div>
+    <p class="narrow" data-orbita-node="n169"><strong data-orbita-node="n170"><!--orbita-text:t112-->Det här är precis vad du har letat efter.</strong></p>
+    <div class="sp20" data-orbita-node="n171"></div>
+    <p class="narrow" data-orbita-node="n172"><!--orbita-text:t113-->Omedelbar digital tillgång när betalningen har bekräftats. Du kan ladda ner böckerna på bekräftelsesidan och får även ett mejl med länken till filerna.</p>
+    <div class="sp20" data-orbita-node="n173"></div>
+    <hr data-orbita-node="n174"><div class="sp20" data-orbita-node="n175"></div>
+    <p class="lg" data-orbita-node="n176"><strong data-orbita-node="n177"><!--orbita-text:t114-->Varför vänta?</strong></p>
+    <div class="sp10" data-orbita-node="n178"></div>
+    <p data-orbita-node="n179"><strong data-orbita-node="n180"><!--orbita-text:t115-->👉 Ditt första träningspass kan bli redan i kväll, i ditt vardagsrum.</strong></p>
+    <div class="sp30" data-orbita-node="n181"></div>
+    <hr data-orbita-node="n182"><div class="sp30" data-orbita-node="n183"></div>
+    <p data-orbita-node="n184"><strong data-orbita-node="n185"><em data-orbita-node="n186"><strong data-orbita-node="n187"><!--orbita-text:t116-->Beställ nu  </strong><!--orbita-text:t117-->och spara 70 % innan erbjudandet tar slut.</em></strong></p>
+    <div class="sp20" data-orbita-node="n188"></div>
+    <a class="mt-btn" href="_source/cart/VARIANT_ID:1?currency=EUR" data-orbita-node="n189"><strong data-orbita-node="n190"><!--orbita-text:t118-->KÖP NU</strong></a>
+    <div class="sp40" data-orbita-node="n191"></div>
+
+    <!-- DEPOIMENTOS: usar só prints REAIS de clientes -->
+    <p class="lg" data-orbita-node="n192"><em data-orbita-node="n193"><!--orbita-text:t119-->Se vad andra säger om oss:</em></p>
+    <div class="sp20" data-orbita-node="n194"></div>
+<div class="mt-depo" data-orbita-node="n195"><article class="review" data-orbita-node="n196"><strong data-orbita-node="n197"><!--orbita-text:t120-->DANIEL MITCHELL</strong><span class="review-status" data-orbita-node="n198"><span aria-hidden="true" data-orbita-node="n199"><!--orbita-text:t121-->✓</span><!--orbita-text:t122-->  Verifierad köpare</span><div class="review-rating" aria-label="5 av 5 stjärnor" data-orbita-node="n200" data-orbita-aria-label="a6"><!--orbita-text:t123-->★★★★★</div><p data-orbita-node="n201"><!--orbita-text:t124-->Jag tyckte mycket om förklaringarna och illustrationerna. Rörelserna och teknikerna presenteras tydligt, vilket underlättar inlärningen.</p></article><article class="review" data-orbita-node="n202"><strong data-orbita-node="n203"><!--orbita-text:t125-->MICHAEL ROBINSON</strong><span class="review-status" data-orbita-node="n204"><span aria-hidden="true" data-orbita-node="n205"><!--orbita-text:t126-->✓</span><!--orbita-text:t127-->  Verifierad köpare</span><div class="review-rating" aria-label="5 av 5 stjärnor" data-orbita-node="n206" data-orbita-aria-label="a7"><!--orbita-text:t128-->★★★★★</div><p data-orbita-node="n207"><!--orbita-text:t129-->Jag har alltid velat lära mig taekwondo, men visste inte var jag skulle börja. Det här materialet är utmärkt för att lära känna grunderna i kampsporten.</p></article><article class="review" data-orbita-node="n208"><strong data-orbita-node="n209"><!--orbita-text:t130-->JENNIFER WILSON</strong><span class="review-status" data-orbita-node="n210"><span aria-hidden="true" data-orbita-node="n211"><!--orbita-text:t131-->✓</span><!--orbita-text:t132-->  Comprador verificado</span><div class="review-rating" aria-label="5 de 5 estrelas" data-orbita-node="n212" data-orbita-aria-label="a8"><!--orbita-text:t133-->★★★★★</div><p data-orbita-node="n213"><!--orbita-text:t134-->Comprei para o meu filho, que adora artes marciais, e acabei por me interessar também. O conteúdo é muito didático e fácil de acompanhar.</p></article><article class="review" data-orbita-node="n214"><strong data-orbita-node="n215"><!--orbita-text:t135-->ROBERT TAYLOR</strong><span class="review-status" data-orbita-node="n216"><span aria-hidden="true" data-orbita-node="n217"><!--orbita-text:t136-->✓</span><!--orbita-text:t137-->  Comprador verificado</span><div class="review-rating" aria-label="5 de 5 estrelas" data-orbita-node="n218" data-orbita-aria-label="a9"><!--orbita-text:t138-->★★★★★</div><p data-orbita-node="n219"><!--orbita-text:t139-->Gostei especialmente das explicações sobre os pontapés, as posturas e as técnicas de defesa. Um material muito completo e bem organizado.</p></article></div>
+    <div class="sp20" data-orbita-node="n220"></div>
+    <div class="sp40" data-orbita-node="n221"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function p(n){n=Math.max(0,Math.floor(n));return n<10?"0"+n:""+n}
+  function s(id,v){var e=document.getElementById(id);if(e)e.textContent=v}
+  var deadline=Date.now()+5*60*1000;
+  function tick(){
+    var now=Date.now();
+    var r=Math.max(0,Math.floor((deadline-now)/1000));
+    var h=p(r/3600),m=p((r%3600)/60),sc=p(r%60);
+    s("mt_h1",h[0]);s("mt_h2",h[1]);s("mt_m1",m[0]);s("mt_m2",m[1]);s("mt_s1",sc[0]);s("mt_s2",sc[1]);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+<style id="reviews-reference">
+.mt-depo{background:var(--panel);padding:20px 0;border-radius:0;display:flex;flex-direction:column;gap:16px}.review{background:#fff;border-radius:9px;box-shadow:0 8px 18px #6e45171a;padding:22px 20px;margin:0;text-align:left}.review strong{display:block;font-size:18px;line-height:1.3;color:#111;font-weight:800}.review-status{display:inline-block;margin-top:8px;background:#e5f3e7;color:#2e7d32!important;border-radius:999px;padding:4px 11px;font-size:13px;line-height:1.5}.review-rating{color:#e6a52c!important;font-size:26px;letter-spacing:2px;line-height:1.3;margin-top:10px}.review p{font-size:17px;color:#4d4d4d;line-height:1.7;margin:16px 0 0}.mt .wrap:has(.mt-depo){padding-bottom:20px}
+</style><style>.mt-promo .big{white-space:normal;font-size:clamp(2rem,7vw,4.5rem);line-height:1.05}</style><style id="final-adjustments">.mt-depo{background:transparent!important;padding:0;gap:16px}.review{box-shadow:none!important}.book-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:-6px 0 38px;text-align:center;align-items:start}.book-prices .book-price{font-size:clamp(22px,5vw,38px);font-weight:850;color:var(--heading)}.book-prices del{display:block;color:#ba303d;font-size:clamp(18px,4vw,31px);font-weight:800;text-decoration-thickness:3px}.book-prices strong{display:block;font-size:clamp(20px,4.5vw,34px);color:var(--heading);font-weight:900;line-height:1.3}</style><script src="orbita-live.js?v=862"></script></body></html>

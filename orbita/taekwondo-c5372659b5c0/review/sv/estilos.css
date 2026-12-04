@@ -1,0 +1,94 @@
+#pagina-agentes .shopify-section-group-header-group,#pagina-agentes .shopify-section-group-footer-group,#pagina-agentes [id*="shopify-section-header"],#pagina-agentes [id*="shopify-section-footer"],#pagina-agentes .announcement-bar,#pagina-agentes .main-page-title{display: none !important;}
+#pagina-agentes [class*="custom-liquid"],#pagina-agentes [class*="custom_liquid"],#pagina-agentes [class*="template--"][class*="-padding"],#pagina-agentes #MainContent,#pagina-agentes .page-width,#pagina-agentes .gradient{padding: 0px !important; margin: 0px !important; max-width: 100% !important; width: 100% !important; background: none !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; box-shadow: none !important;}
+#pagina-agentes{background: rgb(205, 46, 58) !important;}
+#pagina-agentes{overflow-x: hidden; background: rgb(247, 244, 238) !important; margin: 0px !important;}
+#pagina-agentes .mt{background: rgb(247, 244, 238); color: rgb(17, 17, 17); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 1.05rem; line-height: 1.55; text-align: center;}
+#pagina-agentes .mt *{box-sizing: border-box; color: rgb(17, 17, 17);}
+#pagina-agentes .mt .xl,#pagina-agentes .mt .lg,#pagina-agentes .mt .xl *,#pagina-agentes .mt .lg *{color: rgb(11, 42, 91);}
+#pagina-agentes .mt .gold{color: rgb(205, 46, 58) !important;}
+#pagina-agentes .mt p{margin: 0px;}
+#pagina-agentes .mt .wrap{max-width: 800px; margin: 0px auto; padding: 0px 20px;}
+#pagina-agentes .mt .sp10{height: 10px;}
+#pagina-agentes .mt .sp20{height: 20px;}
+#pagina-agentes .mt .sp30{height: 30px;}
+#pagina-agentes .mt .sp40{height: 40px;}
+#pagina-agentes .mt .xl{font-size: clamp(1.4rem, 1.2rem + 1.1vw, 2.5rem); line-height: 1.2;}
+#pagina-agentes .mt .lg{font-size: clamp(1.2rem, 1.1rem + 0.8vw, 1.85rem); line-height: 1.2;}
+#pagina-agentes .mt .narrow{max-width: 620px; margin-left: auto; margin-right: auto;}
+#pagina-agentes .mt img{width: 100%; height: auto; display: block; margin: 0px auto;}
+#pagina-agentes .mt hr{border-width: 2px medium medium; border-style: solid none none; border-color: rgb(205, 46, 58) currentcolor currentcolor; border-image: none; opacity: 0.35; margin: 20px 0px;}
+#pagina-agentes .mt-count{position: sticky; top: 0px; z-index: 9999; background: rgb(205, 46, 58); padding: 12px 15px; box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 20px; display: flex; flex-direction: column; align-items: center; gap: 6px;}
+#pagina-agentes .mt-count *{color: rgb(255, 255, 255);}
+#pagina-agentes .mt-count .lbl{font: bold 14px Arial, sans-serif; letter-spacing: 0.5px;}
+#pagina-agentes .mt-count .cards{display: inline-flex; align-items: flex-start;}
+#pagina-agentes .mt-count .g{display: inline-block; margin: 0px 2px;}
+#pagina-agentes .mt-count .c{background: rgb(255, 255, 255); font: bold 22px / 1 Arial, sans-serif; padding: 4px 10px; border-radius: 4px; margin: 0px 1px; border: 1px solid rgb(0, 0, 0); display: inline-block; color: rgb(0, 0, 0) !important;}
+#pagina-agentes .mt-count .sep{font: bold 22px / 1 Arial, sans-serif; margin: 0px 4px; padding-top: 4px;}
+#pagina-agentes .mt-count .t{display: block; font: italic 13px Arial, sans-serif; margin-top: 4px;}
+#pagina-agentes .mt .old{text-decoration: line-through; color: rgb(205, 46, 58) !important;}
+#pagina-agentes .mt-btn{display: inline-block; width: 75%; background: rgb(0, 71, 160); border-radius: 20px; font-weight: bold; padding: 14px 20px; text-decoration: none; text-transform: uppercase; box-shadow: rgba(0, 0, 0, 0.2) 6px 6px 9px; font-size: 1.05rem; color: rgb(255, 255, 255) !important;}
+#pagina-agentes .mt-btn *{color: rgb(255, 255, 255) !important;}
+#pagina-agentes .mt-btn:hover{filter: brightness(1.08);}
+#pagina-agentes .mt-promo{background: rgb(0, 71, 160); padding: 3rem 1rem; font-family: "Arial Black", Impact, sans-serif; text-transform: uppercase;}
+#pagina-agentes .mt-promo *{color: rgb(255, 255, 255) !important;}
+#pagina-agentes .mt-promo .big{font-size: clamp(2.4rem, 9.2vw, 6.8rem); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em; white-space: nowrap;}
+#pagina-agentes .mt-promo .small{font-size: clamp(1.1rem, 4vw, 2.4rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; margin-top: 0.35rem;}
+#pagina-agentes .mt-depo img{box-shadow: rgba(0, 0, 0, 0.2) 6px 6px 9px; margin-bottom: 1rem;}
+@media (max-width: 768px){#pagina-agentes .mt .wrap{padding: 0px 16px;}
+#pagina-agentes .mt .full{margin-left: -16px; margin-right: -16px;}
+#pagina-agentes .mt-btn{width: 100%; font-size: 1.1rem;}
+#pagina-agentes .mt-count .c{font-size: 18px; padding: 3px 7px;}
+#pagina-agentes .mt-count .sep{font-size: 18px;}
+#pagina-agentes .mt-count .t{font-size: 11px;}}
+#pagina-agentes{--bg: #f5f1e8; --ink: #172333; --heading: #102840; --accent: #ba303d; --button: #153d61; --panel: #e9e1d2;}
+#pagina-agentes,#pagina-agentes{background: var(--bg) !important;}
+#pagina-agentes .mt{background: var(--bg); color: var(--ink);}
+#pagina-agentes .mt *{color: var(--ink);}
+#pagina-agentes .mt .xl,#pagina-agentes .mt .lg,#pagina-agentes .mt .xl *,#pagina-agentes .mt .lg *{color: var(--heading);}
+#pagina-agentes .mt .gold,#pagina-agentes .mt .old{color: var(--accent) !important;}
+#pagina-agentes .mt .wrap{max-width: 840px;}
+#pagina-agentes .mt .xl{font-style: normal; letter-spacing: -0.025em; line-height: 1.25;}
+#pagina-agentes .mt .xl em{font-style: normal;}
+#pagina-agentes .mt p{line-height: 1.65;}
+#pagina-agentes .mt-count{background: rgb(186, 48, 61); padding: 10px 16px; box-shadow: none;}
+#pagina-agentes .mt-count *{color: white;}
+#pagina-agentes .mt-count .lbl{font-size: 11px; letter-spacing: 1.3px;}
+#pagina-agentes .mt-count .g:first-child,#pagina-agentes .mt-count .g:first-child + .sep{display: none;}
+#pagina-agentes .mt-count .c{border: 0px; border-radius: 5px; font-size: 21px;}
+#pagina-agentes .mt-btn{background: var(--button); border-radius: 10px; padding: 19px 24px; box-shadow: rgba(16, 40, 64, 0.125) 0px 7px 18px; letter-spacing: 0.07em;}
+#pagina-agentes .mt-promo{background: var(--heading); margin-top: 35px;}
+#pagina-agentes .mt .full{margin-top: 18px; margin-bottom: 28px;}
+#pagina-agentes .mt .full img{border-radius: 14px;}
+#pagina-agentes .mt hr{border-color: var(--accent); opacity: 0.2; margin: 32px 0px;}
+#pagina-agentes .mt-depo{background: var(--panel); padding: 20px; border-radius: 16px;}
+#pagina-agentes .review{background: white; text-align: left; border-radius: 12px; padding: 26px; margin-bottom: 16px; box-shadow: rgba(0, 0, 0, 0.035) 0px 6px 20px;}
+#pagina-agentes .review:last-child{margin-bottom: 0px;}
+#pagina-agentes .review strong{color: rgb(17, 17, 17); font-size: 14px;}
+#pagina-agentes .review p{margin-top: 12px; color: rgb(83, 89, 97); font-size: 15px;}
+#pagina-agentes .palette{background: rgb(255, 255, 255); color: rgb(23, 35, 51); padding: 12px 16px; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; font: 12px Arial; border-bottom: 1px solid rgb(221, 221, 221);}
+#pagina-agentes .palette strong{margin-right: 6px;}
+#pagina-agentes .palette button{font: 12px Arial; border: 1px solid rgb(204, 204, 204); border-radius: 99px; padding: 8px 12px; background: rgb(255, 255, 255); color: rgb(23, 35, 51); cursor: pointer;}
+#pagina-agentes .palette button[aria-pressed="true"]{border-color: rgb(21, 61, 97); box-shadow: rgb(21, 61, 97) 0px 0px 0px 1px;}
+#pagina-agentes .palette i{display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--swatch); vertical-align: -2px; margin-right: 5px;}
+@media (max-width: 600px){#pagina-agentes .mt .xl{font-size: 25px;}
+#pagina-agentes .mt .wrap{padding: 0px 20px;}
+#pagina-agentes .mt .full{margin-left: 0px; margin-right: 0px;}
+#pagina-agentes .mt .sp40{height: 28px;}
+#pagina-agentes .mt-count{position: relative;}
+#pagina-agentes .palette strong{width: 100%; text-align: center;}
+#pagina-agentes .review{padding: 20px;}
+#pagina-agentes .mt-depo{padding: 12px;}}
+#pagina-agentes .mt-depo{background: var(--panel); padding: 20px 0px; border-radius: 0px; display: flex; flex-direction: column; gap: 16px;}
+#pagina-agentes .review{background: rgb(255, 255, 255); border-radius: 9px; box-shadow: rgba(110, 69, 23, 0.1) 0px 8px 18px; padding: 22px 20px; margin: 0px; text-align: left;}
+#pagina-agentes .review strong{display: block; font-size: 18px; line-height: 1.3; color: rgb(17, 17, 17); font-weight: 800;}
+#pagina-agentes .review-status{display: inline-block; margin-top: 8px; background: rgb(229, 243, 231); border-radius: 999px; padding: 4px 11px; font-size: 13px; line-height: 1.5; color: rgb(46, 125, 50) !important;}
+#pagina-agentes .review-rating{font-size: 26px; letter-spacing: 2px; line-height: 1.3; margin-top: 10px; color: rgb(230, 165, 44) !important;}
+#pagina-agentes .review p{font-size: 17px; color: rgb(77, 77, 77); line-height: 1.7; margin: 16px 0px 0px;}
+#pagina-agentes .mt .wrap:has(.mt-depo){padding-bottom: 20px;}
+#pagina-agentes .mt-promo .big{white-space: normal; font-size: clamp(2rem, 7vw, 4.5rem); line-height: 1.05;}
+#pagina-agentes .mt-depo{padding: 0px; gap: 16px; background: none !important;}
+#pagina-agentes .review{box-shadow: none !important;}
+#pagina-agentes .book-prices{display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 12px; margin: -6px 0px 38px; text-align: center; align-items: start;}
+#pagina-agentes .book-prices .book-price{font-size: clamp(22px, 5vw, 38px); font-weight: 850; color: var(--heading);}
+#pagina-agentes .book-prices del{display: block; color: rgb(186, 48, 61); font-size: clamp(18px, 4vw, 31px); font-weight: 800; text-decoration-thickness: 3px;}
+#pagina-agentes .book-prices strong{display: block; font-size: clamp(20px, 4.5vw, 34px); color: var(--heading); font-weight: 900; line-height: 1.3;}
