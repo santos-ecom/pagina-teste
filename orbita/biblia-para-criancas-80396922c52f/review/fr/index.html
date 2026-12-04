@@ -231,4 +231,4 @@
       reviews.forEach(function(review){var card=template.content.cloneNode(true);card.querySelector('.biblia-review-name').textContent=review.name;card.querySelector('.biblia-review-text').textContent=review.text;if(review.preview){card.querySelector('.biblia-review-verified').textContent='Compra verificada · modelo';card.querySelector('.biblia-review-stars').setAttribute('aria-label','Modelo visual: cinco estrelas');}else{if(!review.verified)card.querySelector('.biblia-review-verified').remove();var rating=Number(review.rating);if(rating>=1&&rating<=5){card.querySelector('.biblia-review-stars').textContent='★'.repeat(rating)+'☆'.repeat(5-rating);}else{card.querySelector('.biblia-review-stars').remove();}}container.appendChild(card);});
       if(reviews.length){container.hidden=false;document.getElementById('biblia-reviews-heading').hidden=false;}
     })();
-    </script><script src="orbita-live.js?v=834"></script></body></html>
+    </script><script src="orbita-live.js?v=847"></script></body></html>
