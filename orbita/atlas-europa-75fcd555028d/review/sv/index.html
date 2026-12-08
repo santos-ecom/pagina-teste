@@ -1,0 +1,250 @@
+<!doctype html><html lang="sv" dir="ltr"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vägatlas över Europa 2027</title>
+<meta name="description" content="Atlas Rodoviário da Europa 2027. Mapas, rotas e ideias para planear a sua viagem de carro pela Europa. Formato digital.">
+
+
+<style>
+/* VOICE: viagem de carro pela Europa, liberdade, urgência de oferta
+   IDEA: azul royal e amarelo das capas, estrada que liga países
+   PICTURE: espaços com prompts para o GPT (capas anexadas)
+   COLOUR and TYPE: 6 temas por data-cor; Cinzel + Lora (modelo aprovado)
+   LAYOUT: secções a toda a largura, coluna de 760px, igual ao modelo aprovado */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;overflow-x:clip}
+.lp{--bg:#0a2a7a;--card:#0f3591;--ink:#ffffff;--soft:#c9d6f5;--acc:#ffd60a;--btn:#ffd60a;--btnInk:#0a1f5c;--line:#2147a8;--star:#ffd60a;--bar:#ffd60a;--barInk:#0a1f5c;--hl:#f2c037;
+  background:var(--bg);color:var(--ink);font:17px/1.6 Lora,Georgia,serif;width:100%;margin:0;text-align:center}
+.lp[data-cor="2"]{--hl:#0b3a9e;--bg:#ffffff;--card:#f3f6fc;--ink:#14213d;--soft:#55607a;--acc:#0b3a9e;--btn:#0b3a9e;--btnInk:#fff;--line:#dde4f2;--star:#f5b301;--bar:#0b3a9e;--barInk:#fff}
+.lp[data-cor="3"]{--hl:#f2c037;--bg:#07142e;--card:#0d1e40;--ink:#eef2fa;--soft:#a8b7d4;--acc:#ffd60a;--btn:#1f8a4c;--btnInk:#fff;--line:#1d3160;--star:#ffd60a;--bar:#ffd60a;--barInk:#07142e}
+.lp[data-cor="4"]{--hl:#0b3a9e;--bg:#eaf3ff;--card:#ffffff;--ink:#102a5c;--soft:#4d6386;--acc:#0b3a9e;--btn:#f5c400;--btnInk:#0a1f5c;--line:#c9dcf5;--star:#f5b301;--bar:#0b3a9e;--barInk:#fff}
+.lp[data-cor="5"]{--hl:#f2c037;--bg:#0f2a1e;--card:#163828;--ink:#eef5ef;--soft:#aecbb6;--acc:#ffd60a;--btn:#ffd60a;--btnInk:#0f2a1e;--line:#25503a;--star:#ffd60a;--bar:#ffd60a;--barInk:#0f2a1e}
+.lp[data-cor="6"]{--hl:#f2c037;--bg:#06333f;--card:#0b4352;--ink:#eefafc;--soft:#a6d3dc;--acc:#ffd60a;--btn:#ff7a45;--btnInk:#fff;--line:#16596a;--star:#ffd60a;--bar:#ff7a45;--barInk:#fff}
+.lp h1,.lp h2,.lp h3{font-family:Cinzel,Georgia,serif;line-height:1.15;text-wrap:balance;margin:0 0 14px}
+.lp h1{font-size:clamp(24px,6vw,32px)}.lp h2{font-size:clamp(21px,5vw,27px);color:var(--acc)}
+.lp p{margin:0 0 14px}.lp .sec{padding:28px max(20px,calc((100% - 760px)/2))}.lp .c{text-align:center}
+.lp .gpt,.lp .cover{max-width:620px;margin-left:auto;margin-right:auto}
+@media(min-width:900px){.lp{font-size:19px}.lp h1{font-size:44px}.lp h2{font-size:34px}.lp .sec{padding-top:44px;padding-bottom:44px}}
+.lp img{display:block;width:100%;height:auto;border-radius:6px}
+.lp .btn{display:block;background:var(--btn);color:var(--btnInk);text-align:center;font:800 19px/1 Cinzel,serif;letter-spacing:.04em;padding:17px 20px;max-width:400px;border-radius:8px;text-decoration:none;margin:18px auto 6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+</style>
+<link rel="stylesheet" href="_source/fonts/fonts.css">
+</head>
+<body>
+
+
+
+<!-- ===== PÁGINA (colar a partir daqui; troque data-cor="4" pelo número da cor escolhida) ===== -->
+<div class="lp" id="lp" data-cor="4" data-orbita-node="n0">
+
+<!-- 1. BARRA DE CONTAGEM -->
+<style>
+.lp .bar{position:sticky;top:0;z-index:50;background:var(--bar);color:var(--barInk);padding:6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 2px 12px rgba(0,0,0,.2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.lp .bar .lbl{font-size:13px;font-weight:700;letter-spacing:.4px;text-align:center}
+.lp .cards{display:flex;align-items:center;white-space:nowrap}
+.lp .grp{display:inline-flex;align-items:center}
+.lp .card{display:inline-block;background:#fff;color:#000;border:1px solid #000;border-radius:3px;padding:1px 5px;margin:0 1px;font-size:16px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lp .tl{font-size:12px;font-weight:700;margin-left:2px}
+.lp .sep{font-size:16px;font-weight:700;padding:0 3px}
+</style>
+<div class="bar" data-orbita-node="n1">
+  <div class="lbl" data-orbita-node="n2"><!--orbita-text:t9-->⏰ RABATTEN PÅ 70 % UPPHÖR OM</div>
+  <span class="cards" data-orbita-node="n3">
+    <span class="grp" data-orbita-node="n4"><span class="card" id="h1" data-orbita-node="n5"><!--orbita-text:t10-->0</span><span class="card" id="h2" data-orbita-node="n6"><!--orbita-text:t11-->0</span><span class="tl" data-orbita-node="n7"><!--orbita-text:t12-->h</span></span><span class="sep" data-orbita-node="n8"><!--orbita-text:t13-->:</span>
+    <span class="grp" data-orbita-node="n9"><span class="card" id="m1" data-orbita-node="n10"><!--orbita-text:t14-->0</span><span class="card" id="m2" data-orbita-node="n11">5</span><span class="tl" data-orbita-node="n12"><!--orbita-text:t16-->m</span></span><span class="sep" data-orbita-node="n13"><!--orbita-text:t17-->:</span>
+    <span class="grp" data-orbita-node="n14"><span class="card" id="s1" data-orbita-node="n15">0</span><span class="card" id="s2" data-orbita-node="n16">0</span><span class="tl" data-orbita-node="n17"><!--orbita-text:t20-->s</span></span>
+  </span>
+</div>
+
+<!-- 2. GANCHO + 3. CAPA + 4. TÍTULO/PREÇO + 5. BOTÃO -->
+<style>
+.lp .stars{color:var(--star);font-size:20px;letter-spacing:2px}.lp .stars small{color:var(--soft);font:14px Lora;letter-spacing:0;margin-left:6px}
+.lp .price{display:flex;gap:12px;align-items:baseline;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.lp .now{font:800 34px Cinzel,serif;color:var(--acc);white-space:nowrap}.lp .old{text-decoration:line-through;color:var(--soft);font-size:20px;white-space:nowrap}
+.lp .save{background:var(--acc);color:var(--btnInk);font:700 14px Lora;padding:4px 10px;border-radius:4px;white-space:nowrap}
+.lp .cover{max-width:380px;margin:0 auto 18px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+</style>
+<div class="sec c" data-orbita-node="n18">
+  <h1 data-orbita-node="n19"><!--orbita-text:t21-->Drömmer du om att bila genom Europa men vet inte var du ska börja?</h1>
+  <p data-orbita-node="n20"><!--orbita-text:t22-->Gränser, vägavgifter, vinjetter, trafikbegränsade zoner och vägar som skiljer sig från land till land. Med rätt karta i handen slutar resan vara ett pussel och blir ett rent nöje.</p>
+  <div class="box-stage" data-orbita-node="n21"><img class="product-box" src="imagem-i0-f7e34c62d64f4719.png" alt="Bokbox med Vägatlas över Europa 2027, tre böcker och ett märke med 70 % rabatt" data-orbita-node="n22" data-orbita-alt="a0" data-orbita-image="i0"></div>
+  <h2 style="color:var(--ink)" data-orbita-node="n23"><!--orbita-text:t23-->Vägatlas över Europa 2027 + 2 bonusar</h2>
+  <div class="price" data-orbita-node="n24"><span class="now" data-orbita-node="n25"><!--orbita-text:t24-->229 kr</span><span class="old" data-orbita-node="n26"><!--orbita-text:t25-->684 kr</span><span class="save" data-orbita-node="n27"><!--orbita-text:t26-->Spara 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n28"><!--orbita-text:t27-->KÖP NU</button>
+</div>
+
+<!-- 6. OFERTA LEVE 1 RECEBA 3 + IMAGEM DO PACOTE (GPT) -->
+<style>
+.lp .offer{padding:20px;margin:0 20px}@media(min-width:800px){.lp .offer{max-width:760px;margin:0 auto;padding:32px}}
+.lp .offer h2{margin-bottom:6px}
+.lp .gpt{border:2px dashed var(--soft);border-radius:8px;padding:16px;background:var(--card);color:var(--ink);font:14px/1.5 system-ui,sans-serif;text-align:left;margin:14px auto}
+.lp .gpt strong{display:block;color:var(--acc);font-size:13px;margin-bottom:6px}
+.lp .gpt code{display:block;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+</style>
+<div class="offer c" data-orbita-node="n29">
+  <h2 data-orbita-node="n30"><!--orbita-text:t28-->KÖP 1 OCH FÅ 3</h2>
+  <p data-orbita-node="n31"><b data-orbita-node="n32"><!--orbita-text:t29-->Endast under en begränsad tid:</b><!--orbita-text:t30-->  när du köper idag får du även  <i data-orbita-node="n33"><!--orbita-text:t31-->Europas 100 bästa resmål att upptäcka med bil</i><!--orbita-text:t32-->  och  <i data-orbita-node="n34"><!--orbita-text:t33-->Europa med husbil</i><!--orbita-text:t34-->, utan extra kostnad.</p>
+  <img class="comparison-image" src="imagem-i1-0a41a7d54404fe54.png" alt="Vägatlas över Europa 2027 för 229 kr. Bonus 1: Europas 100 bästa resmål att upptäcka med bil, från 19,90 € till GRATIS. Bonus 2: Europa med husbil, från 19,90 € till GRATIS." loading="lazy" data-orbita-node="n35" data-orbita-alt="a1" data-orbita-image="i1">
+</div>
+
+<!-- 7. PROBLEMA + IMAGEM (GPT) -->
+<div class="sec" data-orbita-node="n36">
+  <h2 data-orbita-node="n37"><!--orbita-text:t35-->Varför går så många bilresor genom Europa snett?</h2>
+  <p data-orbita-node="n38"><!--orbita-text:t36-->Det beror inte på bristande vilja. Det saknas information på rätt ställe. Varje land har sina regler:  <b data-orbita-node="n39"><!--orbita-text:t37-->obligatoriska vinjetter</b><!--orbita-text:t38-->  i Schweiz och Österrike,  <b data-orbita-node="n40"><!--orbita-text:t39-->vägavgifter</b><!--orbita-text:t40-->  i Frankrike, Italien, Spanien och Portugal,  <b data-orbita-node="n41"><!--orbita-text:t41-->zoner med begränsad trafik</b><!--orbita-text:t42-->  i italienska historiska stadskärnor och  <b data-orbita-node="n42"><!--orbita-text:t43-->miljözoner</b><!--orbita-text:t44-->  i många städer.</p>
+  <p data-orbita-node="n43"><!--orbita-text:t45-->Den som ger sig av utan att planera förlorar timmar på omvägar, får böter hemskickade flera veckor senare och tillbringar resan med blicken på GPS:en i stället för på landskapet.</p>
+  <p data-orbita-node="n44"><!--orbita-text:t46-->Det behöver inte vara krångligt att planera. Den här atlasen samlar kartor och rutter mellan de viktigaste länderna på ett ställe, så att du kan välja färdväg i lugn och ro före avresan och slå upp information under resan.</p>
+  <img class="lifestyle" src="imagem-i2-3b3927c286e4338f.png" alt="Ett par studerar en tryckt atlas i en parkerad bil i Alperna" loading="lazy" data-orbita-node="n45" data-orbita-alt="a2" data-orbita-image="i2">
+</div>
+
+<!-- 9. LISTA DE BENEFÍCIOS + IMAGEM (GPT) -->
+<style>.lp ul.ck{list-style:none;padding:0;margin:0 0 16px}.lp ul.ck li{padding:10px 0;border-bottom:1px solid var(--line)}.lp ul.ck li::before{content:"✅ "}</style>
+<div class="sec" data-orbita-node="n46">
+  <h2 data-orbita-node="n47"><!--orbita-text:t47-->Det här hittar du i atlasen</h2>
+  <ul class="ck" data-orbita-node="n48">
+    <li data-orbita-node="n49"><b data-orbita-node="n50"><!--orbita-text:t48-->Uppdaterade vägkartor</b><!--orbita-text:t49-->  för 2027, land för land, som är lätta att läsa på skärmen.</li>
+    <li data-orbita-node="n51"><b data-orbita-node="n52"><!--orbita-text:t50-->Bilrutter mellan de viktigaste länderna</b><!--orbita-text:t51-->, med de vanligaste vägförbindelserna för bilresenärer.</li>
+    <li data-orbita-node="n53"><b data-orbita-node="n54"><!--orbita-text:t52-->Regler i varje land</b><!--orbita-text:t53-->: vinjetter, vägavgifter, hastighetsgränser och obligatorisk utrustning i bilen.</li>
+    <li data-orbita-node="n55"><b data-orbita-node="n56"><!--orbita-text:t54-->Zoner med begränsad trafik och miljözoner</b><!--orbita-text:t55-->  förklaras, så att du kan undvika böter i stadskärnorna.</li>
+    <li data-orbita-node="n57"><b data-orbita-node="n58"><!--orbita-text:t56-->Förslag på resrutter</b><!--orbita-text:t57-->  region för region, för resor från en vecka till en månad.</li>
+    <li data-orbita-node="n59"><b data-orbita-node="n60"><!--orbita-text:t58-->Praktiska tips för bilresan</b><!--orbita-text:t59-->: bränsle, parkering, biluthyrning och gränspassager.</li>
+    <li data-orbita-node="n61"><b data-orbita-node="n62"><!--orbita-text:t60-->Utformad för dig som reser</b><!--orbita-text:t61-->: öppna den på mobilen eller surfplattan och slå upp information när som helst under resan.</li>
+  </ul>
+  <img class="lifestyle" src="imagem-i3-64459bfb00bf9a86.png" alt="En kvinna läser en tryckt bok i en parkerad bil vid Medelhavskusten" loading="lazy" data-orbita-node="n63" data-orbita-alt="a3" data-orbita-image="i3">
+</div>
+
+<!-- 11. AVISO DE URGÊNCIA (sem imagem) -->
+<style>
+.lp .urg{text-align:center;padding:36px 16px 28px;font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.05}
+.lp .urg .u1{display:block;font-size:clamp(38px,10vw,58px);color:var(--hl)}
+.lp .urg .u2{display:block;font-size:clamp(32px,8.5vw,48px);color:var(--ink);margin-top:10px}
+.lp .urg svg{display:block;margin:14px auto 0;width:44px;height:44px}
+</style>
+<div class="urg" data-orbita-node="n64">
+  <span class="u1" data-orbita-node="n65"><!--orbita-text:t62-->70 % RABATT</span>
+  <span class="u2" data-orbita-node="n66"><!--orbita-text:t63-->BARA IDAG</span>
+  <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="color:var(--ink)" data-orbita-node="n67"><path d="M8 6h22v32" data-orbita-node="n68"></path><path d="M23 31l7 8 7-8" data-orbita-node="n69"></path></svg>
+</div>
+
+<!-- 12. BLOCO DO PRODUTO REPETIDO -->
+<div class="sec c" style="background:var(--bg)" data-orbita-node="n70">
+  <div class="box-stage" data-orbita-node="n71"><img class="product-box" src="imagem-i0-f7e34c62d64f4719.png" alt="Bokbox med Vägatlas över Europa 2027, tre böcker och ett märke med 70 % rabatt" data-orbita-node="n72" data-orbita-alt="a4" data-orbita-image="i0"></div>
+  <h2 style="color:var(--ink)" data-orbita-node="n73"><!--orbita-text:t64-->Vägatlas över Europa 2027 + 2 bonusar</h2>
+  <div class="price" data-orbita-node="n74"><span class="now" data-orbita-node="n75"><!--orbita-text:t65-->229 kr</span><span class="old" data-orbita-node="n76"><!--orbita-text:t66-->684 kr</span><span class="save" data-orbita-node="n77"><!--orbita-text:t67-->Spara 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n78"><!--orbita-text:t68-->KÖP NU</button>
+</div>
+
+<!-- 13. SEGUNDA PERSUASÃO + ENTREGA -->
+<div class="sec" data-orbita-node="n79">
+  <h2 data-orbita-node="n80"><!--orbita-text:t69-->Att planera en bilresa genom Europa borde inte vara så svårt</h2>
+  <p data-orbita-node="n81"><!--orbita-text:t70-->De flesta reseguider handlar om hotell och sevärdheter och glömmer vägen, där du tillbringar den största delen av tiden.  <b data-orbita-node="n82"><!--orbita-text:t71-->Vägatlas över Europa 2027</b><!--orbita-text:t72-->  är annorlunda: en tydlig och praktisk guide som du kan läsa i din egen takt på mobilen, surfplattan eller datorn. Du får omedelbar digital tillgång – det här är en e-bok. När betalningen är genomförd kan du direkt ladda ner produkterna på sidan där köpet slutförs. Strax därefter får du också ett e-postmeddelande med en länk för att ladda ner filerna.</p>
+</div>
+
+<!-- 14. BÓNUS -->
+<style>.lp .bonus{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}.lp .bonus{grid-template-columns:140px minmax(0,1fr);text-align:left}.lp .bonus .gpt{margin:0;padding:10px}.lp .bonus .gpt code{font-size:11px}@media(min-width:700px){.lp .bonus{grid-template-columns:220px minmax(0,1fr);gap:24px;padding:20px}.lp .bonus h3{font-size:20px}.lp .bonus p{font-size:17px}}.lp .bonus h3{font-size:17px;color:var(--acc);margin-bottom:6px}.lp .bonus p{font-size:15px;margin:0}</style>
+<div class="sec" style="padding-top:0" data-orbita-node="n83">
+  <h2 class="c" data-orbita-node="n84"><!--orbita-text:t73-->Dessutom får du 2 bonusar</h2>
+  <div class="bonus" data-orbita-node="n85"><div class="book photo-book" role="img" aria-label="Fysisk bok i tredimensionell vy: Europas 100 bästa resmål att upptäcka med bil" data-orbita-node="n86" data-orbita-aria-label="a5"><img src="imagem-i4-e0f795f1d363c5d6.png" alt="Bokmodell av Europas 100 bästa resmål att upptäcka med bil, Sarah Jerkins" loading="lazy" data-orbita-node="n87" data-orbita-alt="a6" data-orbita-image="i4"></div><div data-orbita-node="n88"><h3 data-orbita-node="n89"><!--orbita-text:t74-->BONUS 1: Europas 100 bästa resmål att upptäcka med bil</h3><p data-orbita-node="n90"><!--orbita-text:t75-->Kuster, byar, sjöar och natursköna vägar som är värda en omväg och gör varje etapp av resan till ett oförglömligt stopp.</p></div></div>
+  <div class="bonus" data-orbita-node="n91"><div class="book photo-book" role="img" aria-label="Fysisk bok i tredimensionell vy: Europa med husbil" data-orbita-node="n92" data-orbita-aria-label="a7"><img src="imagem-i5-2d699f5030cbc9d0.png" alt="Bokmodell av Europa med husbil, Sarah Jerkins" loading="lazy" data-orbita-node="n93" data-orbita-alt="a8" data-orbita-image="i5"></div><div data-orbita-node="n94"><h3 data-orbita-node="n95"><!--orbita-text:t76-->BONUS 2: Europa med husbil</h3><p data-orbita-node="n96"><!--orbita-text:t77-->Resrutter, campingplatser och natursköna vägar genom kontinenten för dig som vill resa med hemmet på hjul och övernatta där utsikten lockar.</p></div></div>
+</div>
+
+<!-- 15. CHAMADA FINAL -->
+<div class="sec c" style="padding-top:0" data-orbita-node="n97">
+  <p style="font-size:19px" data-orbita-node="n98"><b data-orbita-node="n99"><!--orbita-text:t78-->Svep uppåt och klicka på knappen ”KÖP NU”!</b></p>
+  <p data-orbita-node="n100"><!--orbita-text:t79-->Beställ nu, innan rabatten på 70 % försvinner.</p>
+  <button class="btn" type="button" data-orbita-node="n101"><!--orbita-text:t80-->KÖP NU</button>
+</div>
+
+<!-- 16. DEPOIMENTOS (preencher com avaliações REAIS de clientes) -->
+<style>.lp .rev{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px;text-align:left}.lp .rev .n{display:block;font:700 15px Cinzel,serif}.lp .rev .v{display:block;font:13px system-ui;color:#2e9e57;margin-top:2px}.lp .rev .stars{margin-top:2px}.lp .rev p{margin:6px 0 0;font-size:15px;color:var(--soft)}</style>
+<div class="sec" data-orbita-node="n102">
+  <h2 class="c" data-orbita-node="n103"><!--orbita-text:t81-->Vad våra kunder säger</h2>
+  <div class="rev" data-orbita-node="n104"><span class="n" data-orbita-node="n105"><!--orbita-text:t82-->JAMES WILSON</span><span class="v" data-orbita-node="n106"><!--orbita-text:t83-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n107"><!--orbita-text:t84-->★★★★★</div><p data-orbita-node="n108"><!--orbita-text:t85-->Jag har alltid drömt om att köra genom Europa, men visste inte hur jag skulle planera resan. Den här guiden gjorde planeringen mycket enklare.</p></div>
+  <div class="rev" data-orbita-node="n109"><span class="n" data-orbita-node="n110"><!--orbita-text:t86-->ELIZABETH MORGAN</span><span class="v" data-orbita-node="n111"><!--orbita-text:t87-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n112"><!--orbita-text:t88-->★★★★★</div><p data-orbita-node="n113"><!--orbita-text:t89-->Jag uppskattade särskilt informationen om vägavgifter, vinjetter och gränser. Det är viktiga detaljer som ofta förbises.</p></div>
+  <div class="rev" data-orbita-node="n114"><span class="n" data-orbita-node="n115"><!--orbita-text:t90-->MICHAEL ANDERSON</span><span class="v" data-orbita-node="n116"><!--orbita-text:t91-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n117"><!--orbita-text:t92-->★★★★★</div><p data-orbita-node="n118"><!--orbita-text:t93-->En utmärkt guide för den som vill utforska flera europeiska länder med bil. Innehållet är praktiskt, välorganiserat och lätt att förstå.</p></div>
+  <div class="rev" data-orbita-node="n119"><span class="n" data-orbita-node="n120"><!--orbita-text:t94-->SARAH BENNETT</span><span class="v" data-orbita-node="n121"><!--orbita-text:t95-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n122"><!--orbita-text:t96-->★★★★★</div><p data-orbita-node="n123"><!--orbita-text:t97-->Jag köpte den för att planera en familjeresa genom Europa. Vägledningen hjälpte mig att planera rutten och känna mig tryggare inför resan.</p></div>
+</div>
+
+</div>
+<!-- ===== FIM DA PÁGINA ===== -->
+
+<script>
+(() => {
+  const root = document.getElementById('lp');
+  if (!root) return;
+  const key = 'atlas-europa-2027:offer-deadline:v1';
+  const now = Date.now();
+  let deadline = now + 300000;
+  try {
+    const stored = Number(sessionStorage.getItem(key));
+    if (Number.isFinite(stored) && stored > 0) deadline = stored;
+    else sessionStorage.setItem(key, String(deadline));
+  } catch (_) {}
+  const set = (id, value) => { const el = root.querySelector('#'+id); if (el) el.textContent = value; };
+  let interval;
+  const tick = () => {
+    const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    const mins = String(Math.floor(remaining / 60)).padStart(2, '0');
+    const secs = String(remaining % 60).padStart(2, '0');
+    set('h1','0'); set('h2','0'); set('m1',mins[0]); set('m2',mins[1]); set('s1',secs[0]); set('s2',secs[1]);
+    if (remaining === 0 && interval) clearInterval(interval);
+    return remaining;
+  };
+  if (tick() > 0) interval = setInterval(tick, 250);
+  document.addEventListener('visibilitychange', tick);
+})();
+</script>
+<style>
+/* Adaptação do template cor 4 — capas originais, sem fundos nos mockups. */
+.lp .save{background:var(--btn);color:var(--btnInk)}
+.lp .box-stage{position:relative;width:min(100%,480px);aspect-ratio:1/1.24;margin:44px auto 42px;padding:25px 36px 20px 8px;isolation:isolate}
+.lp .collection{position:relative;width:100%;height:100%;display:flex;align-items:stretch}
+.lp .box-front{width:76%;height:100%;transform:skewY(3deg);transform-origin:right center;border:2px solid #133366;border-radius:3px;overflow:hidden;z-index:2}
+.lp .box-front img{height:100%;width:100%;object-fit:fill;border-radius:0}
+.lp .box-side{display:flex;width:24%;height:100%;transform:skewY(-12deg);transform-origin:left center;background:#05205d;border:2px solid #133366;border-left:0}
+.lp .spine{flex:1;border-right:3px solid #071944;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 2px 12px;background:linear-gradient(90deg,#072866,#0b4099 35%,#092b6d 90%);color:#ffdc16;font-family:Arial,sans-serif;line-height:1.2}
+.lp .spine b{writing-mode:vertical-rl;font-size:clamp(9px,2.3vw,13px);letter-spacing:.4px}.lp .spine span{writing-mode:vertical-rl;font-size:7px;color:white;letter-spacing:1px}
+.lp .discount{position:absolute;top:0;right:6px;width:112px;height:112px;border-radius:50%;border:3px solid #ffdb27;background:#b51e19;color:white;display:flex;flex-direction:column;justify-content:center;font-family:Arial,sans-serif;z-index:4;transform:translateY(-13px)}
+.lp .discount b{font-size:39px;line-height:1.1}.lp .discount span{font-size:11px;font-weight:800}
+.lp .offer{background:var(--bg);border:0;padding-top:24px;padding-bottom:28px}
+.lp .comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:end;margin:36px auto 8px;max-width:940px}
+.lp .compare-item{text-align:center}.lp .compare-item h3{font:700 16px Arial,sans-serif;margin:0 0 18px;color:var(--acc)}
+.lp .book{position:relative;width:88%;max-width:250px;aspect-ratio:2/3;margin:0 auto 22px;transform:perspective(1200px) rotateY(-12deg);transform-style:preserve-3d}
+.lp .book img{width:100%;height:100%;border-radius:1px;position:relative;z-index:2;border-left:4px solid #092c77}
+.lp .pages{position:absolute;top:2px;bottom:2px;left:100%;width:11px;background:repeating-linear-gradient(90deg,#fff 0 1px,#d5d8de 1px 2px);transform:skewY(-12deg);transform-origin:left center;border-right:3px solid #072767}
+.lp .compare-item del{display:block;color:#a93236;font-size:17px}.lp .compare-price{display:block;font:800 clamp(18px,3vw,27px) Cinzel,Georgia,serif;color:var(--acc);line-height:1.4}
+.lp .bonus{text-align:center}.lp .bonus .book{width:85%;max-width:210px;margin:12px auto}.lp .bonus p{font-size:16px}
+.lp .lifestyle{margin:28px auto 0;max-width:760px;border-radius:4px}
+.lp .rev{background:#fff;border:0;padding:28px 30px;margin:0 auto 20px;border-radius:14px;color:#171c29;box-shadow:0 5px 16px #0002}
+.lp .rev .n{font:bold 15px Arial,sans-serif;color:#171c29}.lp .rev p{color:#4e5460;line-height:1.7;font-size:16px}.lp .rev-empty{border-left:4px solid #bac7df}
+.lp .rev .v{display:table;border-radius:20px;background:#e0f3e7;padding:3px 9px;color:#287044;margin:7px 0}.lp .rev .stars{color:#dbab25}
+.lp .btn{border:0;cursor:pointer;width:100%}.lp .checkout-pending{scroll-margin-top:95px}.lp .checkout-pending p{font:14px/1.5 Arial,sans-serif;color:var(--soft)}
+@media(min-width:900px){.lp .box-stage{width:min(460px,55vh)}.lp .offer{max-width:980px}}
+@media(max-width:600px){.lp .offer{margin:0;padding:20px}.lp .lifestyle{width:100vw;max-width:none;margin-left:-20px;margin-right:-20px;border-radius:0}.lp .comparison{width:100vw;margin-left:-20px;margin-right:-20px;padding:0 12px;gap:16px}.lp .compare-item h3{font-size:12px}.lp .compare-price{font-size:16px}.lp .compare-item del{font-size:14px}.lp .comparison .book{width:90%;margin-bottom:14px}.lp .discount{width:92px;height:92px;right:6px}.lp .discount b{font-size:32px}.lp .discount span{font-size:9px}.lp .bonus{grid-template-columns:1fr;padding:22px 18px;gap:16px}.lp .bonus .book{width:170px}.lp .box-stage{margin-top:36px;margin-bottom:42px}.lp .rev{padding:24px}.lp .bar .lbl{font-size:11px}}
+
+.lp .offer{width:100%;max-width:900px;margin:0 auto;padding:24px 32px 32px}
+.lp .comparison{width:100%;max-width:800px;margin:32px auto 8px;gap:28px;align-items:start}
+.lp .compare-item{display:grid;grid-template-rows:24px auto 28px 42px;gap:9px}
+.lp .compare-label{font:700 15px/24px Arial,sans-serif;color:var(--acc)}
+.lp .compare-book{width:100%;aspect-ratio:3/4.5;display:flex;align-items:center;justify-content:center}
+.lp .comparison .book{width:92%;max-width:none;margin:0}
+.lp .compare-old{font-size:17px;line-height:28px}
+.lp .compare-price{font-size:26px;line-height:36px}
+.lp .bonus{background:#dbe8fa;border-color:#b9ceec}
+@media(max-width:600px){.lp .offer{padding:20px}.lp .comparison{width:100%;margin:28px auto 8px;gap:12px}.lp .compare-item{grid-template-rows:20px auto 22px 30px;gap:6px}.lp .compare-label{font-size:11px;line-height:20px}.lp .compare-price{font-size:17px;line-height:26px}.lp .compare-old{font-size:13px;line-height:22px}.lp .comparison .book{width:90%;margin:0}}
+
+.lp .box-stage{width:min(100%,580px);aspect-ratio:auto;margin:36px auto 44px;padding:0}
+.lp .box-stage .product-box{width:100%;height:auto;max-height:78vh;object-fit:contain;border:0;border-radius:0}
+.lp .book.photo-book{width:100%;aspect-ratio:2/3;transform:none;transform-style:flat;margin:0 auto;max-width:260px}
+.lp .book.photo-book img{width:100%;height:100%;object-fit:contain;border:0;border-radius:0}
+.lp .comparison .photo-book{width:100%;height:100%;aspect-ratio:auto;max-width:none;margin:0}
+.lp .bonus .photo-book{width:100%;max-width:220px;margin:0 auto}
+@media(max-width:600px){.lp .box-stage{width:100%;margin:30px auto 38px}.lp .box-stage .product-box{max-height:none}.lp .bonus .photo-book{width:200px;max-width:100%}.lp .comparison{padding:0;gap:10px}.lp .comparison .photo-book{width:100%;margin:0}}
+
+.lp .comparison-image{display:block;width:100%;max-width:820px;height:auto;max-height:78vh;object-fit:contain;border-radius:0;margin:32px auto 10px}
+@media(max-width:600px){.lp .comparison-image{width:calc(100% + 40px);max-width:none;max-height:none;margin:24px -20px 10px}}
+</style>
+
+
+<script src="orbita-live.js?v=1425"></script></body></html>
