@@ -1,0 +1,181 @@
+<!doctype html><html lang="sv" dir="ltr"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judo hemma</title>
+<meta name="description" content="Judô em Casa: guia digital de judo com dois bónus, ao seu ritmo.">
+<link href="_source/fonts/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: treino em casa, confiança, urgência de oferta
+   IDEA: azul-marinho, creme e laranja das capas de judô
+   PICTURE: capas reais + espaços com prompts para o GPT
+   COLOUR and TYPE: 6 temas por data-cor; Cinzel + Lora
+   LAYOUT: coluna única de 640px, igual à página de referência */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#222;overflow-x:clip}
+.lp{--bg:#0f1a33;--card:#17244a;--ink:#f3ead8;--soft:#bfc3cf;--acc:#e0573a;--btn:#e0573a;--btnInk:#fff;--line:#2a3a62;--star:#f5b301;--bar:#e0573a;--barInk:#fff;--hl:#f2c037;
+  background:var(--bg);color:var(--ink);font:17px/1.6 Lora,Georgia,serif;margin:0;text-align:center}
+.lp[data-cor="2"]{--hl:#c8452c;--bg:#f3ead8;--card:#fffaf0;--ink:#0f1a33;--soft:#4f5872;--acc:#c8452c;--btn:#c8452c;--btnInk:#fff;--line:#e0d3b8;--bar:#0f1a33;--barInk:#f3ead8}
+.lp[data-cor="3"]{--hl:#f2c037;--bg:#1c1b1a;--card:#272523;--ink:#f2efe9;--soft:#bdb7ae;--acc:#e8622f;--btn:#e8622f;--btnInk:#fff;--line:#3a3734;--bar:#e8622f;--barInk:#fff}
+.lp[data-cor="4"]{--hl:#f2c037;--bg:#0d0d0d;--card:#181818;--ink:#f5f5f5;--soft:#b5b5b5;--acc:#e3141b;--btn:#e3141b;--btnInk:#fff;--line:#2e2e2e;--bar:#e3141b;--barInk:#fff}
+.lp[data-cor="5"]{--hl:#1d2f5c;--bg:#ecebe7;--card:#ffffff;--ink:#1b1f2a;--soft:#555b68;--acc:#1d2f5c;--btn:#e0573a;--btnInk:#fff;--line:#d9d7d0;--bar:#1d2f5c;--barInk:#fff}
+.lp[data-cor="6"]{--hl:#e3141b;--bg:#ffffff;--card:#f6f6f6;--ink:#1b1b1b;--soft:#555;--acc:#e3141b;--btn:#e3141b;--btnInk:#fff;--line:#e3e3e3;--bar:#e3141b;--barInk:#fff}
+.lp h1,.lp h2,.lp h3{font-family:Cinzel,Georgia,serif;line-height:1.15;text-wrap:balance;margin:0 0 14px}
+.lp h1{font-size:clamp(24px,6vw,32px)}.lp h2{font-size:clamp(21px,5vw,27px);color:var(--acc)}
+.lp p{margin:0 0 14px}.lp .sec{padding:28px max(20px,calc((100% - 760px)/2))}.lp .c{text-align:center}
+@media(min-width:900px){.lp{font-size:19px}.lp h1{font-size:44px}.lp h2{font-size:34px}}
+.lp img{display:block;width:100%;height:auto;border-radius:6px}
+.lp .btn{display:block;background:var(--btn);color:var(--btnInk);text-align:center;font:800 20px/1 Cinzel,serif;letter-spacing:.04em;padding:18px 20px;border-radius:8px;text-decoration:none;margin:18px auto 6px;max-width:400px;font-size:19px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+</style>
+<style>
+body{background:#ecebe7}.lp .btn{width:100%;border:0;cursor:default}.lp .visual{margin:24px auto 34px}.lp .visual img{border-radius:0;object-fit:contain}.lp .product{max-width:620px}.lp .product img{max-height:78vh}.lp .comparison{max-width:1000px}.lp .offer{padding-left:max(20px,calc((100% - 1000px)/2));padding-right:max(20px,calc((100% - 1000px)/2))}.lp .bonus{text-align:center;gap:24px;padding:24px}.lp .bonus .visual{margin:0}.lp .book img{max-height:340px}.lp .rev{background:#fff;padding:28px;border:0;border-radius:14px;box-shadow:0 4px 16px #0000000d;margin-bottom:20px}.lp .rev .n{color:#111;font:700 17px/1.5 system-ui}.lp .rev .v{display:table;background:#e2f5e7;color:#237740;border-radius:24px;padding:3px 10px;margin:8px 0}.lp .rev .stars{margin:8px 0}.lp .rev p{color:#484848;line-height:1.8}.lp .gpt{display:none}
+@media(max-width:600px){.lp .lifestyle,.lp .comparison{width:calc(100% + 40px);max-width:none;margin-left:-20px;margin-right:-20px}.lp .bonus{grid-template-columns:1fr}.lp .book{max-width:230px!important;margin:0 auto!important}.lp .bar .lbl{font-size:11px}.lp .product{margin-top:24px;margin-bottom:38px}}
+</style></head>
+<body>
+
+
+<!-- ===== PÁGINA (colar a partir daqui; cor 5 Cinza dojo) ===== -->
+<div class="lp" id="lp" data-cor="5" data-orbita-node="n0">
+
+<!-- 1. BARRA DE CONTAGEM -->
+<style>
+.lp .bar{position:sticky;top:0;z-index:50;background:var(--bar);color:var(--barInk);padding:6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 2px 12px rgba(0,0,0,.2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.lp .bar .lbl{font-size:13px;font-weight:700;letter-spacing:.4px;text-align:center}
+.lp .cards{display:flex;align-items:center;white-space:nowrap}
+.lp .grp{display:inline-flex;align-items:center}
+.lp .card{display:inline-block;background:#fff;color:#000;border:1px solid #000;border-radius:3px;padding:1px 5px;margin:0 1px;font-size:16px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lp .tl{font-size:12px;font-weight:700;margin-left:2px}
+.lp .sep{font-size:16px;font-weight:700;padding:0 3px}
+</style>
+<div class="bar" data-orbita-node="n1">
+  <div class="lbl" data-orbita-node="n2"><!--orbita-text:t7-->⏰ SISTA TIMMARNA – RABATTEN PÅ 70 % UPPHÖR OM</div>
+  <span class="cards" data-orbita-node="n3">
+    <span class="grp" data-orbita-node="n4"><span class="card" id="h1" data-orbita-node="n5"><!--orbita-text:t8-->0</span><span class="card" id="h2" data-orbita-node="n6"><!--orbita-text:t9-->0</span><span class="tl" data-orbita-node="n7"><!--orbita-text:t10-->h</span></span><span class="sep" data-orbita-node="n8"><!--orbita-text:t11-->:</span>
+    <span class="grp" data-orbita-node="n9"><span class="card" id="m1" data-orbita-node="n10"><!--orbita-text:t12-->0</span><span class="card" id="m2" data-orbita-node="n11">5</span><span class="tl" data-orbita-node="n12"><!--orbita-text:t14-->m</span></span><span class="sep" data-orbita-node="n13"><!--orbita-text:t15-->:</span>
+    <span class="grp" data-orbita-node="n14"><span class="card" id="s1" data-orbita-node="n15">0</span><span class="card" id="s2" data-orbita-node="n16">0</span><span class="tl" data-orbita-node="n17"><!--orbita-text:t18-->s</span></span>
+  </span>
+</div>
+
+<!-- 2. GANCHO + 3. CAPA + 4. TÍTULO/PREÇO + 5. BOTÃO -->
+<style>
+.lp .stars{color:var(--star);font-size:20px;letter-spacing:2px}.lp .stars small{color:var(--soft);font:14px Lora;letter-spacing:0;margin-left:6px}
+.lp .price{display:flex;gap:12px;align-items:baseline;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.lp .now{font:800 34px Cinzel,serif;color:var(--acc);white-space:nowrap}.lp .old{text-decoration:line-through;color:var(--soft);font-size:20px;white-space:nowrap}
+.lp .save{background:var(--acc);color:var(--btnInk);font:700 14px Lora;padding:4px 10px;border-radius:4px;white-space:nowrap}
+.lp .cover{max-width:380px;margin:0 auto 18px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+</style>
+<div class="sec c" data-orbita-node="n18">
+  <h1 data-orbita-node="n19"><!--orbita-text:t19-->Har du alltid velat lära dig judo, men aldrig haft tid (eller mod) att kliva in i en dojo?</h1>
+  <p data-orbita-node="n20"><!--orbita-text:t20-->Du behöver varken en klubb, fasta träningstider eller en träningspartner för att ta de första stegen. Med en matta och några meters fritt utrymme i vardagsrummet kan du börja  <b data-orbita-node="n21"><!--orbita-text:t21-->idag</b><!--orbita-text:t22-->, i din egen takt.</p>
+  <figure class="visual product" data-orbita-node="n22"><img src="imagem-i0-45c8e32cdaf75ace.png" alt="Judo hemma-serien i tre volymer" loading="lazy" decoding="async" data-orbita-node="n23" data-orbita-alt="a0" data-orbita-image="i0"></figure>
+  <h2 style="color:var(--ink)" data-orbita-node="n24"><!--orbita-text:t23-->Lär dig judo hemma + 2 bonusar</h2>
+  <div class="stars" data-orbita-node="n25"><!--orbita-text:t24-->★★★★★</div>
+  <div class="price" data-orbita-node="n26"><span class="now" data-orbita-node="n27"><!--orbita-text:t25-->229 kr</span><span class="old" data-orbita-node="n28"><!--orbita-text:t26-->684 kr</span><span class="save" data-orbita-node="n29"><!--orbita-text:t27-->Spara 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n30"><!--orbita-text:t28-->KÖP NU</button>
+</div>
+
+<!-- 6. OFERTA LEVE 1 RECEBA 3 + IMAGEM DO PACOTE (GPT) -->
+<style>
+.lp .offer{padding:28px max(20px,calc((100% - 760px)/2))}
+.lp .offer h2{margin-bottom:6px}
+.lp .gpt{border:2px dashed var(--soft);border-radius:8px;padding:16px;background:var(--card);color:var(--ink);font:14px/1.5 system-ui,sans-serif;text-align:left;margin:14px auto;max-width:620px}
+.lp .gpt strong{display:block;color:var(--acc);font-size:13px;margin-bottom:6px}
+.lp .gpt code{display:block;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+</style>
+<div class="offer c" data-orbita-node="n31">
+  <h2 data-orbita-node="n32"><!--orbita-text:t29-->KÖP 1 OCH FÅ 3</h2>
+  <figure class="visual comparison" data-orbita-node="n33"><img src="imagem-i1-65e10b28b233348b.png" alt="Tre böcker: Judo hemma för 229 kr, Bonus 1 och Bonus 2 gratis" loading="lazy" decoding="async" data-orbita-node="n34" data-orbita-alt="a1" data-orbita-image="i1"></figure>
+</div>
+
+<!-- 7. PROBLEMA + IMAGEM (GPT) -->
+<div class="sec" data-orbita-node="n35">
+  <h2 data-orbita-node="n36"><!--orbita-text:t30-->Varför ger så många upp judon innan de ens har börjat?</h2>
+  <p data-orbita-node="n37"><!--orbita-text:t31-->Fullspäckade scheman, en klubb långt hemifrån, skammen över att vara nybörjaren i gruppen … och framför allt,  <b data-orbita-node="n38"><!--orbita-text:t32-->rädslan för att falla och skada sig</b><!--orbita-text:t33-->.</p>
+  <p data-orbita-node="n39"><!--orbita-text:t34-->Det nästan ingen berättar är att det första man lär sig i judo är just detta:  <b data-orbita-node="n40"><!--orbita-text:t35-->att falla rätt</b><!--orbita-text:t36-->. Fallteknik (ukemi), hållning och rörlighet går utmärkt att träna hemma, tryggt och i lugn och ro.</p>
+  <p data-orbita-node="n41"><!--orbita-text:t37-->Den här boken visar dig hur du förbereder träningsytan, vilka övningar du ska göra och i vilken ordning, med ett enkelt språk och en stegvis uppläggning för dig som börjar från noll.</p>
+  <figure class="visual lifestyle" data-orbita-node="n42"><img src="imagem-i2-e2643b26364fe17c.webp" alt="Man som övar fallteknik på en matta hemma" loading="lazy" decoding="async" data-orbita-node="n43" data-orbita-alt="a2" data-orbita-image="i2"></figure>
+</div>
+
+<!-- 9. LISTA DE BENEFÍCIOS + IMAGEM (GPT) -->
+<style>.lp ul.ck{list-style:none;padding:0;margin:0 0 16px}.lp ul.ck li{padding:10px 0;border-bottom:1px solid var(--line)}.lp ul.ck li::before{content:"✅ "}</style>
+<div class="sec" data-orbita-node="n44">
+  <h2 data-orbita-node="n45"><!--orbita-text:t38-->Det här får du lära dig i boken</h2>
+  <ul class="ck" data-orbita-node="n46">
+    <li data-orbita-node="n47"><b data-orbita-node="n48"><!--orbita-text:t39-->Så förbereder du din träningsyta</b><!--orbita-text:t40-->  hemma: matta, fritt utrymme och försiktighetsåtgärder för säker träning.</li>
+    <li data-orbita-node="n49"><b data-orbita-node="n50"><!--orbita-text:t41-->Fallteknik (ukemi) steg för steg:</b><!--orbita-text:t42-->  bakåt, åt sidan och framåt, från golvet till stående.</li>
+    <li data-orbita-node="n51"><b data-orbita-node="n52"><!--orbita-text:t43-->Uppvärmning och rörlighet</b><!--orbita-text:t44-->  för höfter, axlar och nacke före varje pass.</li>
+    <li data-orbita-node="n53"><b data-orbita-node="n54"><!--orbita-text:t45-->Styrkeövningar med den egna kroppsvikten</b><!--orbita-text:t46-->, inspirerade av judoutövares träning, utan maskiner.</li>
+    <li data-orbita-node="n55"><b data-orbita-node="n56"><!--orbita-text:t47-->Grundläggande hållning, förflyttningar och grepp</b><!--orbita-text:t48-->  (kumi-kata), förklarade utan krångliga termer.</li>
+    <li data-orbita-node="n57"><b data-orbita-node="n58"><!--orbita-text:t49-->Ett veckoschema med stegvis ökad svårighetsgrad</b><!--orbita-text:t50-->  och korta pass som passar in i alla vardagsrutiner.</li>
+    <li data-orbita-node="n59"><b data-orbita-node="n60"><!--orbita-text:t51-->Rätt grund för att börja i en klubb</b><!--orbita-text:t52-->  senare, om du vill, utan att längre vara rädd för att falla.</li>
+  </ul>
+  <figure class="visual lifestyle" data-orbita-node="n61"><img src="imagem-i3-72f6a9e5fe08a59a.png" alt="Kvinna som läser den tryckta boken Judo hemma" loading="lazy" decoding="async" data-orbita-node="n62" data-orbita-alt="a3" data-orbita-image="i3"></figure>
+</div>
+
+<!-- 11. AVISO DE URGÊNCIA (sem imagem) -->
+<style>
+.lp .urg{text-align:center;padding:36px 16px 28px;font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.05}
+.lp .urg .u1{display:block;font-size:clamp(38px,10vw,58px);color:var(--hl)}
+.lp .urg .u2{display:block;font-size:clamp(32px,8.5vw,48px);color:var(--ink);margin-top:10px}
+.lp .urg svg{display:block;margin:14px auto 0;width:44px;height:44px}
+</style>
+<div class="urg" data-orbita-node="n63">
+  <span class="u1" data-orbita-node="n64"><!--orbita-text:t53-->70 % RABATT</span>
+  <span class="u2" data-orbita-node="n65"><!--orbita-text:t54-->BARA IDAG</span>
+  <img src="imagem-i4-734addaeadd516c1.webp" alt="" aria-hidden="true" style="width:44px;height:44px;margin:14px auto 0" data-orbita-node="n66" data-orbita-image="i4">
+</div>
+
+<!-- 12. BLOCO DO PRODUTO REPETIDO -->
+<div class="sec c" style="background:var(--card)" data-orbita-node="n67">
+  <figure class="visual product" data-orbita-node="n68"><img src="imagem-i0-45c8e32cdaf75ace.png" alt="Judo hemma-serien i tre volymer" loading="lazy" decoding="async" data-orbita-node="n69" data-orbita-alt="a4" data-orbita-image="i0"></figure>
+  <h2 style="color:var(--ink)" data-orbita-node="n70"><!--orbita-text:t55-->Lär dig judo hemma + 2 bonusar</h2>
+  <div class="stars" data-orbita-node="n71"><!--orbita-text:t56-->★★★★★</div>
+  <div class="price" data-orbita-node="n72"><span class="now" data-orbita-node="n73"><!--orbita-text:t57-->229 kr</span><span class="old" data-orbita-node="n74"><!--orbita-text:t58-->684 kr</span><span class="save" data-orbita-node="n75"><!--orbita-text:t59-->Du sparar 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n76"><!--orbita-text:t60-->KÖP NU</button>
+</div>
+
+<!-- 13. SEGUNDA PERSUASÃO + ENTREGA -->
+<div class="sec" data-orbita-node="n77">
+  <h2 data-orbita-node="n78"><!--orbita-text:t61-->Det borde inte vara så svårt att börja med judo</h2>
+  <p data-orbita-node="n79"><!--orbita-text:t62-->Det mesta materialet om judo är gjort för dem som redan tränar i en klubb och är fullt av japanska termer utan förklaringar.  <b data-orbita-node="n80"><!--orbita-text:t63-->Judo hemma</b><!--orbita-text:t64-->  är annorlunda: det är en tydlig och praktisk guide som du kan läsa i din egen takt, på mobilen, surfplattan eller datorn. Nedladdningen är digital och omedelbar – det här är en e-bok. När betalningen är genomförd kan du direkt ladda ner produkterna på sidan där köpet slutförs. Du får också ett e-postmeddelande med nedladdningslänken strax därefter.</p>
+</div>
+
+<!-- 14. BÓNUS -->
+<style>.lp .bonus{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}.lp .bonus{text-align:left}.lp .bonus .gpt{margin:0;padding:8px}.lp .bonus .gpt code{font-size:11px}@media(min-width:520px){.lp .bonus{grid-template-columns:200px minmax(0,1fr)}}.lp .bonus h3{font-size:17px;color:var(--acc);margin-bottom:6px}.lp .bonus p{font-size:15px;margin:0}</style>
+<div class="sec" style="padding-top:0" data-orbita-node="n81">
+  <h2 class="c" data-orbita-node="n82"><!--orbita-text:t65-->Du får dessutom 2 bonusar</h2>
+  <div class="bonus" data-orbita-node="n83"><figure class="visual book" data-orbita-node="n84"><img src="imagem-i5-4303bcd42f330912.png" alt="Boken Judo efter 40 av Sarah Jerkins" loading="lazy" decoding="async" data-orbita-node="n85" data-orbita-alt="a5" data-orbita-image="i5"></figure><div data-orbita-node="n86"><h3 data-orbita-node="n87"><!--orbita-text:t66-->BONUS 1: Judo efter 40</h3><p data-orbita-node="n88"><!--orbita-text:t67-->Så börjar du från grunden efter 40, med anpassningar som tar hänsyn till kroppens tempo och hjälper dig att undvika de vanligaste misstagen bland dem som börjar sent.</p></div></div>
+  <div class="bonus" data-orbita-node="n89"><figure class="visual book" data-orbita-node="n90"><img src="imagem-i6-653aaa6122e0c1c6.png" alt="Boken Judo för självförsvar av Sarah Jerkins" loading="lazy" decoding="async" data-orbita-node="n91" data-orbita-alt="a6" data-orbita-image="i6"></figure><div data-orbita-node="n92"><h3 data-orbita-node="n93"><!--orbita-text:t68-->BONUS 2: Judo för självförsvar</h3><p data-orbita-node="n94"><!--orbita-text:t69-->De 15 mest användbara judoteknikerna för att ta dig loss och behålla kontrollen i en verklig situation, förklarade steg för steg.</p></div></div>
+</div>
+
+<!-- 15. CHAMADA FINAL -->
+<div class="sec c" style="padding-top:0" data-orbita-node="n95">
+  <p style="font-size:19px" data-orbita-node="n96"><b data-orbita-node="n97"><!--orbita-text:t70-->Svep uppåt och klicka på knappen ”KÖP NU”!</b></p>
+  <p data-orbita-node="n98"><!--orbita-text:t71-->Beställ nu, innan rabatten på 70 % försvinner.</p>
+  <button class="btn" type="button" data-orbita-node="n99"><!--orbita-text:t72-->KÖP NU</button>
+</div>
+
+<!-- 16. DEPOIMENTOS (preencher com avaliações REAIS de clientes) -->
+<style>.lp .rev{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px;text-align:left}.lp .rev .n{display:block;font:700 15px Cinzel,serif}.lp .rev .v{display:table;width:fit-content;max-width:100%;font:12px/1.35 system-ui;color:#2e9e57;padding:3px 8px}.lp .rev p{margin:6px 0 0;font-size:15px;color:var(--soft)}</style>
+<div class="sec" data-orbita-node="n100">
+  <h2 class="c" data-orbita-node="n101"><!--orbita-text:t73-->Vad våra kunder säger</h2>
+  <div class="rev" data-orbita-node="n102"><span class="n" data-orbita-node="n103"><!--orbita-text:t74-->MICHAEL TURNER</span><span class="v" data-orbita-node="n104"><!--orbita-text:t75-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n105"><!--orbita-text:t76-->★★★★★</div><p data-orbita-node="n106"><!--orbita-text:t77-->Jag har alltid varit nyfiken på att lära mig judo. Jag gillade hur enkelt boken presenterar grunderna och teknikerna i denna kampsport.</p></div>
+  <div class="rev" data-orbita-node="n107"><span class="n" data-orbita-node="n108"><!--orbita-text:t78-->DAVID MITCHELL</span><span class="v" data-orbita-node="n109"><!--orbita-text:t79-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n110"><!--orbita-text:t80-->★★★★★</div><p data-orbita-node="n111"><!--orbita-text:t81-->Illustrationerna hjälper verkligen till att förstå grundläggande ställningar och rörelser. Ett utmärkt material för nybörjare.</p></div>
+  <div class="rev" data-orbita-node="n112"><span class="n" data-orbita-node="n113"><!--orbita-text:t82-->JENNIFER COLLINS</span><span class="v" data-orbita-node="n114"><!--orbita-text:t83-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n115"><!--orbita-text:t84-->★★★★★</div><p data-orbita-node="n116"><!--orbita-text:t85-->Jag köpte boken för att lära mig mer om judo och tyckte mycket om innehållet. Förklaringarna är tydliga och gör det möjligt att lära sig i sin egen takt.</p></div>
+  <div class="rev" data-orbita-node="n117"><span class="n" data-orbita-node="n118"><!--orbita-text:t86-->ROBERT BENNETT</span><span class="v" data-orbita-node="n119"><!--orbita-text:t87-->✔ Verifierad köpare</span><div class="stars" data-orbita-node="n120"><!--orbita-text:t88-->★★★★★</div><p data-orbita-node="n121"><!--orbita-text:t89-->Jag uppskattade särskilt lärdomarna om balans, disciplin och koordination. En utmärkt guide för att ta de första stegen in i judons värld.</p></div>
+</div>
+
+</div>
+<!-- ===== FIM DA PÁGINA ===== -->
+
+<script>
+(()=>{
+  const key='judo-em-casa:deadline:v1';
+  const now=Date.now();let deadline=now+300000;
+  try{const saved=Number(sessionStorage.getItem(key));if(saved>0&&Number.isFinite(saved))deadline=saved;else sessionStorage.setItem(key,String(deadline));}catch(e){}
+  const set=(id,v)=>document.getElementById(id).textContent=v;
+  const tick=()=>{const s=Math.max(0,Math.min(300,Math.ceil((deadline-Date.now())/1000)));const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');set('h1','0');set('h2','0');set('m1',m[0]);set('m2',m[1]);set('s1',ss[0]);set('s2',ss[1]);};
+  tick();setInterval(tick,250);
+})();
+</script><script src="orbita-live.js?v=1434"></script></body></html>
