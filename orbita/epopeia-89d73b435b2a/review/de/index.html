@@ -1,0 +1,230 @@
+<!doctype html><html lang="de" dir="ltr"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die großen Epen – Illustrierte Sammlung</title>
+<meta name="description" content="As Grandes Epopeias — A Odisseia, A Ilíada e Beowulf, numa coleção ilustrada em português.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Cinzel:wght@600;800&amp;family=Lora:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+/* VOICE: epopeia, aventura, urgência de oferta
+   IDEA: mar, bronze e moldura dourada das capas
+   PICTURE: capas reais + espaços com prompts para o GPT
+   COLOUR and TYPE: 6 temas por data-cor; Cinzel + Lora
+   LAYOUT: coluna única de 640px, igual à página de referência */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;overflow-x:clip}
+.lp{--bg:#0b1a22;--card:#12262f;--ink:#eee6d2;--soft:#b3c1c4;--acc:#d8a948;--btn:#b8261c;--btnInk:#fff;--line:#203c47;--star:#f5b301;--bar:#b8261c;--barInk:#fff;--hl:#f2c037;
+  background:var(--bg);color:var(--ink);font:17px/1.6 Lora,Georgia,serif;width:100%;margin:0;text-align:center}
+.lp[data-cor="2"]{--hl:#9a2416;--bg:#f3ead6;--card:#fffaee;--ink:#2a1e12;--soft:#6b5842;--acc:#9a2416;--btn:#9a2416;--btnInk:#fff;--line:#dccaa6;--bar:#2a1e12;--barInk:#f3ead6}
+.lp[data-cor="3"]{--hl:#f2c037;--bg:#14110c;--card:#1f1a12;--ink:#f1e6c8;--soft:#c7b58a;--acc:#d4a743;--btn:#d4a743;--btnInk:#1a1408;--line:#3b3222;--bar:#d4a743;--barInk:#1a1408}
+.lp[data-cor="4"]{--hl:#f2c037;--bg:#1e0d0a;--card:#2a1410;--ink:#f3e4d0;--soft:#cdb09a;--acc:#e0a24a;--btn:#c0301c;--btnInk:#fff;--line:#46231b;--bar:#c0301c;--barInk:#fff}
+.lp[data-cor="5"]{--hl:#f2c037;--bg:#0f1712;--card:#18231b;--ink:#ebe6d4;--soft:#b2b9a4;--acc:#d6a84a;--btn:#d6a84a;--btnInk:#121a0f;--line:#2a3a2e;--bar:#3c5a3f;--barInk:#fff}
+.lp[data-cor="6"]{--hl:#b8261c;--bg:#ffffff;--card:#f5f5f3;--ink:#1b1b1b;--soft:#555;--acc:#b8261c;--btn:#b8261c;--btnInk:#fff;--line:#e3e3e3;--bar:#0f3a4a;--barInk:#fff}
+.lp h1,.lp h2,.lp h3{font-family:Cinzel,Georgia,serif;line-height:1.15;text-wrap:balance;margin:0 0 14px}
+.lp h1{font-size:clamp(24px,6vw,32px)}.lp h2{font-size:clamp(21px,5vw,27px);color:var(--acc)}
+.lp p{margin:0 0 14px}.lp .sec{padding:28px max(20px,calc((100% - 760px)/2))}.lp .c{text-align:center}
+.lp .gpt,.lp .cover{max-width:620px;margin-left:auto;margin-right:auto}
+@media(min-width:900px){.lp{font-size:19px}.lp h1{font-size:44px}.lp h2{font-size:34px}.lp .sec{padding-top:44px;padding-bottom:44px}}
+.lp img{display:block;width:100%;height:auto;border-radius:6px}
+.lp .btn{display:block;background:var(--btn);color:var(--btnInk);text-align:center;font:800 19px/1 Cinzel,serif;letter-spacing:.04em;padding:17px 20px;max-width:400px;border-radius:8px;text-decoration:none;margin:18px auto 6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+</style>
+</head>
+<body>
+
+
+
+<!-- ===== PÁGINA (colar a partir daqui; troque data-cor="1" pelo número da cor escolhida) ===== -->
+<div class="lp" id="lp" data-cor="1" data-orbita-node="n0">
+
+<!-- 1. BARRA DE CONTAGEM -->
+<style>
+.lp .bar{position:sticky;top:0;z-index:50;background:var(--bar);color:var(--barInk);padding:6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 2px 12px rgba(0,0,0,.2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.lp .bar .lbl{font-size:13px;font-weight:700;letter-spacing:.4px;text-align:center}
+.lp .cards{display:flex;align-items:center;white-space:nowrap}
+.lp .grp{display:inline-flex;align-items:center}
+.lp .card{display:inline-block;background:#fff;color:#000;border:1px solid #000;border-radius:3px;padding:1px 5px;margin:0 1px;font-size:16px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lp .tl{font-size:12px;font-weight:700;margin-left:2px}
+.lp .sep{font-size:16px;font-weight:700;padding:0 3px}
+</style>
+<div class="bar" data-orbita-node="n1">
+  <div class="lbl" data-orbita-node="n2"><!--orbita-text:t7-->⏰ LETZTE STUNDEN – DER RABATT VON 70 % ENDET IN</div>
+  <span class="cards" data-orbita-node="n3">
+    <span class="grp" data-orbita-node="n4"><span class="card" id="h1" data-orbita-node="n5"><!--orbita-text:t8-->0</span><span class="card" id="h2" data-orbita-node="n6"><!--orbita-text:t9-->0</span><span class="tl" data-orbita-node="n7"><!--orbita-text:t10-->h</span></span><span class="sep" data-orbita-node="n8"><!--orbita-text:t11-->:</span>
+    <span class="grp" data-orbita-node="n9"><span class="card" id="m1" data-orbita-node="n10"><!--orbita-text:t12-->0</span><span class="card" id="m2" data-orbita-node="n11">5</span><span class="tl" data-orbita-node="n12"><!--orbita-text:t14-->m</span></span><span class="sep" data-orbita-node="n13"><!--orbita-text:t15-->:</span>
+    <span class="grp" data-orbita-node="n14"><span class="card" id="s1" data-orbita-node="n15">0</span><span class="card" id="s2" data-orbita-node="n16">0</span><span class="tl" data-orbita-node="n17"><!--orbita-text:t18-->s</span></span>
+  </span>
+</div>
+
+<!-- 2. GANCHO + 3. CAPA + 4. TÍTULO/PREÇO + 5. BOTÃO -->
+<style>
+.lp .stars{color:var(--star);font-size:20px;letter-spacing:2px}.lp .stars small{color:var(--soft);font:14px Lora;letter-spacing:0;margin-left:6px}
+.lp .price{display:flex;gap:12px;align-items:baseline;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.lp .now{font:800 34px Cinzel,serif;color:var(--acc);white-space:nowrap}.lp .old{text-decoration:line-through;color:var(--soft);font-size:20px;white-space:nowrap}
+.lp .save{background:var(--acc);color:var(--btnInk);font:700 14px Lora;padding:4px 10px;border-radius:4px;white-space:nowrap}
+.lp .cover{max-width:380px;margin:0 auto 18px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+</style>
+<div class="sec c" data-orbita-node="n18">
+  <h1 data-orbita-node="n19"><!--orbita-text:t19-->Wollten Sie schon immer die großen Epen lesen, haben aber schon auf der ersten Seite aufgegeben?</h1>
+  <p data-orbita-node="n20"><!--orbita-text:t20-->Odysseus, Achilleus, Hektor, Beowulf und der Drache. Die Geschichten, die dreitausend Jahre lang Bücher und Filme inspiriert haben, jetzt  <b data-orbita-node="n21"><!--orbita-text:t21-->als illustrierte Ausgabe im Comicstil</b><!--orbita-text:t22-->: farbige Bilder und kurze Texte, die Sie von Anfang bis Ende mit Freude lesen.</p>
+  <figure class="visual product" data-orbita-node="n22"><img src="imagem-i0-1ade3208f4aa05e4.png" alt="Die Sammlung Die großen Epen: Die Odyssee, Die Ilias und Beowulf, mit einem Siegel für 70 % Rabatt" fetchpriority="high" decoding="async" data-orbita-node="n23" data-orbita-alt="a0" data-orbita-image="i0"></figure>
+  <h2 style="color:var(--ink)" data-orbita-node="n24"><!--orbita-text:t23-->Die großen Epen – Illustrierte Sammlung</h2><p style="margin-top:-6px;color:var(--soft)" data-orbita-node="n25"><!--orbita-text:t24-->Die Odyssee · Die Ilias · Beowulf</p>
+  <div class="stars" data-orbita-node="n26"><!--orbita-text:t25-->★★★★★</div>
+  <div class="price" data-orbita-node="n27"><span class="now" data-orbita-node="n28"><!--orbita-text:t26-->19,90 €</span><span class="old" data-orbita-node="n29"><!--orbita-text:t27-->59,70 €</span><span class="save" data-orbita-node="n30"><!--orbita-text:t28-->Sie sparen 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n31"><!--orbita-text:t29-->JETZT KAUFEN</button>
+</div>
+
+<!-- 6. OFERTA LEVE 1 RECEBA 3 + IMAGEM DO PACOTE (GPT) -->
+<style>
+.lp .offer{padding:20px;margin:0 20px}@media(min-width:800px){.lp .offer{max-width:760px;margin:0 auto;padding:32px}}
+.lp .offer h2{margin-bottom:6px}
+.lp .gpt{border:2px dashed var(--soft);border-radius:8px;padding:16px;background:var(--card);color:var(--ink);font:14px/1.5 system-ui,sans-serif;text-align:left;margin:14px auto}
+.lp .gpt strong{display:block;color:var(--acc);font-size:13px;margin-bottom:6px}
+.lp .gpt code{display:block;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+</style>
+<div class="offer c" data-orbita-node="n32">
+  <h2 data-orbita-node="n33"><!--orbita-text:t30-->1 KAUFEN UND 3 ERHALTEN</h2>
+  <p data-orbita-node="n34"><b data-orbita-node="n35"><!--orbita-text:t31-->Nur für kurze Zeit:</b><!--orbita-text:t32-->  Wenn Sie heute kaufen, erhalten Sie die komplette Sammlung:  <i data-orbita-node="n36"><!--orbita-text:t33-->Die Odyssee</i><!--orbita-text:t34-->,  <i data-orbita-node="n37"><!--orbita-text:t35-->Die Ilias</i><!--orbita-text:t36-->  und  <i data-orbita-node="n38"><!--orbita-text:t37-->Beowulf</i><!--orbita-text:t38--> zum Preis eines einzigen Buches.</p>
+  <figure class="visual comparison" data-orbita-node="n39"><img src="imagem-i1-667910bc1042a110.png" alt="Die Odyssee für 19,90 €. Bonus 1: Die Ilias. Bonus 2: Beowulf. Beide gratis, zuvor jeweils 19,90 €." loading="lazy" decoding="async" data-orbita-node="n40" data-orbita-alt="a1" data-orbita-image="i1"></figure>
+</div>
+
+<!-- 7. PROBLEMA + IMAGEM (GPT) -->
+<div class="sec" data-orbita-node="n41">
+  <h2 data-orbita-node="n42"><!--orbita-text:t39-->Warum wirken diese Klassiker so schwer lesbar?</h2>
+  <p data-orbita-node="n43"><!--orbita-text:t40-->Die Odyssee und die Ilias wurden vor fast  <b data-orbita-node="n44"><!--orbita-text:t41-->dreitausend Jahren</b><!--orbita-text:t42--> verfasst, um laut vorgetragen zu werden. Beowulf wurde auf Altenglisch geschrieben, einer Sprache, die heute kaum noch jemand lesen kann.</p>
+  <p data-orbita-node="n45"><!--orbita-text:t43-->Deshalb sind viele Übersetzungen voller langer Verse, schwieriger Namen und Fußnoten.  <b data-orbita-node="n46"><!--orbita-text:t44-->Das Problem war nie die Geschichte.</b><!--orbita-text:t45-->  Es war die Art, wie sie Ihnen erzählt wurde.</p>
+  <p data-orbita-node="n47"><!--orbita-text:t46-->Diese Sammlung erzählt alles  <b data-orbita-node="n48"><!--orbita-text:t47-->in Bildern, wie ein Comic</b><!--orbita-text:t48-->, Seite für Seite, ohne dabei die Abenteuer, Monster und Schlachten zu verlieren, die diese Werke zu den berühmtesten aller Zeiten gemacht haben.</p>
+  <figure class="visual lifestyle" data-orbita-node="n49"><img src="imagem-i2-3292a83f21f2010f.png" alt="Ein aufgeschlagenes gedrucktes Buch auf einem Holztisch, von oben gesehen, mit Seiten der Odyssee als Comic und Händen an den Rändern" loading="lazy" decoding="async" data-orbita-node="n50" data-orbita-alt="a2" data-orbita-image="i2"></figure>
+</div>
+
+<!-- 9. LISTA DE BENEFÍCIOS + IMAGEM (GPT) -->
+<style>.lp ul.ck{list-style:none;padding:0;margin:0 0 16px}.lp ul.ck li{padding:10px 0;border-bottom:1px solid var(--line)}.lp ul.ck li::before{content:"✅ "}</style>
+<div class="sec" data-orbita-node="n51">
+  <h2 data-orbita-node="n52"><!--orbita-text:t49-->Was Sie in dieser Sammlung entdecken werden</h2>
+  <ul class="ck" data-orbita-node="n53">
+    <li data-orbita-node="n54"><b data-orbita-node="n55"><!--orbita-text:t50-->Die Odyssee:</b><!--orbita-text:t51-->  die Reise des Odysseus, der Kyklop, Kirke, die Sirenen und die Rückkehr nach Ithaka.</li>
+    <li data-orbita-node="n56"><b data-orbita-node="n57"><!--orbita-text:t52-->Die Ilias:</b><!--orbita-text:t53-->  die Belagerung Trojas, der Zorn des Achilleus und der letzte Zweikampf mit Hektor.</li>
+    <li data-orbita-node="n58"><b data-orbita-node="n59"><!--orbita-text:t54-->Beowulf:</b><!--orbita-text:t55-->  der Held, der sich Grendel, der Mutter des Monsters und einem Drachen stellte.</li>
+    <li data-orbita-node="n60"><b data-orbita-node="n61"><!--orbita-text:t56-->Die Götter und Helden</b><!--orbita-text:t57-->  einfach erklärt, damit Sie bei all den Namen nie den Überblick verlieren.</li>
+    <li data-orbita-node="n62"><b data-orbita-node="n63"><!--orbita-text:t58-->Illustriert wie ein Comic</b><!--orbita-text:t59-->: farbige Bilder und kurze Texte, ohne schwierige Verse oder Fußnoten.</li>
+    <li data-orbita-node="n64"><b data-orbita-node="n65"><!--orbita-text:t60-->Epische Szenen in Zeichnungen</b><!--orbita-text:t61-->: Stürme, Monster und Götter, die auf jeder Seite lebendig werden.</li>
+    <li data-orbita-node="n66"><b data-orbita-node="n67"><!--orbita-text:t62-->Eine Lektüre für die ganze Familie</b><!--orbita-text:t63-->, die Sie allein entdecken oder mit Ihren Kindern und Enkeln teilen können.</li>
+  </ul>
+  <figure class="visual lifestyle" data-orbita-node="n68"><img src="imagem-i3-6fc3a1b1da4a56c8.png" alt="Eine Frau liest Die Odyssee in einem gedruckten Buch am Fenster, die anderen Bücher liegen auf dem Tisch" loading="lazy" decoding="async" data-orbita-node="n69" data-orbita-alt="a3" data-orbita-image="i3"></figure>
+</div>
+
+<!-- 11. AVISO DE URGÊNCIA (sem imagem) -->
+<style>
+.lp .urg{text-align:center;padding:36px 16px 28px;font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.05}
+.lp .urg .u1{display:block;font-size:clamp(38px,10vw,58px);color:var(--hl)}
+.lp .urg .u2{display:block;font-size:clamp(32px,8.5vw,48px);color:var(--ink);margin-top:10px}
+.lp .urg svg{display:block;margin:14px auto 0;width:44px;height:44px}
+</style>
+<div class="urg" data-orbita-node="n70">
+  <span class="u1" data-orbita-node="n71"><!--orbita-text:t64-->70 % RABATT</span>
+  <span class="u2" data-orbita-node="n72"><!--orbita-text:t65-->NUR HEUTE</span>
+  <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="color:var(--ink)" data-orbita-node="n73"><path d="M8 6h22v32" data-orbita-node="n74"></path><path d="M23 31l7 8 7-8" data-orbita-node="n75"></path></svg>
+</div>
+
+<!-- 12. BLOCO DO PRODUTO REPETIDO -->
+<div class="sec c" style="background:var(--card)" data-orbita-node="n76">
+  <figure class="visual product" data-orbita-node="n77"><img src="imagem-i0-1ade3208f4aa05e4.png" alt="Buchschuber mit den drei Büchern der Sammlung Die großen Epen" fetchpriority="high" decoding="async" data-orbita-node="n78" data-orbita-alt="a4" data-orbita-image="i0"></figure>
+  <h2 style="color:var(--ink)" data-orbita-node="n79"><!--orbita-text:t66-->Die großen Epen – Illustrierte Sammlung</h2><p style="margin-top:-6px;color:var(--soft)" data-orbita-node="n80"><!--orbita-text:t67-->Die Odyssee · Die Ilias · Beowulf</p>
+  <div class="stars" data-orbita-node="n81"><!--orbita-text:t68-->★★★★★</div>
+  <div class="price" data-orbita-node="n82"><span class="now" data-orbita-node="n83"><!--orbita-text:t69-->19,90 €</span><span class="old" data-orbita-node="n84"><!--orbita-text:t70-->59,70 €</span><span class="save" data-orbita-node="n85"><!--orbita-text:t71-->Sparen Sie 70 %</span></div>
+  <button class="btn" type="button" data-orbita-node="n86"><!--orbita-text:t72-->JETZT KAUFEN</button>
+</div>
+
+<!-- 13. SEGUNDA PERSUASÃO + ENTREGA -->
+<div class="sec" data-orbita-node="n87">
+  <h2 data-orbita-node="n88"><!--orbita-text:t73-->Die größten Klassiker der Geschichte zu lesen, sollte nicht so schwierig sein</h2>
+  <p data-orbita-node="n89"><!--orbita-text:t74-->Die meisten Ausgaben dieser Werke richten sich an Studierende und Fachleute und sind voller langer Verse und Anmerkungen.  <b data-orbita-node="n90"><!--orbita-text:t75-->Die großen Epen</b><!--orbita-text:t76-->  ist anders: eine illustrierte Sammlung im Comicstil, die Sie in Ihrem eigenen Tempo auf dem Smartphone, Tablet oder Computer lesen können. Der Download erfolgt digital und sofort – dies ist ein E-Book. Nach Abschluss der Zahlung können Sie die Produkte sofort auf der Bestellabschlussseite herunterladen. Kurz darauf erhalten Sie außerdem eine E-Mail mit dem Downloadlink.</p>
+</div>
+
+<!-- 14. BÓNUS -->
+<style>.lp .bonus{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}.lp .bonus{grid-template-columns:140px minmax(0,1fr);text-align:left}.lp .bonus .gpt{margin:0;padding:10px}.lp .bonus .gpt code{font-size:11px}@media(min-width:700px){.lp .bonus{grid-template-columns:220px minmax(0,1fr);gap:24px;padding:20px}.lp .bonus h3{font-size:20px}.lp .bonus p{font-size:17px}}.lp .bonus h3{font-size:17px;color:var(--acc);margin-bottom:6px}.lp .bonus p{font-size:15px;margin:0}</style>
+<div class="sec" style="padding-top:0" data-orbita-node="n91">
+  <h2 class="c" data-orbita-node="n92"><!--orbita-text:t77-->Die anderen 2 Bücher der Sammlung erhalten Sie gratis dazu</h2>
+  <div class="bonus" data-orbita-node="n93"><figure class="visual book" data-orbita-node="n94"><img src="imagem-i4-0371770748c03347.png" alt="Das Buch Die Ilias — Der Zorn des Achilleus, adaptiert von Sarah Jerkins" loading="lazy" decoding="async" data-orbita-node="n95" data-orbita-alt="a5" data-orbita-image="i4"></figure><div data-orbita-node="n96"><h3 data-orbita-node="n97"><!--orbita-text:t78-->BONUS 1: Die Ilias – Der Zorn des Achilleus</h3><p data-orbita-node="n98"><!--orbita-text:t79-->Der Trojanische Krieg, der Zorn des Achilleus und sein Zweikampf mit Hektor, im Comicstil illustriert.</p></div></div>
+  <div class="bonus" data-orbita-node="n99"><figure class="visual book" data-orbita-node="n100"><img src="imagem-i5-8f125bc3e68fd380.png" alt="Das Buch Beowulf — Der Held und der Drache, adaptiert von Sarah Jerkins" loading="lazy" decoding="async" data-orbita-node="n101" data-orbita-alt="a6" data-orbita-image="i5"></figure><div data-orbita-node="n102"><h3 data-orbita-node="n103"><!--orbita-text:t80-->BONUS 2: Beowulf – Der Held und der Drache</h3><p data-orbita-node="n104"><!--orbita-text:t81-->Der Krieger, der gegen Grendel, die Mutter des Ungeheuers und einen Drachen kämpfte, in einer von Anfang bis Ende illustrierten Fassung.</p></div></div>
+</div>
+
+<!-- 15. CHAMADA FINAL -->
+<div class="sec c" style="padding-top:0" data-orbita-node="n105">
+  <p style="font-size:19px" data-orbita-node="n106"><b data-orbita-node="n107"><!--orbita-text:t82-->Wischen Sie nach oben und klicken Sie auf „JETZT KAUFEN“!</b></p>
+  <p data-orbita-node="n108"><!--orbita-text:t83-->Bestellen Sie jetzt, bevor der Rabatt von 70 % entfällt.</p>
+  <button class="btn" type="button" data-orbita-node="n109"><!--orbita-text:t84-->JETZT KAUFEN</button>
+</div>
+
+<!-- 16. DEPOIMENTOS (preencher com avaliações REAIS de clientes) -->
+<style>.lp .rev{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px;text-align:left}.lp .rev .n{display:block;font:700 15px Cinzel,serif}.lp .rev .v{display:block;font:13px system-ui;color:#2e9e57;margin-top:2px}.lp .rev .stars{margin-top:2px}.lp .rev p{margin:6px 0 0;font-size:15px;color:var(--soft)}</style>
+<div class="sec" data-orbita-node="n110">
+  <h2 class="c" data-orbita-node="n111"><!--orbita-text:t85-->Das sagen unsere Kunden</h2>
+  <div class="rev" data-orbita-node="n112"><span class="n" data-orbita-node="n113"><!--orbita-text:t86-->THOMAS HARRISON</span><span class="v" data-orbita-node="n114"><!--orbita-text:t87-->✔ Verifizierter Käufer</span><div class="stars" data-orbita-node="n115"><!--orbita-text:t88-->★★★★★</div><p data-orbita-node="n116"><!--orbita-text:t89-->Ich wollte diese großen Geschichten schon immer kennenlernen, fand die Originaltexte aber zu kompliziert. Die Comicfassung hat das Lesen viel angenehmer gemacht.</p></div>
+  <div class="rev" data-orbita-node="n117"><span class="n" data-orbita-node="n118"><!--orbita-text:t90-->EDWARD COLLINS</span><span class="v" data-orbita-node="n119"><!--orbita-text:t91-->✔ Verifizierter Käufer</span><div class="stars" data-orbita-node="n120"><!--orbita-text:t92-->★★★★★</div><p data-orbita-node="n121"><!--orbita-text:t93-->Besonders gefallen haben mir die Abenteuer des Odysseus und die Kämpfe von Achilleus und Hektor. Die farbigen Illustrationen erwecken diese Klassiker zu neuem Leben.</p></div>
+  <div class="rev" data-orbita-node="n122"><span class="n" data-orbita-node="n123"><!--orbita-text:t94-->SUSAN MITCHELL</span><span class="v" data-orbita-node="n124"><!--orbita-text:t95-->✔ Verifizierter Käufer</span><div class="stars" data-orbita-node="n125"><!--orbita-text:t96-->★★★★★</div><p data-orbita-node="n126"><!--orbita-text:t97-->Ich habe die Sammlung gekauft, um meinen Sohn dazu anzuregen, mehr über Mythologie und klassische Literatur zu lesen. Wir waren von der Kombination aus Bildern, Abenteuern und kurzen Texten begeistert.</p></div>
+  <div class="rev" data-orbita-node="n127"><span class="n" data-orbita-node="n128"><!--orbita-text:t98-->RICHARD BENNETT</span><span class="v" data-orbita-node="n129"><!--orbita-text:t99-->✔ Verifizierter Käufer</span><div class="stars" data-orbita-node="n130"><!--orbita-text:t100-->★★★★★</div><p data-orbita-node="n131"><!--orbita-text:t101-->Eine hervorragende Sammlung für alle, die Legenden, Helden und mythologische Wesen mögen. Die Geschichte von Beowulf hat mir am besten gefallen. Eine faszinierende Lektüre von Anfang bis Ende.</p></div>
+</div>
+
+</div>
+<!-- ===== FIM DA PÁGINA ===== -->
+
+<script>
+(() => {
+  const key = 'epopeias-prazo-v1';
+  const started = Date.now();
+  let deadline = started + 300000;
+  try {
+    const saved = Number(sessionStorage.getItem(key));
+    if (Number.isFinite(saved) && saved > 0) deadline = saved;
+    else sessionStorage.setItem(key, String(deadline));
+  } catch (_) {}
+  let interval;
+  const tick = () => {
+    const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    const minutes = String(Math.floor(seconds / 60)).padStart(2, '0');
+    const rest = String(seconds % 60).padStart(2, '0');
+    for (const [id, value] of Object.entries({h1:'0',h2:'0',m1:minutes[0],m2:minutes[1],s1:rest[0],s2:rest[1]})) {
+      document.getElementById(id).textContent = value;
+    }
+    if (seconds === 0 && interval) clearInterval(interval);
+  };
+  tick();
+  interval = setInterval(tick, 250);
+  document.addEventListener('visibilitychange', tick);
+})();
+</script>
+<style>
+/* Acabamento segundo o padrão construir-paginas. */
+body{background:#0b1a22}
+.lp .btn{border:0;width:100%;cursor:pointer;min-height:56px}
+.lp .btn:focus-visible{outline:3px solid var(--acc);outline-offset:5px}
+.lp .visual{margin:26px auto 36px;width:100%;max-width:760px}
+.lp .visual img{border-radius:0;object-fit:contain;width:100%;height:auto}
+.lp .product{max-width:640px;margin-top:28px;margin-bottom:44px}
+.lp .product img{max-height:78vh;max-width:100%;width:auto;margin:auto}
+.lp .comparison{max-width:1000px}
+.lp .offer{max-width:1060px;padding:32px 20px;margin:0 auto;background:var(--bg)}
+.lp .offer>p{max-width:760px;margin-left:auto;margin-right:auto}
+.lp .bonus{text-align:center;grid-template-columns:1fr;padding:24px;gap:22px}
+.lp .bonus .book{width:min(100%,340px);margin:0 auto}
+.lp .bonus h3{font-size:22px}
+.lp .bonus p{font-size:17px}
+.lp .rev{background:#fff;border:0;border-radius:16px;padding:28px 30px;margin:0 auto 20px;box-shadow:0 5px 16px #0002;max-width:760px;text-align:left}
+.lp .rev .n{color:#171717;font-family:Arial,sans-serif;font-size:16px}
+.lp .rev .v{display:table;background:#e2f4e7;color:#246b3b;border-radius:30px;padding:4px 10px;margin-top:8px;font-size:12px}
+.lp .rev .stars{margin-top:10px}
+.lp .rev p{color:#444;line-height:1.75;min-height:18px}
+@media(max-width:699px){
+ .lp .lifestyle,.lp .sec>.comparison{width:calc(100% + 40px);max-width:none;margin-left:-20px;margin-right:-20px}
+ .lp .offer .comparison{width:calc(100% + 40px);max-width:none;margin-left:-20px;margin-right:-20px}
+ .lp .product{width:100%;max-width:480px}
+ .lp .bonus{padding:24px 18px}
+ .lp .bonus h3{font-size:19px}
+ .lp .rev{padding:24px}
+}
+</style>
+
+
+<script src="orbita-live.js?v=1684"></script></body></html>
