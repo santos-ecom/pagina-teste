@@ -1,0 +1,87 @@
+@font-face { font-family: Anton; font-style: normal; font-weight: 400; font-display: swap; src: url("f0.ttf") format("truetype"); }
+@font-face { font-family: Cinzel; font-style: normal; font-weight: 600; font-display: swap; src: url("f1.ttf") format("truetype"); }
+@font-face { font-family: Cinzel; font-style: normal; font-weight: 800; font-display: swap; src: url("f2.ttf") format("truetype"); }
+@font-face { font-family: Lora; font-style: italic; font-weight: 400; font-display: swap; src: url("f3.ttf") format("truetype"); }
+@font-face { font-family: Lora; font-style: normal; font-weight: 400; font-display: swap; src: url("f4.ttf") format("truetype"); }
+@font-face { font-family: Lora; font-style: normal; font-weight: 600; font-display: swap; src: url("f5.ttf") format("truetype"); }
+@font-face { font-family: Lora; font-style: normal; font-weight: 700; font-display: swap; src: url("f6.ttf") format("truetype"); }
+@media (prefers-reduced-motion: reduce){#pagina-agentes *,#pagina-agentes ::before,#pagina-agentes ::after{animation: auto ease 0s 1 normal none running none !important; transition: none !important;}}
+#pagina-agentes *{box-sizing: border-box; min-width: 0px;}
+#pagina-agentes{margin: 0px; background: rgb(0, 0, 0); overflow-x: clip;}
+#pagina-agentes .lp{--bg: #0e1a33; --card: #152443; --ink: #f1e8d0; --soft: #b9b39c; --acc: #e0b54a; --btn: #e0b54a; --btnInk: #0e1a33; --line: #263a5e; --star: #f5b301; --bar: #e0b54a; --barInk: #0e1a33; --hl: #f2c037; background: var(--bg); color: var(--ink); font: 17px / 1.6 Lora, Georgia, serif; width: 100%; margin: 0px; text-align: center;}
+#pagina-agentes .lp[data-cor="2"]{--hl: #b3201b; --bg: #f3ead6; --card: #fffaf0; --ink: #1c1a17; --soft: #5e554a; --acc: #b3201b; --btn: #b3201b; --btnInk: #fff; --line: #ddcfb1; --bar: #1c1a17; --barInk: #f3ead6;}
+#pagina-agentes .lp[data-cor="3"]{--hl: #f2c037; --bg: #0b2a1e; --card: #123627; --ink: #f3ecd6; --soft: #b8c2a8; --acc: #e3b84b; --btn: #e3b84b; --btnInk: #0b2a1e; --line: #21503b; --bar: #e3b84b; --barInk: #0b2a1e;}
+#pagina-agentes .lp[data-cor="4"]{--hl: #f2c037; --bg: #231510; --card: #311e16; --ink: #f4e6d6; --soft: #cdb29b; --acc: #d07a45; --btn: #c4612d; --btnInk: #fff; --line: #4a2f22; --bar: #c4612d; --barInk: #fff;}
+#pagina-agentes .lp[data-cor="5"]{--hl: #f2c037; --bg: #111111; --card: #1c1b18; --ink: #f1e7cf; --soft: #bfb497; --acc: #d9ad3c; --btn: #c4161c; --btnInk: #fff; --line: #34302a; --bar: #d9ad3c; --barInk: #111;}
+#pagina-agentes .lp[data-cor="6"]{--hl: #1b3a6b; --bg: #ffffff; --card: #f5f6f8; --ink: #1b1b1b; --soft: #555; --acc: #1b3a6b; --btn: #c0261d; --btnInk: #fff; --line: #e3e3e3; --bar: #1b3a6b; --barInk: #fff;}
+#pagina-agentes .lp h1,#pagina-agentes .lp h2,#pagina-agentes .lp h3{font-family: Cinzel, Georgia, serif; line-height: 1.15; text-wrap: balance; margin: 0px 0px 14px;}
+#pagina-agentes .lp h1{font-size: clamp(24px, 6vw, 32px);}
+#pagina-agentes .lp h2{font-size: clamp(21px, 5vw, 27px); color: var(--acc);}
+#pagina-agentes .lp p{margin: 0px 0px 14px;}
+#pagina-agentes .lp .sec{padding: 28px max(20px, 50% - 380px);}
+#pagina-agentes .lp .c{text-align: center;}
+@media (min-width: 900px){#pagina-agentes .lp{font-size: 19px;}
+#pagina-agentes .lp h1{font-size: 44px;}
+#pagina-agentes .lp h2{font-size: 34px;}
+#pagina-agentes .lp .sec{padding-top: 44px; padding-bottom: 44px;}}
+#pagina-agentes .lp img{display: block; width: 100%; height: auto; border-radius: 6px;}
+#pagina-agentes .lp .btn{display: block; background: var(--btn); color: var(--btnInk); text-align: center; font: 800 19px / 1 Cinzel, serif; letter-spacing: 0.04em; padding: 17px 20px; max-width: 400px; border-radius: 8px; text-decoration: none; margin: 18px auto 6px; animation: 2s ease 0s infinite normal none running pulse;}
+@keyframes pulse { 
+  50% { transform: scale(1.03); }
+}
+#pagina-agentes .lp .bar{position: sticky; top: 0px; z-index: 50; background: var(--bar); color: var(--barInk); padding: 6px 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 12px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;}
+#pagina-agentes .lp .bar .lbl{font-size: 13px; font-weight: 700; letter-spacing: 0.4px; text-align: center;}
+#pagina-agentes .lp .cards{display: flex; align-items: center; white-space: nowrap;}
+#pagina-agentes .lp .grp{display: inline-flex; align-items: center;}
+#pagina-agentes .lp .card{display: inline-block; background: rgb(255, 255, 255); color: rgb(0, 0, 0); border: 1px solid rgb(0, 0, 0); border-radius: 3px; padding: 1px 5px; margin: 0px 1px; font-size: 16px; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums;}
+#pagina-agentes .lp .tl{font-size: 12px; font-weight: 700; margin-left: 2px;}
+#pagina-agentes .lp .sep{font-size: 16px; font-weight: 700; padding: 0px 3px;}
+#pagina-agentes .lp .stars{color: var(--star); font-size: 20px; letter-spacing: 2px;}
+#pagina-agentes .lp .stars small{color: var(--soft); font: 14px Lora; letter-spacing: 0px; margin-left: 6px;}
+#pagina-agentes .lp .price{display: flex; gap: 12px; align-items: baseline; justify-content: center; flex-wrap: wrap; margin: 8px 0px;}
+#pagina-agentes .lp .now{font: 800 34px Cinzel, serif; color: var(--acc); white-space: nowrap;}
+#pagina-agentes .lp .old{text-decoration: line-through; color: var(--soft); font-size: 20px; white-space: nowrap;}
+#pagina-agentes .lp .save{background: var(--acc); color: var(--btnInk); font: 700 14px Lora; padding: 4px 10px; border-radius: 4px; white-space: nowrap;}
+#pagina-agentes .lp .cover{max-width: 380px; margin: 0px auto 18px; box-shadow: rgba(0, 0, 0, 0.45) 0px 14px 34px;}
+#pagina-agentes .lp .offer{padding: 20px; margin: 0px 20px;}
+@media (min-width: 800px){#pagina-agentes .lp .offer{max-width: 760px; margin: 0px auto; padding: 32px;}}
+#pagina-agentes .lp .offer h2{margin-bottom: 6px;}
+#pagina-agentes .lp ul.ck{list-style: none; padding: 0px; margin: 0px 0px 16px;}
+#pagina-agentes .lp ul.ck li{padding: 10px 0px; border-bottom: 1px solid var(--line);}
+#pagina-agentes .lp ul.ck li::before{content: "✅ ";}
+#pagina-agentes .lp .urg{text-align: center; padding: 36px 16px 28px; font-family: Anton, Impact, "Arial Narrow", sans-serif; text-transform: uppercase; line-height: 1.05;}
+#pagina-agentes .lp .urg .u1{display: block; font-size: clamp(38px, 10vw, 58px); color: var(--hl);}
+#pagina-agentes .lp .urg .u2{display: block; font-size: clamp(32px, 8.5vw, 48px); color: var(--ink); margin-top: 10px;}
+#pagina-agentes .lp .urg svg{display: block; margin: 14px auto 0px; width: 44px; height: 44px;}
+#pagina-agentes .lp .bonus{display: grid; grid-template-columns: 120px minmax(0px, 1fr); gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px;}
+#pagina-agentes .lp .bonus{grid-template-columns: 140px minmax(0px, 1fr); text-align: left;}
+@media (min-width: 700px){#pagina-agentes .lp .bonus{grid-template-columns: 220px minmax(0px, 1fr); gap: 24px; padding: 20px;}
+#pagina-agentes .lp .bonus h3{font-size: 20px;}
+#pagina-agentes .lp .bonus p{font-size: 17px;}}
+#pagina-agentes .lp .bonus h3{font-size: 17px; color: var(--acc); margin-bottom: 6px;}
+#pagina-agentes .lp .bonus p{font-size: 15px; margin: 0px;}
+#pagina-agentes .lp .rev{background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 12px; text-align: left;}
+#pagina-agentes .lp .rev .n{display: block; font: 700 15px Cinzel, serif;}
+#pagina-agentes .lp .rev .v{display: block; font: 13px system-ui; color: rgb(46, 158, 87); margin-top: 2px;}
+#pagina-agentes .lp .rev .stars{margin-top: 2px;}
+#pagina-agentes .lp .rev p{margin: 6px 0px 0px; font-size: 15px; color: var(--soft);}
+#pagina-agentes .lp img{margin: 24px auto 0px; border-radius: 0px;}
+#pagina-agentes .lp .box{width: min(100%, 415px, 43vh); margin: 20px auto 28px;}
+#pagina-agentes .lp .wide{width: min(100%, 104vh); border-radius: 10px;}
+#pagina-agentes .lp .offer{padding: 22px 20px; margin: auto; max-width: 1140px;}
+#pagina-agentes .offer p{max-width: 760px; margin: auto;}
+#pagina-agentes .lp .compare{width: min(100%, 124vh);}
+#pagina-agentes .lp .bonus{text-align: center;}
+#pagina-agentes .lp .book{margin: auto;}
+#pagina-agentes .lp .rev{background: white; padding: 24px 28px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 16px; box-shadow: rgba(0, 0, 0, 0.133) 0px 5px 16px; margin-bottom: 18px;}
+#pagina-agentes .lp .rev .n{font: bold 17px Arial; color: rgb(20, 20, 20);}
+#pagina-agentes .lp .rev .v{display: inline-block; background: rgb(225, 245, 223); color: rgb(39, 105, 51); padding: 4px 10px; border-radius: 22px; margin: 6px 0px; font-weight: 600;}
+#pagina-agentes .lp .rev p{color: rgb(51, 51, 51); line-height: 1.65;}
+@media (max-width: 799px){#pagina-agentes .lp .wide{width: calc(100% + 40px); margin-left: -20px; border-radius: 0px;}
+#pagina-agentes .lp .box{width: min(94%, 350px);}
+#pagina-agentes .lp .bar .lbl{font-size: clamp(10px, 2.85vw, 13px);}}
+@media (max-width: 550px){#pagina-agentes .lp .bonus{grid-template-columns: 1fr; padding: 22px 16px;}
+#pagina-agentes .lp .book{width: 58%;}
+#pagina-agentes .lp .bonus p{font-size: 16px;}
+#pagina-agentes .lp .price{gap: 9px;}
+#pagina-agentes .lp .now{font-size: 29px;}}
