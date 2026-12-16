@@ -1,0 +1,338 @@
+<!doctype html><html lang="nl" dir="ltr"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collectie Nuttige Printer – 3D-printen voor thuis</title>
+<meta name="description" content="Coleção Impressora Útil: guias práticos para criar e imprimir peças para a casa.">
+
+<link href="_source/fontes/fontes.css" rel="stylesheet">
+<style>
+/* VOICE: prático, direto, urgência de oferta
+   IDEA: a impressora parada que volta a trabalhar pela casa
+   PICTURE: espaços com prompts para o GPT
+   COLOUR and TYPE: 6 temas por data-cor; Cinzel + Lora (modelo aprovado)
+   LAYOUT: coluna única, igual ao modelo "book" + grade de 3 planos */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;overflow-x:clip}
+.lp{--bg:#141414;--card:#1f1f1f;--ink:#f1ede6;--soft:#bdb6aa;--acc:#f07a1a;--btn:#f07a1a;--btnInk:#fff;--line:#343434;--star:#f5b301;--bar:#f07a1a;--barInk:#fff;--hl:#f2c037;
+  background:var(--bg);color:var(--ink);font:17px/1.6 Lora,Georgia,serif;width:100%;margin:0;text-align:center}
+.lp[data-cor="2"]{--hl:#d9620b;--bg:#ffffff;--card:#f5f5f5;--ink:#1b1b1b;--soft:#555;--acc:#d9620b;--btn:#d9620b;--btnInk:#fff;--line:#e2e2e2;--bar:#d9620b;--barInk:#fff}
+.lp[data-cor="3"]{--hl:#f2c037;--bg:#0d1d22;--card:#14292f;--ink:#e9f2f2;--soft:#a6c0c2;--acc:#2fb5a8;--btn:#f07a1a;--btnInk:#fff;--line:#23404a;--bar:#2fb5a8;--barInk:#06201c}
+.lp[data-cor="4"]{--hl:#c6e24a;--bg:#1a1c1e;--card:#24272a;--ink:#eef0ea;--soft:#b3b8ad;--acc:#a8cc2a;--btn:#a8cc2a;--btnInk:#141600;--line:#363a3e;--bar:#a8cc2a;--barInk:#141600}
+.lp[data-cor="5"]{--hl:#c2410c;--bg:#f6efe5;--card:#fffaf2;--ink:#2a2219;--soft:#6a5a48;--acc:#c2410c;--btn:#c2410c;--btnInk:#fff;--line:#e3d4bf;--bar:#2a2219;--barInk:#f6efe5}
+.lp[data-cor="6"]{--hl:#f2c037;--bg:#0c1424;--card:#142036;--ink:#e8eef7;--soft:#a7b6cc;--acc:#4c9bf0;--btn:#1f8a4c;--btnInk:#fff;--line:#22324e;--bar:#4c9bf0;--barInk:#06101f}
+.lp h1,.lp h2,.lp h3{font-family:Cinzel,Georgia,serif;line-height:1.15;text-wrap:balance;margin:0 0 14px}
+.lp h1{font-size:clamp(24px,6vw,32px)}.lp h2{font-size:clamp(21px,5vw,27px);color:var(--acc)}
+.lp p{margin:0 0 14px}.lp .sec{padding:28px max(20px,calc((100% - 760px)/2))}.lp .c{text-align:center}
+.lp .gpt,.lp .cover{max-width:620px;margin-left:auto;margin-right:auto}
+@media(min-width:900px){.lp{font-size:19px}.lp h1{font-size:44px}.lp h2{font-size:34px}.lp .sec{padding-top:44px;padding-bottom:44px}}
+.lp img{display:block;width:100%;height:auto;border-radius:6px}
+.lp .btn{display:block;background:var(--btn);color:var(--btnInk);text-align:center;font:800 19px/1 Cinzel,serif;letter-spacing:.04em;padding:17px 20px;max-width:400px;border-radius:8px;text-decoration:none;margin:18px auto 6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.lp .sure{display:flex;align-items:center;justify-content:center;gap:5px;margin:8px auto 0;font:600 10px/1.3 system-ui,sans-serif;letter-spacing:.02em;color:var(--soft)}.lp .sure svg{width:11px;height:11px;flex:none;color:#2e9e57}
+
+.lp .catalogo details{max-width:580px;margin:0 auto;border-bottom:1px solid var(--line)}
+.lp .catalogo summary{padding:14px 8px;cursor:pointer;font-weight:700;text-align:center}
+.lp .catalogo ol{margin:0;padding:0 8px 16px;list-style-position:inside;text-align:center}
+.lp .catalogo li{padding:4px 0}
+.lp .livros-escolhidos{margin:20px auto;max-width:580px}
+.lp .livros-escolhidos ol{width:fit-content;max-width:100%;box-sizing:border-box;margin:10px auto;padding-inline-start:28px;text-align:left}
+.lp .livros-escolhidos li{padding:3px 0}
+.lp .livros-escolhidos .nv{font-weight:700}
+.lp .livros-escolhidos .nv::after{content:" NOVO";font:700 10px system-ui;color:var(--ok)}
+</style>
+</head>
+<body>
+
+
+
+<!-- ===== PÁGINA (colar a partir daqui; troque data-cor="1" pelo número da cor escolhida) ===== -->
+<div class="lp" id="lp" data-cor="1" data-plano="completa" data-orbita-node="n0">
+
+<!-- 1. BARRA DE CONTAGEM -->
+<style>
+.lp .bar{position:sticky;top:0;z-index:50;background:var(--bar);color:var(--barInk);padding:6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 2px 12px rgba(0,0,0,.2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.lp .bar .lbl{font-size:13px;font-weight:700;letter-spacing:.4px;text-align:center}
+@media(max-width:699px){.lp .bar .lbl{white-space:nowrap;letter-spacing:0;font-size:clamp(10px,3.15vw,13px)}}
+.lp .cards{display:flex;align-items:center;white-space:nowrap}
+.lp .grp{display:inline-flex;align-items:center}
+.lp .card{display:inline-block;background:#fff;color:#000;border:1px solid #000;border-radius:3px;padding:1px 5px;margin:0 1px;font-size:16px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lp .tl{font-size:12px;font-weight:700;margin-left:2px}
+.lp .sep{font-size:16px;font-weight:700;padding:0 3px}
+</style>
+<div class="bar" data-orbita-node="n1">
+  <div class="lbl" data-orbita-node="n2"><!--orbita-text:t34-->⏰ LAATSTE UREN – DE KORTING VAN 70% EINDIGT OVER</div>
+  <span class="cards" data-orbita-node="n3">
+    <span class="grp" data-orbita-node="n4"><span class="card" id="h1" data-orbita-node="n5"><!--orbita-text:t35-->0</span><span class="card" id="h2" data-orbita-node="n6"><!--orbita-text:t36-->0</span><span class="tl" data-orbita-node="n7"><!--orbita-text:t37-->u</span></span><span class="sep" data-orbita-node="n8"><!--orbita-text:t38-->:</span>
+    <span class="grp" data-orbita-node="n9"><span class="card" id="m1" data-orbita-node="n10"><!--orbita-text:t39-->0</span><span class="card" id="m2" data-orbita-node="n11">5</span><span class="tl" data-orbita-node="n12"><!--orbita-text:t41-->m</span></span><span class="sep" data-orbita-node="n13"><!--orbita-text:t42-->:</span>
+    <span class="grp" data-orbita-node="n14"><span class="card" id="s1" data-orbita-node="n15">0</span><span class="card" id="s2" data-orbita-node="n16">0</span><span class="tl" data-orbita-node="n17"><!--orbita-text:t45-->s</span></span>
+  </span>
+</div>
+
+<!-- 2. GANCHO + 3. IMAGEM + 4. TÍTULO + GRADE DE PLANOS + 5. BOTÃO -->
+<style>
+.lp .stars{color:var(--star);font-size:20px;letter-spacing:2px}
+.lp .price{display:flex;gap:12px;align-items:baseline;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.lp .now{font:800 34px Cinzel,serif;color:var(--acc);white-space:nowrap}.lp .old{text-decoration:line-through;color:var(--soft);font-size:20px;white-space:nowrap}
+.lp .save{background:var(--acc);color:var(--btnInk);font:700 14px Lora;padding:4px 10px;border-radius:4px;white-space:nowrap}
+/* GRADE DE PLANOS */
+.lp .plans{max-width:620px;margin:18px auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px 16px}
+.lp .plans h3{font-size:clamp(19px,4.6vw,24px);margin:0 0 14px;color:var(--ink)}
+.lp .plan{position:relative;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px;cursor:pointer;transition:border-color .2s}
+.lp .plan:last-child{margin-bottom:0}
+.lp .plan input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--soft);margin:0;display:grid;place-content:center;cursor:pointer;background:transparent}
+.lp .plan input:checked{border-color:var(--ok)}
+.lp .plan input:checked::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--ok)}
+.lp .plan:has(input:checked){border-color:var(--ok)}
+.lp .plan .tag{display:inline-block;font:700 12px/1 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:6px;margin-bottom:8px;white-space:nowrap}@media(max-width:420px){.lp .plan .tag{font-size:10.5px}.lp .plan{gap:10px;padding:12px}}
+.lp .plan .tag.rec{background:rgba(46,158,87,.16);color:#2e9e57}
+.lp .plan .tag.best{background:rgba(224,138,30,.16);color:#e08a1e}
+.lp .plan .pn{display:block;font:700 18px/1.2 Cinzel,serif;color:var(--ink)}
+.lp .plan .pq{display:block;font-size:15px;color:var(--soft);margin-top:4px}
+.lp .plan .pd{display:block;font-size:14px;color:#2e9e57;margin-top:4px;font-weight:600}
+.lp .plan .pp{text-align:right;white-space:nowrap}
+.lp .plan .pp b{display:block;font:800 clamp(20px,5vw,26px)/1 Cinzel,serif;color:var(--ink)}
+.lp .plan .pp s{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+.lp .plan .bk{display:none;margin-top:8px;font-size:14px;color:var(--ink);line-height:1.4}
+.lp .plan:has(input:checked) .bk{display:block}
+.lp .plan .bk li.nv{font-weight:700}.lp .plan .bk li.nv::after{content:" NOVO";font:700 10px system-ui;color:#2e9e57;margin-left:4px}
+.lp .plan .bk ol{margin:0;padding-left:22px}.lp .plan .bk li{padding:2px 0}
+.lp{--ok:#2e9e57}
+@media(min-width:700px){.lp .plans{padding:24px 22px 22px}.lp .plan{padding:18px 20px}.lp .plan .pn{font-size:21px}}
+</style>
+<div class="sec c" data-orbita-node="n18">
+  <h1 data-orbita-node="n19"><!--orbita-text:t46-->Staat uw 3D-printer in een hoek stof te verzamelen?</h1>
+  <p data-orbita-node="n20"><!--orbita-text:t47-->Bijna iedereen koopt een 3D-printer, print een paar figuurtjes en kijkt er daarna niet meer naar om. Deze collectie laat u zien  <b data-orbita-node="n21"><!--orbita-text:t48-->hoe u hem elke dag voor uw huis aan het werk zet</b><!--orbita-text:t49-->: handige onderdelen, vervangingsonderdelen en uw eigen creaties.</p>
+  <img class="box" src="imagem-i0-029377e91cd09872.png" alt="Boxset van de Collectie Nuttige Printer, 70% korting" data-orbita-node="n22" data-orbita-alt="a0" data-orbita-image="i0">
+  <h2 style="color:var(--ink)" data-orbita-node="n23"><!--orbita-text:t50-->Collectie Nuttige 3D-printer</h2>
+  <div class="stars" data-orbita-node="n24"><!--orbita-text:t51-->★★★★★</div>
+
+  <div class="plans" data-grupo="topo" data-orbita-node="n25">
+    <h3 data-orbita-node="n26"><!--orbita-text:t52-->Kies uw collectie</h3>
+    <label class="plan" data-orbita-node="n27">
+      <input type="radio" name="plano-topo" value="essencial" data-orbita-node="n28">
+      <span data-orbita-node="n29"><span class="pn" data-orbita-node="n30"><!--orbita-text:t53-->Basiscollectie</span><span class="pq" data-orbita-node="n31"><!--orbita-text:t54-->3 boeken inbegrepen</span></span>
+      <span class="pp" data-orbita-node="n32"><b data-orbita-node="n33"><!--orbita-text:t55-->19,90 €</b><s data-orbita-node="n34"><!--orbita-text:t56-->59,70 €</s></span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="essencial" hidden="" data-orbita-node="n35"><h3 data-orbita-node="n36"><!--orbita-text:t57-->Boeken uit de Essentiële Collectie</h3><ol data-orbita-node="n37"><li data-orbita-node="n38"><!--orbita-text:t58-->100 praktische prints voor thuis</li><li data-orbita-node="n39"><!--orbita-text:t59-->Reserveonderdelen die je zelf print</li><li data-orbita-node="n40"><!--orbita-text:t60-->Maak je eigen onderdelen</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="topo" data-orbita-node="n41"><!--orbita-text:t61-->NU KOPEN</a></section>
+    <label class="plan" data-orbita-node="n42">
+      <input type="radio" name="plano-topo" value="completa" checked="" data-orbita-node="n43">
+      <span data-orbita-node="n44"><span class="tag rec" data-orbita-node="n45"><!--orbita-text:t62-->Aanbevolen</span><span class="pn" data-orbita-node="n46"><!--orbita-text:t63-->Complete collectie</span><span class="pq" data-orbita-node="n47"><!--orbita-text:t64-->6 boeken inbegrepen</span></span>
+      <span class="pp" data-orbita-node="n48"><b data-orbita-node="n49"><!--orbita-text:t65-->29,90 €</b><s data-orbita-node="n50"><!--orbita-text:t66-->119,40 €</s></span>
+      <span class="pd vantagem-completa" data-orbita-node="n51"><!--orbita-text:t67-->Dubbel zoveel boeken voor slechts 10 € extra</span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="completa" hidden="" data-orbita-node="n52"><h3 data-orbita-node="n53"><!--orbita-text:t68-->Boeken uit de complete collectie</h3><ol data-orbita-node="n54"><li data-orbita-node="n55"><!--orbita-text:t69-->100 praktische 3D-prints voor thuis</li><li data-orbita-node="n56"><!--orbita-text:t70-->Vervangingsonderdelen die je zelf print</li><li data-orbita-node="n57"><!--orbita-text:t71-->Maak je eigen onderdelen</li><li class="nv" data-orbita-node="n58"><!--orbita-text:t72-->Alles georganiseerd</li><li class="nv" data-orbita-node="n59"><!--orbita-text:t73-->Tuin en buitenhuis</li><li class="nv" data-orbita-node="n60"><!--orbita-text:t74-->3D-prints die in één keer lukken</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="topo" data-orbita-node="n61"><!--orbita-text:t75-->NU KOPEN</a></section>
+    <label class="plan" data-orbita-node="n62">
+      <input type="radio" name="plano-topo" value="premium" data-orbita-node="n63">
+      <span data-orbita-node="n64"><span class="tag best" data-orbita-node="n65"><span class="selo-desktop" data-orbita-node="n66"><!--orbita-text:t76-->Beste prijs-kwaliteitverhouding</span><span class="selo-mobile" data-orbita-node="n67"><!--orbita-text:t77-->Voordeligste keuze</span></span><span class="pn" data-orbita-node="n68"><!--orbita-text:t78-->Premiumcollectie</span><span class="pq" data-orbita-node="n69"><!--orbita-text:t79-->10 boeken inbegrepen</span><span class="pd" data-orbita-node="n70"><!--orbita-text:t80-->Slechts 3,99 € per boek</span></span>
+      <span class="pp" data-orbita-node="n71"><b data-orbita-node="n72"><!--orbita-text:t81-->39,90 €</b><s data-orbita-node="n73"><!--orbita-text:t82-->199,00 €</s></span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="premium" hidden="" data-orbita-node="n74"><h3 data-orbita-node="n75"><!--orbita-text:t83-->Boeken uit de Premiumcollectie</h3><ol data-orbita-node="n76"><li data-orbita-node="n77"><!--orbita-text:t84-->100 praktische prints voor thuis</li><li data-orbita-node="n78"><!--orbita-text:t85-->Reserveonderdelen die je zelf print</li><li data-orbita-node="n79"><!--orbita-text:t86-->Maak je eigen onderdelen</li><li class="nv" data-orbita-node="n80"><!--orbita-text:t87-->Alles op orde</li><li class="nv" data-orbita-node="n81"><!--orbita-text:t88-->Tuin en landhuis</li><li class="nv" data-orbita-node="n82"><!--orbita-text:t89-->Prints die in één keer lukken</li><li class="nv" data-orbita-node="n83"><!--orbita-text:t90-->Garage en werkplaats</li><li class="nv" data-orbita-node="n84"><!--orbita-text:t91-->Verbindingen die werken</li><li class="nv" data-orbita-node="n85"><!--orbita-text:t92-->Welk filament gebruik je?</li><li class="nv" data-orbita-node="n86"><!--orbita-text:t93-->Fusion 360 voor technische onderdelen</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="topo" data-orbita-node="n87"><!--orbita-text:t94-->NU KOPEN</a></section>
+  </div>
+  <p class="sure" data-orbita-node="n88"><svg viewBox="0 0 24 24" aria-hidden="true" data-orbita-node="n89"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n90"></path><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n91"></path></svg><!--orbita-text:t95-->100% veilig betalen • Direct digitale toegang</p>
+</div>
+
+<!-- 6. OFERTA + IMAGEM DOS PACOTES (GPT) -->
+<style>
+.lp .offer{padding:20px;margin:0 20px}@media(min-width:800px){.lp .offer{max-width:760px;margin:0 auto;padding:32px}}
+.lp .offer h2{margin-bottom:6px}
+.lp .tabs{display:flex;justify-content:center;gap:6px;margin:14px 0 4px}
+.lp .tabs button{min-height:44px;padding:0 12px;border-radius:22px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 14px Lora,serif;cursor:pointer;white-space:nowrap}
+.lp .tabs button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:var(--btnInk)}
+.lp .shw{display:none}.lp[data-plano="essencial"] .shw[data-p="essencial"],.lp[data-plano="completa"] .shw[data-p="completa"],.lp[data-plano="premium"] .shw[data-p="premium"]{display:block}
+
+.lp .gpt{border:2px dashed var(--soft);border-radius:8px;padding:16px;background:var(--card);color:var(--ink);font:14px/1.5 system-ui,sans-serif;text-align:left;margin:14px auto}
+.lp .gpt strong{display:block;color:var(--acc);font-size:13px;margin-bottom:6px}
+.lp .gpt code{display:block;white-space:pre-wrap;font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+</style>
+<div class="offer c" data-orbita-node="n92">
+  <h2 data-orbita-node="n93"><!--orbita-text:t96-->HOE MEER JE KOOPT, HOE MINDER JE BETAALT</h2>
+  <p data-orbita-node="n94"><b data-orbita-node="n95"><!--orbita-text:t97-->Alleen voor beperkte tijd:</b><!--orbita-text:t98-->  de Essentiële collectie bevat al 3 boeken voor de prijs van 1. Met de Complete collectie krijg je 6 boeken en met de Premiumcollectie alle 10, voor minder dan 4 € per stuk.</p>
+  <div class="tabs" role="group" aria-label="Bekijk de boeken van elke collectie" data-orbita-node="n96" data-orbita-aria-label="a1">
+    <button type="button" data-v="essencial" data-orbita-node="n97"><!--orbita-text:t99-->Essentieel · 3</button><button type="button" data-v="completa" data-orbita-node="n98"><!--orbita-text:t100-->Compleet · 6</button><button type="button" data-v="premium" data-orbita-node="n99"><!--orbita-text:t101-->Premium · 10</button>
+  </div>
+  <div class="shw" data-p="essencial" data-orbita-node="n100"><img class="wide" src="imagem-i1-605f0c89cf0c0721.png" alt="Essentiële collectie: het eerste boek voor 19,90 €, het tweede en derde boek gratis." data-orbita-node="n101" data-orbita-alt="a2" data-orbita-image="i1"></div>
+  <div class="shw" data-p="completa" data-orbita-node="n102"><p class="aviso-deslizar" data-orbita-node="n103"><!--orbita-text:t102-->Veeg opzij om de boeken te bekijken  <span aria-hidden="true" data-orbita-node="n104"><!--orbita-text:t103-->→</span></p><ul class="estante" tabindex="0" aria-label="Boeken van de complete collectie" data-orbita-node="n105" data-orbita-aria-label="a3"><li data-orbita-node="n106"><span class="guia-fisico" data-orbita-node="n107"><img src="imagem-i2-38474f8bbdb25412.png" alt="100 praktische prints voor thuis" data-orbita-node="n108" data-orbita-alt="a4" data-orbita-image="i2"></span><div data-orbita-node="n109"><strong data-orbita-node="n110"><!--orbita-text:t104-->29,90 €</strong></div></li><li data-orbita-node="n111"><span class="guia-fisico" data-orbita-node="n112"><img src="imagem-i3-48bd0a330d429429.png" alt="Reserveonderdelen die je zelf print" data-orbita-node="n113" data-orbita-alt="a5" data-orbita-image="i3"></span><div data-orbita-node="n114"><s data-orbita-node="n115"><!--orbita-text:t105-->29,90 €</s><strong data-orbita-node="n116"><!--orbita-text:t106-->GRATIS</strong></div></li><li data-orbita-node="n117"><span class="guia-fisico" data-orbita-node="n118"><img src="imagem-i4-cdec2b26e06f3c7c.png" alt="Maak je eigen onderdelen" data-orbita-node="n119" data-orbita-alt="a6" data-orbita-image="i4"></span><div data-orbita-node="n120"><s data-orbita-node="n121"><!--orbita-text:t107-->29,90 €</s><strong data-orbita-node="n122"><!--orbita-text:t108-->GRATIS</strong></div></li><li data-orbita-node="n123"><span class="guia-fisico" data-orbita-node="n124"><img src="imagem-i5-d6503df60b1b044c.png" alt="Alles georganiseerd" data-orbita-node="n125" data-orbita-alt="a7" data-orbita-image="i5"></span><div data-orbita-node="n126"><s data-orbita-node="n127"><!--orbita-text:t109-->29,90 €</s><strong data-orbita-node="n128"><!--orbita-text:t110-->GRATIS</strong></div></li><li data-orbita-node="n129"><span class="guia-fisico" data-orbita-node="n130"><img src="imagem-i6-f1cd947dd2b2767f.png" alt="Tuin en buitenhuis" data-orbita-node="n131" data-orbita-alt="a8" data-orbita-image="i6"></span><div data-orbita-node="n132"><s data-orbita-node="n133"><!--orbita-text:t111-->29,90 €</s><strong data-orbita-node="n134"><!--orbita-text:t112-->GRATIS</strong></div></li><li data-orbita-node="n135"><span class="guia-fisico" data-orbita-node="n136"><img src="imagem-i7-6d1bfa08d7bc5100.png" alt="Prints die in één keer lukken" data-orbita-node="n137" data-orbita-alt="a9" data-orbita-image="i7"></span><div data-orbita-node="n138"><s data-orbita-node="n139"><!--orbita-text:t113-->29,90 €</s><strong data-orbita-node="n140"><!--orbita-text:t114-->GRATIS</strong></div></li></ul></div>
+  <div class="shw" data-p="premium" data-orbita-node="n141"><p class="aviso-deslizar" data-orbita-node="n142"><!--orbita-text:t115-->Veeg opzij om de boeken te bekijken  <span aria-hidden="true" data-orbita-node="n143"><!--orbita-text:t116-->→</span></p><ul class="estante" tabindex="0" aria-label="Boeken van de premiumcollectie" data-orbita-node="n144" data-orbita-aria-label="a10"><li data-orbita-node="n145"><span class="guia-fisico" data-orbita-node="n146"><img src="imagem-i2-38474f8bbdb25412.png" alt="100 praktische prints voor thuis" data-orbita-node="n147" data-orbita-alt="a11" data-orbita-image="i2"></span><div data-orbita-node="n148"><strong data-orbita-node="n149"><!--orbita-text:t117-->39,90 €</strong></div></li><li data-orbita-node="n150"><span class="guia-fisico" data-orbita-node="n151"><img src="imagem-i3-48bd0a330d429429.png" alt="Reserveonderdelen die je zelf print" data-orbita-node="n152" data-orbita-alt="a12" data-orbita-image="i3"></span><div data-orbita-node="n153"><s data-orbita-node="n154"><!--orbita-text:t118-->39,90 €</s><strong data-orbita-node="n155"><!--orbita-text:t119-->GRATIS</strong></div></li><li data-orbita-node="n156"><span class="guia-fisico" data-orbita-node="n157"><img src="imagem-i4-cdec2b26e06f3c7c.png" alt="Maak je eigen onderdelen" data-orbita-node="n158" data-orbita-alt="a13" data-orbita-image="i4"></span><div data-orbita-node="n159"><s data-orbita-node="n160"><!--orbita-text:t120-->39,90 €</s><strong data-orbita-node="n161"><!--orbita-text:t121-->GRATIS</strong></div></li><li data-orbita-node="n162"><span class="guia-fisico" data-orbita-node="n163"><img src="imagem-i5-d6503df60b1b044c.png" alt="Alles georganiseerd" data-orbita-node="n164" data-orbita-alt="a14" data-orbita-image="i5"></span><div data-orbita-node="n165"><s data-orbita-node="n166"><!--orbita-text:t122-->39,90 €</s><strong data-orbita-node="n167"><!--orbita-text:t123-->GRATIS</strong></div></li><li data-orbita-node="n168"><span class="guia-fisico" data-orbita-node="n169"><img src="imagem-i6-f1cd947dd2b2767f.png" alt="Tuin en buitenhuis" data-orbita-node="n170" data-orbita-alt="a15" data-orbita-image="i6"></span><div data-orbita-node="n171"><s data-orbita-node="n172"><!--orbita-text:t124-->39,90 €</s><strong data-orbita-node="n173"><!--orbita-text:t125-->GRATIS</strong></div></li><li data-orbita-node="n174"><span class="guia-fisico" data-orbita-node="n175"><img src="imagem-i7-6d1bfa08d7bc5100.png" alt="Prints die in één keer lukken" data-orbita-node="n176" data-orbita-alt="a16" data-orbita-image="i7"></span><div data-orbita-node="n177"><s data-orbita-node="n178"><!--orbita-text:t126-->39,90 €</s><strong data-orbita-node="n179"><!--orbita-text:t127-->GRATIS</strong></div></li><li data-orbita-node="n180"><span class="guia-fisico" data-orbita-node="n181"><img src="imagem-i8-91675a525685a1de.png" alt="Garage en werkplaats" data-orbita-node="n182" data-orbita-alt="a17" data-orbita-image="i8"></span><div data-orbita-node="n183"><s data-orbita-node="n184"><!--orbita-text:t128-->39,90 €</s><strong data-orbita-node="n185"><!--orbita-text:t129-->GRATIS</strong></div></li><li data-orbita-node="n186"><span class="guia-fisico" data-orbita-node="n187"><img src="imagem-i9-b8315c90be9d863d.png" alt="Verbindingen die werken" data-orbita-node="n188" data-orbita-alt="a18" data-orbita-image="i9"></span><div data-orbita-node="n189"><s data-orbita-node="n190"><!--orbita-text:t130-->39,90 €</s><strong data-orbita-node="n191"><!--orbita-text:t131-->GRATIS</strong></div></li><li data-orbita-node="n192"><span class="guia-fisico" data-orbita-node="n193"><img src="imagem-i10-78a640cd5555e05e.png" alt="Welk filament gebruik je?" data-orbita-node="n194" data-orbita-alt="a19" data-orbita-image="i10"></span><div data-orbita-node="n195"><s data-orbita-node="n196"><!--orbita-text:t132-->39,90 €</s><strong data-orbita-node="n197"><!--orbita-text:t133-->GRATIS</strong></div></li><li data-orbita-node="n198"><span class="guia-fisico" data-orbita-node="n199"><img src="imagem-i11-c8280f633b7c578a.png" alt="Fusion 360 voor technische onderdelen" data-orbita-node="n200" data-orbita-alt="a20" data-orbita-image="i11"></span><div data-orbita-node="n201"><s data-orbita-node="n202"><!--orbita-text:t134-->39,90 €</s><strong data-orbita-node="n203"><!--orbita-text:t135-->GRATIS</strong></div></li></ul></div>
+</div>
+
+
+<!-- 7. PROBLEMA + IMAGEM (GPT) -->
+<div class="sec" data-orbita-node="n204">
+  <h2 data-orbita-node="n205"><!--orbita-text:t136-->Waarom staat uw printer stil?</h2>
+  <p data-orbita-node="n206"><!--orbita-text:t137-->Het ligt niet aan uw handigheid. Niemand heeft u laten zien  <b data-orbita-node="n207"><!--orbita-text:t138-->wat u na de eerste tests kunt printen</b><!--orbita-text:t139-->. Websites met 3D-modellen bieden miljoenen bestanden, maar bijna allemaal zijn het decoraties waar u in het dagelijks leven niets aan hebt.</p>
+  <p data-orbita-node="n208"><!--orbita-text:t140-->Ondertussen is er thuis altijd wel een kapotte handgreep, een rommelige lade, een ontbrekende houder of een zoekgeraakt deksel. Allemaal dingen die uw printer in een paar uur kan oplossen, voor een paar cent aan filament.</p>
+  <p data-orbita-node="n209"><!--orbita-text:t141-->Deze collectie bundelt  <b data-orbita-node="n210"><!--orbita-text:t142-->de nuttigste onderdelen voor thuis</b><!--orbita-text:t143-->, leert u vervangingsonderdelen te printen en laat u stap voor stap zien hoe u uw eigen onderdelen op maat ontwerpt.</p>
+  <img class="wide" src="imagem-i12-c438354f10bf4c65.webp" alt="3D-printprojecten voor thuis" data-orbita-node="n211" data-orbita-alt="a21" data-orbita-image="i12">
+</div>
+
+<!-- 9. LISTA DE BENEFÍCIOS + IMAGEM (GPT) -->
+<style>.lp ul.ck{list-style:none;padding:0;margin:0 0 16px}.lp ul.ck li{padding:10px 0;border-bottom:1px solid var(--line)}.lp ul.ck li::before{content:"✅ "}</style>
+<div class="sec" data-orbita-node="n212">
+  <h2 data-orbita-node="n213"><!--orbita-text:t144-->Wat u in de collectie vindt</h2>
+  <ul class="ck" data-orbita-node="n214">
+    <li data-orbita-node="n215"><b data-orbita-node="n216"><!--orbita-text:t145-->100 praktische onderdelen</b><!--orbita-text:t146-->  voor de keuken, badkamer, werkkamer, tuin en garage.</li>
+    <li data-orbita-node="n217"><b data-orbita-node="n218"><!--orbita-text:t147-->Vervangingsonderdelen waarmee u geld bespaart:</b><!--orbita-text:t148-->  handgrepen, deksels, clips en houders die kapotgaan.</li>
+    <li data-orbita-node="n219"><b data-orbita-node="n220"><!--orbita-text:t149-->Vanaf nul meten en modelleren</b><!--orbita-text:t150-->  in Tinkercad, zelfs als u nog nooit iets hebt ontworpen.</li>
+    <li data-orbita-node="n221"><b data-orbita-node="n222"><!--orbita-text:t151-->De juiste instellingen</b><!--orbita-text:t152-->  voor elk onderdeel: filament, vulling, ondersteuningen en oriëntatie.</li>
+    <li data-orbita-node="n223"><b data-orbita-node="n224"><!--orbita-text:t153-->Geschikt voor elke printer:</b><!--orbita-text:t154-->  Bambu Lab, Creality, Prusa, Anycubic, Elegoo en andere merken.</li>
+    <li data-orbita-node="n225"><b data-orbita-node="n226"><!--orbita-text:t155-->Geïllustreerde stapsgewijze instructies</b><!--orbita-text:t156-->, zodat je prints meteen de eerste keer lukken zonder filament te verspillen.</li>
+    <li data-orbita-node="n227"><b data-orbita-node="n228"><!--orbita-text:t157-->Projecten voor het hele jaar</b><!--orbita-text:t158-->, zodat je printer nooit meer ongebruikt blijft staan.</li>
+  </ul>
+  <img class="wide" src="imagem-i13-d1e92b41dba169bf.webp" alt="3D-printprojecten voor thuis" data-orbita-node="n229" data-orbita-alt="a22" data-orbita-image="i13">
+</div>
+
+<!-- 11. AVISO DE URGÊNCIA (sem imagem) -->
+<style>
+.lp .urg{text-align:center;padding:36px 16px 28px;font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.05}
+.lp .urg .u1{display:block;font-size:clamp(38px,10vw,58px);color:var(--hl)}
+.lp .urg .u2{display:block;font-size:clamp(32px,8.5vw,48px);color:var(--ink);margin-top:10px}
+.lp .urg svg{display:block;margin:14px auto 0;width:44px;height:44px}
+</style>
+<div class="urg" data-orbita-node="n230">
+  <span class="u1" data-orbita-node="n231"><!--orbita-text:t159-->70% KORTING</span>
+  <span class="u2" data-orbita-node="n232"><!--orbita-text:t160-->ALLEEN VANDAAG</span>
+  <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="color:var(--ink)" data-orbita-node="n233"><path d="M8 6h22v32" data-orbita-node="n234"></path><path d="M23 31l7 8 7-8" data-orbita-node="n235"></path></svg>
+</div>
+
+<!-- 12. BLOCO DO PRODUTO REPETIDO (com a grade de planos) -->
+<div class="sec c" style="background:var(--card)" data-orbita-node="n236">
+  <img class="box" src="imagem-i0-029377e91cd09872.png" alt="Boxset van de Collectie Nuttige Printer, 70% korting" data-orbita-node="n237" data-orbita-alt="a23" data-orbita-image="i0">
+  <h2 style="color:var(--ink)" data-orbita-node="n238"><!--orbita-text:t161-->De Handige Printer-collectie</h2>
+  <div class="stars" data-orbita-node="n239"><!--orbita-text:t162-->★★★★★</div>
+  <div class="plans" data-grupo="baixo" style="background:var(--bg)" data-orbita-node="n240">
+    <h3 data-orbita-node="n241"><!--orbita-text:t163-->Kies je collectie</h3>
+    <label class="plan" style="background:var(--card)" data-orbita-node="n242">
+      <input type="radio" name="plano-baixo" value="essencial" data-orbita-node="n243">
+      <span data-orbita-node="n244"><span class="pn" data-orbita-node="n245"><!--orbita-text:t164-->Basiscollectie</span><span class="pq" data-orbita-node="n246"><!--orbita-text:t165-->Inclusief 3 boeken</span></span>
+      <span class="pp" data-orbita-node="n247"><b data-orbita-node="n248"><!--orbita-text:t166-->19,90 €</b><s data-orbita-node="n249"><!--orbita-text:t167-->59,70 €</s></span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="essencial" hidden="" data-orbita-node="n250"><h3 data-orbita-node="n251"><!--orbita-text:t168-->Boeken uit de Essentiële Collectie</h3><ol data-orbita-node="n252"><li data-orbita-node="n253"><!--orbita-text:t169-->100 praktische prints voor thuis</li><li data-orbita-node="n254"><!--orbita-text:t170-->Reserveonderdelen die je zelf print</li><li data-orbita-node="n255"><!--orbita-text:t171-->Maak je eigen onderdelen</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="baixo" data-orbita-node="n256"><!--orbita-text:t172-->NU KOPEN</a></section>
+    <label class="plan" style="background:var(--card)" data-orbita-node="n257">
+      <input type="radio" name="plano-baixo" value="completa" checked="" data-orbita-node="n258">
+      <span data-orbita-node="n259"><span class="tag rec" data-orbita-node="n260"><!--orbita-text:t173-->Aanbevolen</span><span class="pn" data-orbita-node="n261"><!--orbita-text:t174-->Complete collectie</span><span class="pq" data-orbita-node="n262"><!--orbita-text:t175-->Inclusief 6 boeken</span></span>
+      <span class="pp" data-orbita-node="n263"><b data-orbita-node="n264"><!--orbita-text:t176-->29,90 €</b><s data-orbita-node="n265"><!--orbita-text:t177-->119,40 €</s></span>
+      <span class="pd vantagem-completa" data-orbita-node="n266"><!--orbita-text:t178-->Twee keer zoveel boeken voor slechts 10 € extra</span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="completa" hidden="" data-orbita-node="n267"><h3 data-orbita-node="n268"><!--orbita-text:t179-->Boeken uit de complete collectie</h3><ol data-orbita-node="n269"><li data-orbita-node="n270"><!--orbita-text:t180-->100 praktische prints voor thuis</li><li data-orbita-node="n271"><!--orbita-text:t181-->Reserveonderdelen die je zelf print</li><li data-orbita-node="n272"><!--orbita-text:t182-->Maak je eigen onderdelen</li><li class="nv" data-orbita-node="n273"><!--orbita-text:t183-->Alles netjes georganiseerd</li><li class="nv" data-orbita-node="n274"><!--orbita-text:t184-->Tuin en buitenhuis</li><li class="nv" data-orbita-node="n275"><!--orbita-text:t185-->Prints die meteen de eerste keer lukken</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="baixo" data-orbita-node="n276"><!--orbita-text:t186-->NU KOPEN</a></section>
+    <label class="plan" style="background:var(--card)" data-orbita-node="n277">
+      <input type="radio" name="plano-baixo" value="premium" data-orbita-node="n278">
+      <span data-orbita-node="n279"><span class="tag best" data-orbita-node="n280"><span class="selo-desktop" data-orbita-node="n281"><!--orbita-text:t187-->Beste prijs-kwaliteitverhouding</span><span class="selo-mobile" data-orbita-node="n282"><!--orbita-text:t188-->Voordeligste keuze</span></span><span class="pn" data-orbita-node="n283"><!--orbita-text:t189-->Premiumcollectie</span><span class="pq" data-orbita-node="n284"><!--orbita-text:t190-->Inclusief 10 boeken</span><span class="pd" data-orbita-node="n285"><!--orbita-text:t191-->Slechts 3,99 € per boek</span></span>
+      <span class="pp" data-orbita-node="n286"><b data-orbita-node="n287"><!--orbita-text:t192-->39,90 €</b><s data-orbita-node="n288"><!--orbita-text:t193-->199,00 €</s></span>
+    </label>
+    <section class="livros-escolhidos" data-colecao="premium" hidden="" data-orbita-node="n289"><h3 data-orbita-node="n290"><!--orbita-text:t194-->Boeken uit de Premiumcollectie</h3><ol data-orbita-node="n291"><li data-orbita-node="n292"><!--orbita-text:t195-->100 praktische prints voor thuis</li><li data-orbita-node="n293"><!--orbita-text:t196-->Reserveonderdelen die je zelf print</li><li data-orbita-node="n294"><!--orbita-text:t197-->Maak je eigen onderdelen</li><li class="nv" data-orbita-node="n295"><!--orbita-text:t198-->Alles op orde</li><li class="nv" data-orbita-node="n296"><!--orbita-text:t199-->Tuin en buitenhuis</li><li class="nv" data-orbita-node="n297"><!--orbita-text:t200-->Prints die in één keer lukken</li><li class="nv" data-orbita-node="n298"><!--orbita-text:t201-->Garage en werkplaats</li><li class="nv" data-orbita-node="n299"><!--orbita-text:t202-->Passingen die werken</li><li class="nv" data-orbita-node="n300"><!--orbita-text:t203-->Welk filament gebruik je?</li><li class="nv" data-orbita-node="n301"><!--orbita-text:t204-->Fusion 360 voor technische onderdelen</li></ol><a class="btn" role="button" aria-disabled="true" data-btn="baixo" data-orbita-node="n302"><!--orbita-text:t205-->NU KOPEN</a></section>
+  </div>
+  <p class="sure" data-orbita-node="n303"><svg viewBox="0 0 24 24" aria-hidden="true" data-orbita-node="n304"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n305"></path><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n306"></path></svg><!--orbita-text:t206-->100% veilig betalen • Direct digitale toegang</p>
+</div>
+
+<!-- 13. SEGUNDA PERSUASÃO + ENTREGA -->
+<div class="sec" data-orbita-node="n307">
+  <h2 data-orbita-node="n308"><!--orbita-text:t207-->Je 3D-printer aan het werk zetten zou niet zo moeilijk moeten zijn</h2>
+  <p data-orbita-node="n309"><!--orbita-text:t208-->De meeste handleidingen voor 3D-printen zijn geschreven voor ingenieurs en staan vol technische termen. De  <b data-orbita-node="n310"><!--orbita-text:t209-->Handige Printer-collectie</b><!--orbita-text:t210-->  is anders: het is een duidelijke en praktische gids die u in uw eigen tempo kunt lezen, op uw smartphone, tablet of computer. De boeken zijn digitaal en direct beschikbaar. Na afronding van de betaling kunt u de producten meteen downloaden op de afrekenpagina en ontvangt u ook een e-mail met de downloadlink.</p>
+</div>
+
+<!-- 14. BÓNUS + LIVROS DE CADA COLEÇÃO -->
+<style>.lp .bonus{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}.lp .bonus{grid-template-columns:140px minmax(0,1fr);text-align:left}.lp .bonus .gpt{margin:0;padding:10px}.lp .bonus .gpt code{font-size:11px}@media(min-width:700px){.lp .bonus{grid-template-columns:220px minmax(0,1fr);gap:24px;padding:20px}.lp .bonus h3{font-size:20px}.lp .bonus p{font-size:17px}}.lp .bonus h3{font-size:17px;color:var(--acc);margin-bottom:6px}.lp .bonus p{font-size:15px;margin:0}
+.lp .grpc{margin-bottom:22px}.lp .grpc h3{font-size:19px;color:var(--acc);margin:0 0 4px}.lp .grpc .ex{font-size:15px;color:var(--soft);margin:0 0 12px}
+.lp .cvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:700px){.lp .cvs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.lp .cv{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}.lp .cv .gpt{margin:0;padding:8px;aspect-ratio:2/3;overflow:auto}.lp .cv .gpt code{font-size:10px}.lp .cv p{margin:8px 0 2px;font-size:14px;line-height:1.35}
+.lp .plan .bk a{display:inline-block;margin-top:6px;font-size:13px;color:var(--acc);font-weight:700}
+.lp span.shw{display:none}.lp[data-plano="essencial"] span.shw[data-p="essencial"],.lp[data-plano="completa"] span.shw[data-p="completa"],.lp[data-plano="premium"] span.shw[data-p="premium"]{display:inline}
+.lp[data-plano="essencial"] .bonus[data-n="c"],.lp[data-plano="essencial"] .bonus[data-n="p"],.lp[data-plano="completa"] .bonus[data-n="p"]{display:none}
+.lp .inc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px;text-align:left}
+.lp .inc h3{font-size:18px;color:var(--acc);margin:0 0 8px}
+.lp .inc ol{margin:0;padding-left:22px}.lp .inc li{padding:4px 0;font-size:16px}
+.lp .inc .ex{font-size:14px;color:var(--soft);margin:0 0 8px}</style>
+<div class="sec" style="padding-top:0" data-orbita-node="n311">
+  <h2 class="c" data-orbita-node="n312"><!--orbita-text:t211-->En u ontvangt ook nog  <span class="shw" data-p="essencial" data-orbita-node="n313"><!--orbita-text:t212-->2</span><span class="shw" data-p="completa" data-orbita-node="n314"><!--orbita-text:t213-->5</span><span class="shw" data-p="premium" data-orbita-node="n315"><!--orbita-text:t214-->9</span><!--orbita-text:t215-->  bonussen</h2>
+  <div class="tabs" role="group" aria-label="Bekijk de bonussen van elke collectie" data-orbita-node="n316" data-orbita-aria-label="a24">
+    <button type="button" data-v="essencial" data-orbita-node="n317"><!--orbita-text:t216-->Basis · 3</button><button type="button" data-v="completa" data-orbita-node="n318"><!--orbita-text:t217-->Compleet · 6</button><button type="button" data-v="premium" data-orbita-node="n319"><!--orbita-text:t218-->Premium · 10</button>
+  </div>
+  <div class="bonus" data-orbita-node="n320"><span class="guia-fisico" data-orbita-node="n321"><img src="imagem-i3-48bd0a330d429429.png" alt="BONUS 1" data-orbita-node="n322" data-orbita-alt="a25" data-orbita-image="i3"></span><div data-orbita-node="n323"><h3 data-orbita-node="n324"><!--orbita-text:t219-->BONUS 1: Reserveonderdelen die u zelf print</h3><p data-orbita-node="n325"><!--orbita-text:t220-->Vervang kapotte handgrepen, deksels, knoppen en clips door geprinte onderdelen in plaats van nieuwe te kopen.</p></div></div>
+  <div class="bonus" data-orbita-node="n326"><span class="guia-fisico" data-orbita-node="n327"><img src="imagem-i4-cdec2b26e06f3c7c.png" alt="BONUS 2" data-orbita-node="n328" data-orbita-alt="a26" data-orbita-image="i4"></span><div data-orbita-node="n329"><h3 data-orbita-node="n330"><!--orbita-text:t221-->BONUS 2: Maak uw eigen onderdelen</h3><p data-orbita-node="n331"><!--orbita-text:t222-->Meten met een schuifmaat, modelleren in Tinkercad en uw eerste onderdeel op maat helemaal zelf ontwerpen en printen.</p></div></div>
+  <div class="bonus" data-n="c" data-orbita-node="n332"><span class="guia-fisico" data-orbita-node="n333"><img src="imagem-i5-d6503df60b1b044c.png" alt="BONUS 3" data-orbita-node="n334" data-orbita-alt="a27" data-orbita-image="i5"></span><div data-orbita-node="n335"><h3 data-orbita-node="n336"><!--orbita-text:t223-->BONUS 3: Alles netjes georganiseerd</h3><p data-orbita-node="n337"><!--orbita-text:t224-->Lades, kasten, voorraadkast en kantoor opgeruimd met geprinte modules die in elkaar passen.</p></div></div>
+  <div class="bonus" data-n="c" data-orbita-node="n338"><span class="guia-fisico" data-orbita-node="n339"><img src="imagem-i6-f1cd947dd2b2767f.png" alt="BONUS 4" data-orbita-node="n340" data-orbita-alt="a28" data-orbita-image="i6"></span><div data-orbita-node="n341"><h3 data-orbita-node="n342"><!--orbita-text:t225-->BONUS 4: Tuin en buitenhuis</h3><p data-orbita-node="n343"><!--orbita-text:t226-->Tuinslanghouders, plantenlabels, potten met drainage en voederbakjes voor vogels.</p></div></div>
+  <div class="bonus" data-n="c" data-orbita-node="n344"><span class="guia-fisico" data-orbita-node="n345"><img src="imagem-i7-6d1bfa08d7bc5100.png" alt="BONUS 5" data-orbita-node="n346" data-orbita-alt="a29" data-orbita-image="i7"></span><div data-orbita-node="n347"><h3 data-orbita-node="n348"><!--orbita-text:t227-->BONUS 5: Prints die in één keer lukken</h3><p data-orbita-node="n349"><!--orbita-text:t228-->Hechting, draadvorming, kromtrekken en lagen: zo verhelpt u de meest voorkomende printfouten bij elke printer.</p></div></div>
+  <div class="bonus" data-n="p" data-orbita-node="n350"><span class="guia-fisico" data-orbita-node="n351"><img src="imagem-i8-91675a525685a1de.png" alt="BONUS 6" data-orbita-node="n352" data-orbita-alt="a30" data-orbita-image="i8"></span><div data-orbita-node="n353"><h3 data-orbita-node="n354"><!--orbita-text:t229-->BONUS 6: Garage en werkplaats</h3><p data-orbita-node="n355"><!--orbita-text:t230-->Gereedschapshouders, mallen, schroevenorganizers en onderdelen voor fiets en auto.</p></div></div>
+  <div class="bonus" data-n="p" data-orbita-node="n356"><span class="guia-fisico" data-orbita-node="n357"><img src="imagem-i9-b8315c90be9d863d.png" alt="BONUS 7" data-orbita-node="n358" data-orbita-alt="a31" data-orbita-image="i9"></span><div data-orbita-node="n359"><h3 data-orbita-node="n360"><!--orbita-text:t231-->BONUS 7: Verbindingen die werken</h3><p data-orbita-node="n361"><!--orbita-text:t232-->Scharnieren, grendels, schroefdraad en toleranties voor bewegende onderdelen die meteen passen.</p></div></div>
+  <div class="bonus" data-n="p" data-orbita-node="n362"><span class="guia-fisico" data-orbita-node="n363"><img src="imagem-i10-78a640cd5555e05e.png" alt="BONUS 8" data-orbita-node="n364" data-orbita-alt="a32" data-orbita-image="i10"></span><div data-orbita-node="n365"><h3 data-orbita-node="n366"><!--orbita-text:t233-->BONUS 8: Welk filament gebruikt u?</h3><p data-orbita-node="n367"><!--orbita-text:t234-->PLA, PETG, ASA en TPU: wat bestand is tegen zon, kou, water en warmte in elke ruimte van uw huis.</p></div></div>
+  <div class="bonus" data-n="p" data-orbita-node="n368"><span class="guia-fisico" data-orbita-node="n369"><img src="imagem-i11-c8280f633b7c578a.png" alt="BONUS 9" data-orbita-node="n370" data-orbita-alt="a33" data-orbita-image="i11"></span><div data-orbita-node="n371"><h3 data-orbita-node="n372"><!--orbita-text:t235-->BONUS 9: Fusion 360 voor technische onderdelen</h3><p data-orbita-node="n373"><!--orbita-text:t236-->De volgende stap na Tinkercad om onderdelen met exacte afmetingen te ontwerpen.</p></div></div>
+</div>
+
+<!-- 15. CHAMADA FINAL -->
+<div class="sec c" style="padding-top:0" data-orbita-node="n374">
+  <p style="font-size:19px" data-orbita-node="n375"><b data-orbita-node="n376"><!--orbita-text:t237-->Veeg omhoog en klik op de knop ‘NU KOPEN’!</b></p>
+  <p data-orbita-node="n377"><!--orbita-text:t238-->Kies uw collectie en bestel nu, voordat de korting van 70% vervalt.</p>
+  <a class="btn" role="button" aria-disabled="true" data-btn="baixo" data-orbita-node="n378"><!--orbita-text:t239-->NU KOPEN</a><p class="sure" data-orbita-node="n379"><svg viewBox="0 0 24 24" aria-hidden="true" data-orbita-node="n380"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n381"></path><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" data-orbita-node="n382"></path></svg><!--orbita-text:t240-->100% veilig betalen • Direct digitale toegang</p>
+</div>
+
+<!-- 16. DEPOIMENTOS (preencher com avaliações REAIS de clientes) -->
+<style>.lp .rev{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px;text-align:left}.lp .rev .n{display:block;font:700 15px Cinzel,serif}.lp .rev .v{display:block;font:13px system-ui;color:#2e9e57;margin-top:2px}.lp .rev .stars{margin-top:2px}.lp .rev p{margin:6px 0 0;font-size:15px;color:#000}</style>
+<div class="sec" data-orbita-node="n383">
+  <h2 class="c" data-orbita-node="n384"><!--orbita-text:t241-->Wat onze klanten zeggen</h2>
+  <div class="rev" data-orbita-node="n385"><span class="n" data-orbita-node="n386"><!--orbita-text:t242-->Daniel Morgan</span><span class="v" data-orbita-node="n387"><!--orbita-text:t243-->✔ Geverifieerde koper</span><div class="stars" data-orbita-node="n388"><!--orbita-text:t244-->★★★★★</div><p data-orbita-node="n389"><!--orbita-text:t245-->Mijn 3D-printer stond er vrijwel ongebruikt bij. Deze boeken gaven me allerlei ideeën om echt nuttige onderdelen voor mijn huis te maken.</p></div>
+  <div class="rev" data-orbita-node="n390"><span class="n" data-orbita-node="n391"><!--orbita-text:t246-->Michael Brooks</span><span class="v" data-orbita-node="n392"><!--orbita-text:t247-->✔ Geverifieerde koper</span><div class="stars" data-orbita-node="n393"><!--orbita-text:t248-->★★★★★</div><p data-orbita-node="n394"><!--orbita-text:t249-->Vooral de projecten voor het organiseren van spullen en de vervangingsonderdelen spraken me aan. Ik had nooit gedacht dat 3D-printen zoveel mogelijkheden bood.</p></div>
+  <div class="rev" data-orbita-node="n395"><span class="n" data-orbita-node="n396"><!--orbita-text:t250-->Robert Taylor</span><span class="v" data-orbita-node="n397"><!--orbita-text:t251-->✔ Geverifieerde koper</span><div class="stars" data-orbita-node="n398"><!--orbita-text:t252-->★★★★★</div><p data-orbita-node="n399"><!--orbita-text:t253-->De uitleg is duidelijk en gemakkelijk te volgen. Een uitstekende collectie voor zowel beginners als mensen die al wat ervaring hebben met 3D-printen.</p></div>
+  <div class="rev" data-orbita-node="n400"><span class="n" data-orbita-node="n401"><!--orbita-text:t254-->James Cooper</span><span class="v" data-orbita-node="n402"><!--orbita-text:t255-->✔ Geverifieerde koper</span><div class="stars" data-orbita-node="n403"><!--orbita-text:t256-->★★★★★</div><p data-orbita-node="n404"><!--orbita-text:t257-->Ik printte altijd dezelfde decoratieve voorwerpen. Deze collectie heeft me laten zien hoe ik meer uit mijn printer kan halen en praktische oplossingen voor het dagelijks leven kan maken.</p></div>
+</div>
+
+</div>
+<!-- ===== FIM DA PÁGINA ===== -->
+
+<script>
+{
+  const lp=document.getElementById('lp');
+  document.querySelectorAll('.pick button').forEach(b=>b.addEventListener('click',()=>{
+    lp.dataset.cor=b.dataset.c;
+    document.querySelectorAll('.pick button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  }));
+  /* Grade de planos: o plano escolhido muda o link dos botões COMPRAR AGORA.
+     Troque #checkout-essencial, #checkout-completa e #checkout-premium (nos data-href) pelos links reais. */
+  const sync=(valor)=>{
+    document.querySelectorAll('.lp .plans input').forEach(i=>{i.checked=(i.value===valor)});
+    lp.dataset.plano=valor;
+    lp.querySelectorAll('.livros-escolhidos').forEach(lista => {
+      lista.hidden = lista.dataset.colecao !== valor;
+    });
+    document.querySelectorAll('.lp .tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===valor));
+  };
+  lp.querySelectorAll('.tabs button').forEach(button => {
+    button.addEventListener('click', () => {
+      const top = button.getBoundingClientRect().top;
+      sync(button.dataset.v);
+      const offset = button.getBoundingClientRect().top - top;
+      if (offset) window.scrollBy({top: offset, behavior: 'instant'});
+    });
+  });
+  lp.querySelectorAll('.plans input').forEach(input => {
+    input.addEventListener('change', () => sync(input.value));
+  });
+  sync('completa');
+  let end=Date.now()+300000;
+  try {const key='impressora-util-fim'; const saved=Number(sessionStorage.getItem(key));if(saved>0)end=saved;else sessionStorage.setItem(key,String(end));}catch{}
+  const set=(id,v)=>document.getElementById(id).textContent=v;
+  const tick=()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));const m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');set('h1','0');set('h2','0');set('m1',m[0]);set('m2',m[1]);set('s1',ss[0]);set('s2',ss[1])};
+  tick();setInterval(tick,1000);
+}
+</script>
+<style>.lp .box{width:min(86%,400px,54vh);margin:20px auto 32px}.lp .wide{max-height:78vh;object-fit:contain;margin:22px auto}.lp .livro{max-width:170px;margin:auto}.lp .bonus{text-align:center}.lp .rev{background:white;color:#222;padding:24px;border-radius:16px}.lp .rev .v{display:inline-block;background:#def3df;color:#235e38;border-radius:20px;padding:2px 9px;margin:5px 0}.lp .rev .stars{color:#c78808}.lp .plan .tag{white-space:normal}.lp .tabs{flex-wrap:wrap}@media(max-width:699px){.lp .wide{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0}.lp .bonus{grid-template-columns:minmax(78px,30%) 1fr}.lp .plan{gap:6px}}</style><style>.lp .offer .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;max-width:440px;margin:14px auto}.lp .offer .tabs button{padding:0 2px;font-size:clamp(12px,3.1vw,14px)}.lp .offer .estante{display:flex;list-style:none;gap:14px;padding:10px 3px 14px;margin:12px auto;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-color:#c47740 #292725}.lp .estante li{flex:0 0 30%;scroll-snap-align:start;padding:0;text-align:center}.lp .estante li img{width:100%;height:auto}.lp .estante li div{margin-top:8px;font:700 18px/1.3 system-ui;color:#fff}.lp .estante strong,.lp .estante s{display:block}.lp .estante s{color:#d4b4a4;font-size:15px}.lp .estante s+strong{color:#ffbf80}@media(max-width:699px){.lp .offer{margin-inline:0;padding-inline:12px}.lp .estante li{flex-basis:43%}}</style><style>.lp .offer .aviso-deslizar{font:600 14px/1.4 system-ui;color:#ffbf80;margin:16px auto 0}.lp .aviso-deslizar span{display:inline-block;margin-left:3px}</style>
+<style>
+.lp .selo-mobile{display:none}
+@media(max-width:699px){
+  .lp .selo-desktop{display:none}
+  .lp .selo-mobile{display:inline}
+  .lp .plan .tag.best{white-space:nowrap;font-size:clamp(9px,2.7vw,11px);letter-spacing:0;padding-inline:5px}
+}
+</style>
+<style>
+.lp .plan .vantagem-completa{grid-column:2 / -1;margin:0}
+@media(max-width:699px){
+  .lp .plan:has(.vantagem-completa){container-type:inline-size;row-gap:4px}
+  .lp .plan .vantagem-completa{grid-column:1 / -1;text-align:center;white-space:nowrap;font:600 clamp(10px,4.6cqi,14px)/1.45 Arial,sans-serif}
+}
+</style><style>
+.lp .guia-fisico{display:block;position:relative;isolation:isolate;width:92%;margin:4% auto 6%;}
+.lp .guia-fisico img{display:block;width:100%;height:auto;border-radius:1px 2px 2px 1px}
+.lp .bonus .guia-fisico{max-width:160px}
+</style>
+<script src="orbita-live.js?v=2104"></script></body></html>
